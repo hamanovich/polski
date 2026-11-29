@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import assert from "node:assert/strict";
 import vm from "node:vm";
 import { parseHTML } from "linkedom";
+import { exerciseSets, loadEvalCases, selectEvalCases } from "./eval-cases.mjs";
 import { cardManifest, cardName } from "./og-card.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -231,8 +232,8 @@ assert(!verbs.html.includes("czyby"));
 const alphabet = documents.get("s-alpha");
 assert(alphabet.html.includes("семь диграфов и триграф"));
 assert(alphabet.html.includes("szcz</span> распадается на два диграфа и два звука"));
-assert(alphabet.html.includes("mąka [moŋka], ręka [reŋka]"));
-assert(alphabet.html.includes("idą [idõũ̯]"));
+assert(alphabet.html.includes("mąka [ˈmɔŋka], ręka [ˈrɛŋka]"));
+assert(alphabet.html.includes("idą [ˈidɔw̃]"));
 assert(alphabet.html.includes("BY-li-śmy; zro-BI-li-by-śmy"));
 assert(alphabet.html.includes("słuch → słyszeć"));
 assert(alphabet.html.includes("wzorzec → wzorcowy"));
@@ -271,7 +272,7 @@ assert(speaking.html.includes("Мнение, сомнение и дискусс�
 assert(speaking.html.includes("Nie jestem pewien / pewna, czy"));
 assert(speaking.html.includes("Zgadzać się z + творительный"));
 assert(speaking.html.includes("Warto dodać, że"));
-assert.equal(speaking.document.querySelectorAll(".talk-dialogues article").length, 9);
+assert.equal(speaking.document.querySelectorAll(".talk-dialogues article").length, 11);
 
 const alternations = documents.get("s-alt");
 assert(alternations.html.includes("Чередование - это смена звука или появление и исчезновение звука"));
@@ -303,7 +304,7 @@ assert.equal(wordOrder.document.querySelectorAll(".word-order-practice .exercise
 assert.equal(wordOrder.document.querySelectorAll(".word-order-practice select.exercise-control").length, 20);
 const people = documents.get("s-ludzie");
 assert(people.html.includes("Kościuszko - не склоняется"));
-assert(people.html.includes("большинство иностранных фамилий склоняются"));
+assert(people.html.includes("большинство мужских иностранных фамилий склоняются"));
 assert(people.html.includes("na / we Węgrzech"));
 assert(people.html.includes("na Węgry / do Węgier"));
 assert(people.html.includes("нормативны и употребляются, но различаются по регистру"));
@@ -400,7 +401,7 @@ assert(negation.html.includes("Nie muszę iść"));
 assert(!negation.html.includes("Nie при глаголе не убирается никогда"));
 assert(!negation.html.includes("nie ma</span> - безличное"));
 const negationItems = [...negation.document.querySelectorAll(".negation-practice .exercise-item")];
-assert.equal(negationItems.length, 20);
+assert.equal(negationItems.length, 23);
 assert(dataSource.includes('"Czy ktoś dzwoni? - Nie, ___ nie dzwoni.","nikt"'));
 assert(dataSource.includes('"Nie rozmawiam z ___. (nikt)","nikim"'));
 assert(dataSource.includes('"Wczoraj żaden z nich nie ___. (przyjść)","przyszedł"'));
@@ -460,7 +461,7 @@ assert(!documents.get("s-talk").html.includes("i dlatego zostaję w domu"));
 assert(documents.get("s-talk").html.includes(", ale chcę jeszcze trochę się uczyć"));
 
 assert(dataSource.includes('"martwić się","o kogo?","o + Biernik"'));
-assert(dataSource.includes('"znać": "новое состояние: poznać'));
+assert(documents.get("s-vocab").html.includes('poznać <span class="sub">начало знакомства или получение знания: poznawać / poznać'));
 assert(dataSource.includes("dwadzieścia jeden domów"));
 assert(!appSource.includes("Двигаешься - Biernik."));
 assert(!appSource.includes("подчинительными союзами запятая ставится <b>всегда</b>"));
@@ -487,13 +488,6 @@ assert.equal(fromData("GODZ_URZ").length, 6, "The official clock must show the 2
 assert(fromData("GODZ_URZ").every(row => row[2].startsWith("o ")), "Every official hour needs its o + Miejscownik form");
 
 
-const exerciseSets = [
-  "CASE_PRACTICE", "CASE_TEST", "VERB_PRACTICE", "VERB_TEST", "PREP_PRACTICE", "PREP_TEST",
-  "ADJ_PRACTICE", "ADJ_TEST", "ROD_PRACTICE", "ADV_PRACTICE", "PRON_PRACTICE",
-  "CONJ_PRACTICE", "PART_PRACTICE", "ALT_PRACTICE", "PEOPLE_PRACTICE", "ALPHA_PRACTICE",
-  "DIM_PRACTICE", "BRIDGE_PRACTICE", "NUM_PRACTICE", "QUESTION_PRACTICE", "NEG_PRACTICE",
-  "ORDER_PRACTICE", "IMPERS_PRACTICE"
-];
 for(const name of exerciseSets){
   if(!dataSource.includes(`${name}.tasks = `)) continue;
   assert(new RegExp(`const ${name}\\s*=\\s*\\{[^\\n]*tasks:\\[\\]\\};`).test(dataSource),
@@ -517,7 +511,7 @@ for(const name of exerciseSets){
   assert.equal(new Set(prompts).size, prompts.length, `${name}: exact prompt duplicates weaken practice coverage`);
   promptsBySet.set(name, prompts);
 }
-assert.equal(exerciseIds.length, 793, "The handbook practice must expose all 793 exercises");
+assert.equal(exerciseIds.length, 797, "The handbook practice must expose all 797 exercises");
 const renderedExercises = [...documents.values()].map(page => page.html).join("\n");
 for(const id of exerciseIds)
   assert(renderedExercises.includes(`data-exercise-id="${id}"`),
@@ -745,6 +739,9 @@ assert(trainerDecks.sentences.pronouns.every(row => !["pron-20","pron-24","pron-
 assert.deepEqual(trainerDecks.sentences.negation.find(row => row.id === "neg-4").answers, ["nie ma"]);
 assert.deepEqual(trainerDecks.sentences.negation.find(row => row.id === "neg-5").answers, ["nie jest"]);
 const sentenceQuestion = (deck, id) => trainerDecks.sentences[deck].find(row => row.id === id);
+const guessTranslation = sentenceQuestion("falsefriends", "false-gadac");
+assert.match(guessTranslation.cue, /угадать ответ на загадку/);
+assert.deepEqual(guessTranslation.answers, ["zgadywać", "odgadywać"]);
 for(const id of ["pron-16","pron-19","pron-29"]){
   const row = sentenceQuestion("pronouns", id);
   assert(!row.cue.toLowerCase().includes(row.answers[0].toLowerCase()), `${id}: cue must not disclose the answer`);
@@ -796,6 +793,15 @@ assert.equal(trainerByLemma.get("jeść").pa[11], "jedli");
 assert.equal(trainerByLemma.get("nieść").pa[11], "nieśli");
 assert.equal(trainerByLemma.get("mieć").pa[11], "mieli");
 assert.equal(trainerByLemma.get("móc").pa[0], "mogłem");
+assert.deepEqual(trainerByLemma.get("otworzyć").paAlt,
+  ["otwarłem", "otwarłam", "otwarłeś", "otwarłaś", "otwarł", "otwarła", "otwarło",
+    "otwarliśmy", "otwarłyśmy", "otwarliście", "otwarłyście", "otwarli", "otwarły"]);
+const clientSource = await readFile(resolve(root, "client.js"), "utf8");
+const trainerCellsSource = clientSource.slice(clientSource.indexOf("function trainerVerbCells("), clientSource.indexOf("function sentenceDeck("));
+const otworzyc = trainerByLemma.get("otworzyć");
+const pastAnswerLists = vm.runInNewContext(`${trainerCellsSource}; JSON.stringify(trainerVerbCells(verb, "past").map(item => item.answers))`,
+  {verb:otworzyc, TRAINER_FULL:[], TRAINER_GENDER_OF:[]});
+assert.deepEqual(JSON.parse(pastAnswerLists), otworzyc.pa.map((form, cell) => [form, otworzyc.paAlt[cell]]));
 assert.equal(trainerByLemma.get("kupić").pr, null, "A perfective verb has no present tense to drill");
 assert.equal(trainerByLemma.get("kupić").fk, "s");
 assert.deepEqual(trainerByLemma.get("kupić").fu, ["kupię", "kupisz", "kupi", "kupimy", "kupicie", "kupią"]);
@@ -1147,7 +1153,7 @@ const speedData = speedSandbox.globalThis.SEKUNDA_DATA;
 assert.equal(JSON.stringify(speedData.clock), JSON.stringify({start:60, bonus:2, penalty:5}));
 const speedCount = kind => speedData.items.filter(item => item.k === kind).length;
 assert.equal(speedCount("gender"), 110, "Gender cards come from VOCAB_NOUNS plus the ROD_DIFF words missing from it");
-assert.equal(speedCount("aspect"), 152, "Aspect cards come from VERBS and ASPECT");
+assert.equal(speedCount("aspect"), 154, "Aspect cards include only verbs suitable for a binary answer");
 assert.equal(speedCount("ortho"), 101, "Spelling cards are the hand-written SPEED_ORTHO list");
 assert.equal(speedCount("falsefriends"), 89, "False friend cards are the FALSE rows with a Russian lure of the form «word - polish»");
 assert.equal(speedCount("spacing"), 37, "Spacing cards come from PARTPIS minus SPEED_SKIP");
@@ -1186,7 +1192,15 @@ for(const url of speedUrls){
 assert(speedData.items.filter(item => item.k === "gender").every(item => ["ten", "ta", "to"].join() === item.o.join()));
 assert.equal(speedData.items.find(item => item.id === "gender-problem")?.u, "/gender/#~род-расходится-с-русским");
 assert.equal(speedData.items.find(item => item.id === "aspect-zrobić")?.a, 1);
+assert.equal(speedData.items.find(item => item.id === "aspect-szukać")?.w, "szukać: несовершенный вид.");
+assert.equal(speedData.items.find(item => item.id === "aspect-pamiętać")?.w, "pamiętać: несовершенный вид.");
+assert.equal(speedData.items.find(item => item.id === "aspect-znaleźć")?.w, "znaleźć: совершенный вид, пара к znajdować.");
+assert.equal(speedData.items.find(item => item.id === "aspect-zapamiętać")?.w, "zapamiętać: совершенный вид, пара к zapamiętywać.");
+assert(!speedData.items.some(item => item.id === "aspect-potrafić"));
+assert.deepEqual(Array.from(speedData.items.find(item => item.id === "ortho-morze").p), ["mo","e"]);
+assert.equal(speedData.items.find(item => item.id === "ortho-morze")?.n, "море");
 assert.equal(speedData.items.find(item => item.id === "ortho-stół")?.o[speedData.items.find(item => item.id === "ortho-stół").a], "ó");
+assert.equal(speedData.items.find(item => item.id === "ortho-stół")?.n, "стол");
 
 const publicRoot = new Set([
   "404.html", "CNAME", "apple-touch-icon.png", "client.js", "favicon.ico", "favicon.svg",
@@ -1199,5 +1213,17 @@ for(const entry of await readdir(root)){
   assert(publicRoot.has(entry) || excluded.has(entry), `${entry} is served by GitHub Pages: publish it on purpose or add it to _config.yml`);
 }
 for(const path of publicRoot) assert(!excluded.has(path), `_config.yml must not hide ${path}`);
+
+const evalCorpus = await loadEvalCases();
+const evalBySource = Map.groupBy(evalCorpus, item => item.source);
+assert.equal(evalBySource.get("handbook").length, exerciseIds.length);
+for(const name of ["milionerzy", "detektyw", "zdanie"])
+  assert.equal(evalBySource.get(name).length, gameData[name].length);
+assert.equal(evalBySource.get("detektyw").find(item => item.id === "det-widzialem-go")?.context, "нейтральная фраза, без противопоставления");
+assert.equal(evalBySource.get("sekunda").length, speedData.items.length);
+assert.equal(evalBySource.get("drills").length, Object.values(trainerDecks.sentences).flat().length);
+const evalSample = selectEvalCases(evalCorpus, "sample");
+assert.equal(new Set(evalSample.filter(item => item.source === "theory").map(item => item.group)).size, 21);
+assert(selectEvalCases(evalCorpus, "smoke").every(item => evalSample.includes(item)));
 
 console.log(`Static page checks passed: ${routes.length} pages, ${searchIndex.length} search entries, ${excluded.size} paths hidden from Pages`);

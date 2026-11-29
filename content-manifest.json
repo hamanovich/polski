@@ -1,35 +1,35 @@
 {
   "adjectives": {
-    "hash": "001040565496fa2842314c11bab3e35d2a2ca77baa12548e2fa40534e0b40b99",
-    "date": "2026-09-28"
+    "hash": "0eeea758b94055e0e0f82d2f4baf469b912071f17c0d545b44203abca3ee9aa4",
+    "date": "2026-11-29"
   },
   "adverbs": {
-    "hash": "cf620e4c914fced961f77fe3516e32152455391ed7e34b3e3e36d544ba6d60a2",
-    "date": "2026-09-28"
+    "hash": "d9d44462cb01ae839da0d550255a21c38966560fc384f045ed73e6cac3f504c1",
+    "date": "2026-11-29"
   },
   "alphabet": {
-    "hash": "c757f60421e26eb8ac57ddf8c664c378cde9fa8302c56914162065a6cfd23612",
-    "date": "2026-09-28"
+    "hash": "279a55a9b8f6f9d14747169e532775fb70ef228203cf1e060b5467d4e8d85bf0",
+    "date": "2026-11-29"
   },
   "alternations": {
-    "hash": "ae92d4f4b2976902c46d3cef560d4884ac52e13c999359f216b6d503bb695851",
-    "date": "2026-09-28"
+    "hash": "e906d0a260d707832180e9a75866c45d5a7d382fa3923c51c2f00a0c93e8d582",
+    "date": "2026-11-29"
   },
   "cases": {
-    "hash": "be70f1dd4f06ab1f4f431e83ef90f34cdf530c9ea5d0b850aa4c0a9b7b1cfd24",
-    "date": "2026-09-28"
+    "hash": "17ecaee8a838bcbd2aeac9aa05af9ac55fa38af8973256e0aa9f717582f45e8c",
+    "date": "2026-11-29"
   },
   "conjunctions": {
-    "hash": "a33a9be79dab7268207eae6e937e4bdd6a37df6295e56841ddbbc17abd945369",
-    "date": "2026-09-28"
+    "hash": "8c0547a2dffe708d2289e4622076427851c756501c9bbeeecc93ae7394965713",
+    "date": "2026-11-29"
   },
   "diminutives": {
-    "hash": "e2003b669a3443dbeb23ea0151794a12dc9d5861291135965999636aa5f899f4",
-    "date": "2026-09-28"
+    "hash": "149278ecfed7778de93e099544208a434a5febad9f3696888e9013b0f140a782",
+    "date": "2026-11-29"
   },
   "gender": {
-    "hash": "0b6b4b38241cac61efa44ada658f273daf1030b2b556ad4a63ff04bdc890694c",
-    "date": "2026-09-28"
+    "hash": "ac8c58e0d17e5161feb8a44bc372e5ba5e355753b09666ada3cce8e5bf2d63ee",
+    "date": "2026-11-29"
   },
   "gry": {
     "hash": "5c9bd3676667d9dc761014d59de8f26a3c8486b8e17dde0000a361fc09bba4c6",
@@ -44,75 +44,75 @@
     "date": "2026-09-21"
   },
   "gry/sekunda": {
-    "hash": "fffabf6f9db4dd6e5b596560c95a517d0580dd8417013f79c9c6c1902ce6d5d0",
-    "date": "2026-09-21"
+    "hash": "9ff6d7650d5282e6c97dd109ed1733eb97b35f931094c6e6572c8979cf336257",
+    "date": "2026-11-29"
   },
   "gry/zdanie": {
-    "hash": "11e7a3115a133bb8e854224421aca0cce1907024ece90a9e8f1e35aff7b12af6",
-    "date": "2026-09-21"
+    "hash": "12f65e39c3ade4d596a3509baec020dc6fcacf8255df686021c717b6161d0144",
+    "date": "2026-11-29"
   },
   "impersonal": {
-    "hash": "de2ba623a80efa77dfa4e144abd296b0896803f07c80fd568a4a07a2b24969af",
-    "date": "2026-09-28"
+    "hash": "a928de85951f63c42ed4116d9eaa65a6c314d981191699cd1e5a9f43c3125035",
+    "date": "2026-11-29"
   },
   "index": {
     "hash": "73e6f68da182046539dbeb8defcf23dd0bc8aaad7cdcea87b47810d56c118447",
     "date": "2026-09-21"
   },
   "language-bridges": {
-    "hash": "a2ea8a86e0809951915ac60bd7451df3230cd77c5481f8ce3cf0eabd6d0cc335",
-    "date": "2026-09-21"
+    "hash": "57bbb1fbbfefac9bfaea80ed5516c824d756d6b73c22ec58a2be4c3ce4daf722",
+    "date": "2026-11-29"
   },
   "negation": {
-    "hash": "12235d9dcd94e228e56cc3fe4f949eac1a91641a803300e1031654f785b73f48",
-    "date": "2026-09-28"
+    "hash": "e0f84edf9990471f36b5ca1e952a2d90a813bbf0d802f77f37a8d751e5b5956a",
+    "date": "2026-11-29"
   },
   "numerals": {
-    "hash": "aed9fe585816f07a388d1766adb4a118f432b886a41187d2349aabcb0677d367",
-    "date": "2026-09-28"
+    "hash": "1e502ba4675a6e4b99ef0e7fff9b25b63da2343e84683141ee63bfbf416f5e47",
+    "date": "2026-11-29"
   },
   "particles": {
-    "hash": "0c5e7276298cdf20b9149aea10506553dc3c62931706292591321e785329ce70",
-    "date": "2026-09-28"
+    "hash": "c9af87bd6fb20014657c006970477d852053d6e62ed028427edae4a5233eabc0",
+    "date": "2026-11-29"
   },
   "people": {
-    "hash": "8418b182af195ae23d43c256b777271021a9ff649d9bc047af03364eb6f84bbb",
-    "date": "2026-09-21"
+    "hash": "dc7a0d4e0a42b093e528902c816f3b741148ef21fed1b042f9eb6b15da2d67ec",
+    "date": "2026-11-29"
   },
   "plan-40": {
-    "hash": "df6dc530fa1a6b61e55c95597843042824b432a656a2b9f99f3c00f6b70ff6fa",
-    "date": "2026-09-14"
+    "hash": "e83a5d942397b38b0013f59664856eb2ae8aee383eccc5da6a278e0ce29a62cf",
+    "date": "2026-11-29"
   },
   "prepositions": {
-    "hash": "cdab8d405252719366aee59bc36d575985cd0f579f1e2c0aab58c61196c2ffda",
-    "date": "2026-09-28"
+    "hash": "56f91897585ace002ecf87701257aa40c1431f8b45a0f9dfb8bd10be0d55dcdc",
+    "date": "2026-11-29"
   },
   "pronouns": {
-    "hash": "34a8a8eae867c0e87f38d3bd82a4c6acbf294b5cf02551e333b2d2bb5ca8f0a5",
-    "date": "2026-10-01"
+    "hash": "78d956f6f2a2260f576bb8b8f0dc501f0e72fa6c34d02a894006991935c8e216",
+    "date": "2026-11-29"
   },
   "questions": {
-    "hash": "cb1998322cbfffc81171f82ed6b1de57d9beac539a76e9af71edf863dd37ee4e",
-    "date": "2026-09-28"
+    "hash": "de2e7cf24d4501196f3695593b017d1de07573540c83cedcabd83c6713560568",
+    "date": "2026-11-29"
   },
   "sources": {
     "hash": "d4f153ba93f24f700d184d730165613671f5e1df5f5cc0dabe17b14c6404b564",
     "date": "2026-09-21"
   },
   "speaking": {
-    "hash": "98df0ab5665c2cd6f479b414c6d48950602245041ad4e1a48e24adedf55a7090",
-    "date": "2026-09-21"
+    "hash": "64a109ca800974cccee0817bd24d3ecb94021a82d1bcc350073675be37fc2104",
+    "date": "2026-11-29"
   },
   "verbs": {
-    "hash": "0dc85355bf252f083d0c4ccddf72359b7d6fa4e26228da5852023fbd7a2d7bee",
-    "date": "2026-09-28"
+    "hash": "d93cbffc6d22a1d5de75809052e17d30a24b2ea8dbc679270db994df063fc831",
+    "date": "2026-11-29"
   },
   "vocabulary": {
-    "hash": "cfdd632b99e4dd43596b6bdaac0e43c0bf69d4a40f291910ff849b804ef8218e",
-    "date": "2026-09-28"
+    "hash": "a309216ef4bc49e5836c03724cd2af9c03cb02120368891e3739eb1e38a7b894",
+    "date": "2026-11-29"
   },
   "word-order": {
-    "hash": "39e07b469c68fee82e1349bb1d8a46b62e78559875d3d2151d089034b0fac07b",
-    "date": "2026-09-28"
+    "hash": "87db7b432fb28a58f7fe8a03ab0bf366d56f2f43db597b7e3ac8ea77bc4d1c4d",
+    "date": "2026-11-29"
   }
 }

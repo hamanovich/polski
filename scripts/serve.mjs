@@ -25,7 +25,9 @@ const types = {
 const inside = path => path === root || path.startsWith(root + sep);
 
 async function resolveFile(pathname){
-  const target = resolve(root, "." + decodeURIComponent(pathname));
+  const decodedPath = decodeURIComponent(pathname);
+  if(/(^|\/)\.env(?:\.|\/|$)/i.test(decodedPath)) return null;
+  const target = resolve(root, "." + decodedPath);
   if(!inside(target)) return null;
   const found = await stat(target).catch(() => null);
   if(found?.isFile()) return target;

@@ -1,4 +1,6 @@
 exclude:
+  - .env
+  - .env.*
   - 404.template.html
   - AGENTS.md
   - CLAUDE.md

@@ -252,7 +252,7 @@
       const item = current();
       const base = solved ? (run.attempt === 0 ? 2 : 1) : 0;
       const points = Math.max(0, base - (run.hint ? 1 : 0));
-      const message = !solved ? "Фраза не собрана."
+      const message = !solved ? "Фраза не совпала с ответами этого задания."
         : `${run.attempt === 0 ? "Верно с первой попытки" : "Верно со второй попытки"}${run.hint ? ", подсказка стоила очко" : ""}.`;
       run.results[run.index] = {id:item.id, solved, points, attempts:run.attempt + 1, hint:run.hint, built:built(), matched:matched || null, message};
       if(!solved){
@@ -275,8 +275,8 @@
       if(run.attempt > 0) return settle(false);
       run.attempt = 1;
       run.note = bag(assembled) === bag(phraseTiles(item))
-        ? "Слова верные, порядок нет. Переставьте их и проверьте ещё раз."
-        : "В строке есть неверная форма. Замените её словом из оставшихся и проверьте ещё раз.";
+        ? "Такого порядка слов нет среди ответов этого задания. Переставьте слова и попробуйте ещё раз."
+        : "Набор слов не совпадает с ответами этого задания. Замените слова и попробуйте ещё раз.";
       save();
       paintRound();
       focusView(note);

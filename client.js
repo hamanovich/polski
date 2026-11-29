@@ -300,7 +300,7 @@ function trainerVerbCells(verb, tense){
   if(tense === "present")
     return verb.pr ? verb.pr.map((form, cell) => ({cell, labels:TRAINER_SIMPLE[cell], gender:"", answers:[form]})) : [];
   if(tense === "past")
-    return verb.pa.map((form, cell) => ({cell, labels:TRAINER_FULL[cell], gender:TRAINER_GENDER_OF[cell], answers:[form]}));
+    return verb.pa.map((form, cell) => ({cell, labels:TRAINER_FULL[cell], gender:TRAINER_GENDER_OF[cell], answers:verb.paAlt ? [form, verb.paAlt[cell]] : [form]}));
   if(verb.fk === "s")
     return verb.fu.map((form, cell) => ({cell, labels:TRAINER_SIMPLE[cell], gender:"", answers:[form]}));
   return verb.fu.map((answers, cell) => ({cell, labels:TRAINER_FULL[cell], gender:TRAINER_GENDER_OF[cell], answers}));
@@ -393,8 +393,11 @@ const TRAINER_DECKS = {
 };
 
 function initTrainer(host){
-  const deck = TRAINER_DECKS[host.dataset.trainer];
+  const name = host.dataset.trainer;
+  const deck = TRAINER_DECKS[name];
   if(!deck) return;
+  const hasTranslationKey = name === "phrases" || name === "falsefriends";
+  const answerText = text => name === "phrases" ? text.trimEnd().replace(/[.!?…]+$/, "") : text;
   const stage = host.querySelector("[data-trainer-stage]");
   const empty = host.querySelector("[data-trainer-empty]");
   const form = host.querySelector("[data-trainer-form]");
@@ -540,7 +543,7 @@ function initTrainer(host){
       ? "Верно."
       : verdict === "near"
         ? `Верно, но без диакритики: ${current.answers.join(" · ")}`
-        : `${prefix} Правильно: ${current.answers.join(" · ")}${current.hint ? `. ${current.hint}` : ""}`;
+        : `${prefix} ${hasTranslationKey ? "Варианты из ключа" : "Правильно"}: ${current.answers.join(" · ")}${current.hint ? `. ${current.hint}` : ""}`;
     if(correct && current.explain && current.hint) feedback.append(` ${current.hint}`);
     if(!correct && current.reference){
       const reference = document.createElement("a");
@@ -561,16 +564,17 @@ function initTrainer(host){
   form.addEventListener("submit", event => {
     event.preventDefault();
     if(reviewing){ ask(); input.focus(); return; }
-    const value = exerciseNorm(input.value);
+    const entered = answerText(input.value);
+    const value = exerciseNorm(entered);
     if(!value){
       feedback.textContent = "Сначала напишите форму.";
       feedback.className = "trainer-feedback is-wrong";
       input.focus();
       return;
     }
-    const exact = current.answers.some(answer => exerciseNorm(answer) === value);
-    const near = !exact && current.answers.some(answer => exerciseFold(answer) === exerciseFold(input.value));
-    settle(exact ? "correct" : near ? "near" : "wrong", "Пока нет.");
+    const exact = current.answers.some(answer => exerciseNorm(answerText(answer)) === value);
+    const near = !exact && current.answers.some(answer => exerciseFold(answerText(answer)) === exerciseFold(entered));
+    settle(exact ? "correct" : near ? "near" : "wrong", hasTranslationKey ? "Совпадения нет." : "Пока нет.");
   });
   skip.addEventListener("click", () => settle("wrong", "Запомните."));
   keys.addEventListener("click", event => {

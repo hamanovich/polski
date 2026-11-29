@@ -33,7 +33,7 @@ globalThis.GAME_DATA = {
       url: "/verbs/#rekcja"
     },
     "num-mos-pieciu": {
-      text: "С мужско-личными существительными числительные от пяти принимают форму на -u, а существительное стоит в родительном множественного.",
+      text: "У простых числительных pięć и dziesięć есть особые мужско-личные формы на -u. Если такое сочетание служит подлежащим, существительное стоит в родительном множественного.",
       url: "/numerals/#~мужско-личные-формы"
     },
     "rekcja-dumny": {
@@ -45,11 +45,11 @@ globalThis.GAME_DATA = {
       url: "/pronouns/#~возвратное-siebie"
     },
     "past-nonpersonal-pl": {
-      text: "Форма прошедшего времени на -li только для групп, где есть мужчины. Дети, животные и предметы получают форму на -ły.",
+      text: "Окончание -li в прошедшем множественного согласуется с мужско-личным подлежащим. Например, слова dzieci, zwierzęta и rzeczy требуют -ły.",
       url: "/verbs/#czasy/~прошедшее-время"
     },
     "prep-do-budynek": {
-      text: "Направление в здание или учреждение передаётся предлогом do с родительным падежом: do sklepu, do szkoły.",
+      text: "С названиями многих мест направление выражает do с родительным падежом, например do sklepu. Выбор предлога запоминай вместе с названием места.",
       url: "/prepositions/#~куда-где-откуда"
     },
     "porownanie-od": {
@@ -61,7 +61,7 @@ globalThis.GAME_DATA = {
       url: "/numerals/#~которыи-час"
     },
     "mos-zaimki": {
-      text: "Во множественном числе местоимения и прилагательные различают мужско-личную форму и все остальные: для групп с мужчинами своя форма.",
+      text: "Форму местоимения и прилагательного во множественном числе выбирают по существительному: ci uczniowie, te osoby, te dzieci.",
       url: "/adjectives/#~мужско-личное-множественное-чередование"
     },
     "czas-za": {
@@ -69,7 +69,7 @@ globalThis.GAME_DATA = {
       url: "/prepositions/#~четыре-отношения-во-времени"
     },
     "past-person-ending": {
-      text: "В прошедшем времени лицо выражено окончанием самого глагола, местоимение для этого не нужно.",
+      text: "В прошедшем времени показатель лица обычно присоединяется к глаголу: byłeś, byliśmy. Возможно и присоединение к другому слову: Gdzieś ty był?",
       url: "/verbs/#czasy/~прошедшее-время"
     },
     "prep-rozszerzone": {
@@ -77,7 +77,7 @@ globalThis.GAME_DATA = {
       url: "/prepositions/#~краткие-и-расширенные-формы"
     },
     "ile-dop": {
-      text: "После ile в именительном и винительном падеже существительное стоит в родительном множественного, а глагол прошедшего времени - в среднем роде.",
+      text: "Сравни родительный множественного ile osób и родительный единственного ile wody. В подлежащем с ile сказуемое прошедшего времени имеет форму среднего рода единственного числа: Ile osób przyszło?",
       url: "/numerals/#~возраст-деньги-счет"
     },
     "ff-nagly": {
@@ -101,7 +101,7 @@ globalThis.GAME_DATA = {
       url: "/language-bridges/#~ложные-друзья"
     },
     "prep-do-miasto": {
-      text: "Направление в город или страну передаётся предлогом do с родительным падежом, а не калькой русского «в» с винительным.",
+      text: "Направление в город обычно выражают через do с родительным. Предлог при названии страны запоминай вместе с названием: do Polski, na Węgry.",
       url: "/prepositions/#~куда-где-откуда"
     },
     "prep-w-pracy": {
@@ -113,11 +113,11 @@ globalThis.GAME_DATA = {
       url: "/people/#~pan-pani-panstwo"
     },
     "byc-narz-rola": {
-      text: "Профессия, роль или характеристика после być стоит в творительном падеже.",
+      text: "Когда существительное после być называет профессию или роль, оно обычно стоит в творительном. Самостоятельное прилагательное согласуется с подлежащим: jest miła.",
       url: "/cases/#narz/sg/~когда-нужен"
     },
     "po-polsku": {
-      text: "«Говорить на каком-то языке» по-польски передаётся наречием: po и основа названия языка с окончанием -u.",
+      text: "У выражений со значением языка разные модели: po angielsku, po niemiecku, но po łacinie.",
       url: "/people/#~язык-четыре-разные-конструкции"
     },
     "past-feminine-sg": {
@@ -133,7 +133,7 @@ globalThis.GAME_DATA = {
       url: "/adverbs/"
     },
     "feminine-accusative-e": {
-      text: "Прямое дополнение при утвердительном переходном глаголе обычно стоит в винительном. У существительных женского рода на -a здесь окончание -ę.",
+      text: "Прямое дополнение при утвердительном переходном глаголе обычно стоит в винительном. У большинства существительных женского рода на -a в единственном числе здесь окончание -ę.",
       url: "/cases/#bier/sg"
     },
     "modal-infinitive": {
@@ -165,7 +165,7 @@ globalThis.GAME_DATA = {
       url: "/negation/#~родительныи-при-отрицании"
     },
     "past-nonmasculine-pl": {
-      text: "В прошедшем множественного числа группа женщин требует не-мужско-личной формы на -ły, а не мужско-личной на -li.",
+      text: "С подлежащими типа kobiety или koleżanki в прошедшем множественного нужна форма на -ły.",
       url: "/verbs/#czasy/~прошедшее-время"
     },
     "future-imperfective": {
@@ -181,7 +181,7 @@ globalThis.GAME_DATA = {
       url: "/numerals/#~согласование-с-существительным"
     },
     "compound-numeral-one": {
-      text: "Составные количественные числительные, оканчивающиеся на один, требуют родительного множественного у существительного: это не модель одиночного «один».",
+      text: "В именительном и винительном при составном количестве с конечным jeden существительное стоит в родительном множественного. В косвенных падежах возможны другие формы: z dwudziestoma jeden osobami.",
       url: "/numerals/#~согласование-с-существительным"
     },
     "pronoun-contrast-full": {
@@ -217,11 +217,11 @@ globalThis.GAME_DATA = {
       url: "/verbs/#conj/~спряжение-iii-am-asz"
     },
     "rod-um": {
-      text: "Заимствования на -um относятся к среднему роду и в единственном числе не склоняются.",
+      text: "Существительные типа muzeum и liceum среднего рода и в единственном числе не склоняются. Бывают слова на те же буквы с другой моделью: album, albumu.",
       url: "/gender/#~как-определить-род"
     },
     "rod-soglasnyi": {
-      text: "Не все слова на согласный мужского рода: часть существительных на мягкий согласный женские.",
+      text: "Существительные на согласный бывают мужского и женского рода. Сопоставь каждое слово с ten или ta.",
       url: "/gender/#~как-определить-род"
     },
     "wskaz-rod": {
@@ -269,11 +269,11 @@ globalThis.GAME_DATA = {
       url: "/negation/#~множественное-отрицание-обязательно"
     },
     "pron-bezudarne": {
-      text: "У личных местоимений есть краткая безударная форма, она и стоит в нейтральной фразе.",
+      text: "У некоторых личных местоимений есть краткая безударная форма, например mi и ci. Полную форму можно употребить для противопоставления.",
       url: "/pronouns/#~личные"
     },
     "pron-po-przyimku": {
-      text: "После предлога личное местоимение третьего лица получает начальное n-.",
+      text: "После предлога у местоимений третьего лица обычно употребляются формы с начальным n-: o niej, z nimi.",
       url: "/pronouns/#~личные"
     },
     "pron-dzierzawcze": {
@@ -285,7 +285,7 @@ globalThis.GAME_DATA = {
       url: "/cases/#cel/sg/~celownik-u"
     },
     "narz-srodek": {
-      text: "Средство передвижения ставится в творительный падеж без предлога.",
+      text: "Названия транспорта в сочетаниях типа jadę samochodem стоят в творительном без предлога. Запоминай и другие модели: jadę na rowerze.",
       url: "/cases/#narz/sg"
     },
     "ten-ta-to-biernik": {
@@ -293,19 +293,19 @@ globalThis.GAME_DATA = {
       url: "/pronouns/#~ten-ta-to"
     },
     "num-5-dop": {
-      text: "Начиная с пяти, числительное ведёт существительное в родительный множественного.",
+      text: "Сравни формы при подсчёте предметов: pięć domów, dwadzieścia jeden domów, dwadzieścia dwa domy.",
       url: "/numerals/#~согласование-с-существительным"
     },
     "num-2-4": {
-      text: "Числительные от двух до четырёх ведут существительное не так, как пять и больше.",
+      text: "С названиями предметов сравни: dwa domy, cztery domy, pięć domów, dwadzieścia dwa domy. У названий лиц мужского пола есть особые модели.",
       url: "/numerals/#~согласование-с-существительным"
     },
     "wolacz-obrashenie": {
-      text: "Прямое обращение ставится в звательный падеж, у которого своя форма.",
+      text: "Для обращения с титулом употребляется звательный. В разговорном обращении по имени встречается и именительный.",
       url: "/cases/#woł/sg"
     },
     "bier-odushevl": {
-      text: "У одушевлённых существительных мужского рода винительный совпадает с родительным.",
+      text: "У одушевлённых существительных типа brat винительный единственного совпадает с родительным: widzę brata, nie ma brata. У некоторых мужских на -a формы различаются: widzę kolegę, nie ma kolegi.",
       url: "/cases/#bier/sg"
     },
     "przeszly-rodzaj": {
@@ -313,7 +313,7 @@ globalThis.GAME_DATA = {
       url: "/verbs/#czasy/~прошедшее-время"
     },
     "rekcja-dopelniacz": {
-      text: "Часть польских глаголов требует Dopełniacz там, где русский ставит винительный.",
+      text: "Падеж дополнения зависит от глагола. После szukać, słuchać, używać и potrzebować в польском нужен родительный.",
       url: "/verbs/#rekcja"
     },
     "rekcja-przyimek": {
@@ -325,7 +325,7 @@ globalThis.GAME_DATA = {
       url: "/verbs/#rekcja"
     },
     "numeral-collective": {
-      text: "При детях, смешанных группах людей и некоторых словах без единственного числа образцовая норма требует собирательного числительного.",
+      text: "При небольшом количестве детей образцовая норма использует собирательное числительное. С существительным osoba используют обычное количественное.",
       url: "/numerals/#~собирательные"
     },
     "numeral-masculine-personal": {
@@ -337,11 +337,11 @@ globalThis.GAME_DATA = {
       url: "/people/#~типы-фамилии"
     },
     "passive-zostac": {
-      text: "Страдательный залог с zostać строится от совершенного вида, с być - от несовершенного.",
+      text: "Со zostać здесь нужно страдательное причастие совершенного вида. С być возможны причастия обоих видов: jest ustalony, jest ustalany.",
       url: "/verbs/#formy/~страдательныи-залог-zostac-byc-причастие"
     },
     "zeby-past-form": {
-      text: "После żeby глагол стоит в форме на -ł, а лицо выражено окончанием, присоединённым к самому союзу.",
+      text: "В конструкции желания с разными исполнителями лицо обозначено при żeby, а глагол принимает форму на -ł. В придаточном цели возможен инфинитив: Wstał, żeby otworzyć okno.",
       url: "/conjunctions/#~ze-или-zeby"
     },
     "masculine-personal-accusative": {
@@ -353,7 +353,7 @@ globalThis.GAME_DATA = {
       url: "/cases/#dop/sg/~dopelnienie-u"
     },
     "dop-a-ending": {
-      text: "Часть мужских неодушевлённых берёт в родительном окончание -a: это отдельные слова, месяцы, инструменты и польские города.",
+      text: "У части неодушевлённых существительных мужского рода в родительном единственного окончание -a, у других -u. Форму конкретного слова лучше запоминать вместе с ним.",
       url: "/cases/#dop/sg/~dopelnienie-a"
     },
     "miej-alternation": {
@@ -365,7 +365,7 @@ globalThis.GAME_DATA = {
       url: "/cases/#miej/sg/~miejscownik-wyjatki"
     },
     "miej-k-g": {
-      text: "После заднеязычных k и g предложный оканчивается на -u, и смягчения не происходит.",
+      text: "У многих существительных мужского рода на согласную и среднего рода на -o после k или g предложный единственного имеет окончание -u.",
       url: "/cases/#miej/sg"
     },
     "narz-mi": {
@@ -381,7 +381,7 @@ globalThis.GAME_DATA = {
       url: "/cases/#cel/sg"
     },
     "conj-moc": {
-      text: "У móc основа чередуется: перед окончанием первого лица и третьего множественного стоит g, в остальных формах ż.",
+      text: "У móc в настоящем времени g появляется в первом лице единственного и третьем лице множественного. В остальных формах пишут ż.",
       url: "/verbs/#conj/~byc-отдельная-песня"
     },
     "conj-iv": {
@@ -393,7 +393,7 @@ globalThis.GAME_DATA = {
       url: "/verbs/#conj/~чередования-в-основе"
     },
     "conj-nasal-first-person": {
-      text: "Носовое ę на конце - признак первого лица единственного числа. Третье лицо единственного оканчивается на обычное -e.",
+      text: "В спряжении типа pisać окончания первого и третьего лица единственного различаются: в первом пишут -ę, в третьем -e.",
       url: "/verbs/#conj/~сводка-окончании"
     },
     "conj-ieja": {
@@ -405,7 +405,7 @@ globalThis.GAME_DATA = {
       url: "/verbs/#czasy/~будущее-совершенныи-вид-простое"
     },
     "future-compound-gender": {
-      text: "В составном будущем форма на -ł согласуется с родом говорящего, а вспомогательный глагол показывает лицо.",
+      text: "В составном будущем форма на -ł согласуется с подлежащим в роде и числе, а вспомогательный глагол показывает лицо.",
       url: "/verbs/#czasy/~будущее-несовершенныи-вид-составное"
     },
     "future-aspect-pair": {
@@ -450,7 +450,7 @@ globalThis.GAME_DATA = {
       url: "/particles/"
     },
     "replika-ironia": {
-      text: "Ироничное недоверие в польском выражается отдельным словом, а не интонацией при согласии.",
+      text: "Ищи реплику, которая сама по себе выражает недоверие. Реплики согласия могут прозвучать иронически за счёт интонации.",
       url: "/particles/"
     },
     "replika-istota": {
@@ -482,7 +482,7 @@ globalThis.GAME_DATA = {
       url: "/prepositions/"
     },
     "prep-obok-dop": {
-      text: "Предлоги места obok, niedaleko, oprócz требуют родительного падежа.",
+      text: "Предлоги obok, niedaleko и oprócz требуют родительного падежа. Oprócz значит «кроме».",
       url: "/prepositions/"
     },
     "neg-chciec-dop": {
@@ -494,7 +494,7 @@ globalThis.GAME_DATA = {
       url: "/negation/#~nie-ma-или-nie-jest"
     },
     "neg-mnozhestvennoe": {
-      text: "При отрицании родительный требуется и во множественном числе.",
+      text: "При отрицании винительный прямого дополнения обычно заменяется родительным, в том числе во множественном числе.",
       url: "/negation/#~родительныи-при-отрицании"
     },
     "pron-celownik-ona": {
@@ -502,7 +502,7 @@ globalThis.GAME_DATA = {
       url: "/pronouns/#~личные"
     },
     "pron-po-przyimku-miej": {
-      text: "После предлога местоимение третьего лица получает начальное n-, а падеж задаёт предлог.",
+      text: "В конструкции rozmawiać o нужен местный падеж. Вспомни форму местоимения ona после предлога: она начинается с n-.",
       url: "/pronouns/#~личные"
     },
     "pron-wskazujacy-dop": {
@@ -518,7 +518,7 @@ globalThis.GAME_DATA = {
       url: "/verbs/#rekcja"
     },
     "rekcja-o-bier": {
-      text: "Глаголы заботы и просьбы идут с предлогом o и винительным падежом.",
+      text: "В сочетаниях dbać o, martwić się o, prosić o и pytać o предлог управляет винительным падежом.",
       url: "/verbs/#rekcja"
     },
     "rekcja-w-miej": {
@@ -534,7 +534,7 @@ globalThis.GAME_DATA = {
       url: "/verbs/#rekcja"
     },
     "miej-oj-u": {
-      text: "У слов на -ój предложный оканчивается на -u, а ó в основе переходит в o.",
+      text: "У многих слов на -ój местный падеж единственного оканчивается на -u. Чередование зависит от слова: o spokoju, o zbóju.",
       url: "/cases/#miej/sg"
     },
     "conj-wy-cie": {
@@ -546,7 +546,7 @@ globalThis.GAME_DATA = {
       url: "/verbs/#conj/~byc-отдельная-песня"
     },
     "order-klityki": {
-      text: "Краткие безударные формы mi, ci, go, mu не открывают нейтральную фразу и держатся рядом с глаголом. Для выделения берут полную форму: mnie, tobie, jego.",
+      text: "Безударные mi, ci, go, mu не открывают нейтральную фразу. Для контрастного ударения есть полные формы: mnie, tobie, jego, jemu.",
       url: "/word-order/#~клитики-mi-ci-go-mu-sie"
     },
     "order-sie": {
@@ -558,7 +558,7 @@ globalThis.GAME_DATA = {
       url: "/word-order/#~тема-и-новое-сообщение"
     },
     "order-przymiotnik": {
-      text: "Прилагательное, которое называет вид или тип, стоит после существительного; прилагательное качества - перед ним.",
+      text: "В названиях видов определение часто стоит после существительного: szkoła podstawowa. Порядок в устойчивом сочетании лучше запомнить целиком.",
       url: "/word-order/#~прилагательное-качество-или-тип"
     },
     "ktory-przypadek": {
@@ -566,7 +566,7 @@ globalThis.GAME_DATA = {
       url: "/questions/#~ktory-как-относительное-местоимение"
     },
     "ze-zeby": {
-      text: "Że вводит факт, а желание, просьба или цель вводятся союзом żeby.",
+      text: "С żeby можно выразить просьбу или цель. Союз że вводит содержание сообщения, мысли или надежды.",
       url: "/conjunctions/#~ze-или-zeby"
     },
     "gdyby-warunek": {
@@ -578,7 +578,7 @@ globalThis.GAME_DATA = {
       url: "/verbs/#tryby/~куда-прилипает-by"
     },
     "pytanie-posrednie": {
-      text: "Косвенный вопрос «да или нет» вводится союзом czy, дальше порядок слов как в утверждении.",
+      text: "Вопрос с ответом «да» или «нет» внутри другой фразы вводится особым союзом. Содержание сообщения передают другим союзом.",
       url: "/questions/#~прямои-и-косвенныи-вопрос"
     }
   },
@@ -679,7 +679,7 @@ globalThis.GAME_DATA = {
       context: "cukier", prompt: "Poproszę kawę bez ___.",
       options: ["cukru", "cukier", "cukrem", "cukrze"],
       answer: "cukru",
-      explanation: "Bez требует родительного: bez cukru. В косвенных формах cukier теряет e в основе: cukru, cukrem, cukrze.",
+      explanation: "Bez требует родительного: bez cukru. Сравни формы с e и без него: widzę cukier, bez cukru, z cukrem.",
       ruleId: "prep-bez-genitive", lemmas: ["bez", "cukier"],
       drill: {deck: "prepositions", filter: {topic: "government"}},
       src: "WSJP PAN: bez II, cukier; GAMES-LINGUIST-AUDIT 2026-09-14"
@@ -717,11 +717,11 @@ globalThis.GAME_DATA = {
     },
     {
       id: "mil-przeczytalem-caly-tekst", tier: 3, level: 1, topic: "Вид: процесс и результат",
-      context: "мужчина отвечает на вопрос «Skończyłeś?»",
+      context: "выберите глагол, который сам выражает, что мужчина дочитал текст до конца",
       prompt: "Wczoraj ___ cały tekst.",
       options: ["przeczytałem", "czytałem", "przeczytam", "czytam"],
       answer: "przeczytałem",
-      explanation: "На вопрос о завершении отвечает совершенный вид: przeczytałem. Czytałem сообщает о занятии, но не о том, что текст дочитан, и как ответ на «Skończyłeś?» звучит уклончиво. Przeczytam - будущее, czytam - настоящее.",
+      explanation: "Przeczytałem прямо сообщает о завершении чтения. Из Czytałem cały tekst иногда можно понять, что человек дочитал его, но форма czytałem сама завершения не выражает. Przeczytam - будущее, czytam - настоящее.",
       ruleId: "aspect-completed-text", lemmas: ["czytać", "przeczytać"],
       drill: {deck: "verbs", filter: {tense: "past"}},
       src: "WSJP PAN: przeczytać (książkę), czytać; GAMES-LINGUIST-AUDIT 2026-09-14"
@@ -740,7 +740,7 @@ globalThis.GAME_DATA = {
       context: "okno", prompt: "W budynku jest dwadzieścia jeden ___.",
       options: ["okien", "okno", "okna", "oknami"],
       answer: "okien",
-      explanation: "После dwadzieścia jeden нужен родительный множественного: okien. Конечное jeden в составном числительном не требует единственного числа, в отличие от одиночного jedno okno.",
+      explanation: "В W budynku jest dwadzieścia jeden okien существительное стоит в родительном множественного. Конечное jeden в составном числе не действует как одиночное jedno в jedno okno.",
       ruleId: "compound-numeral-one", lemmas: ["jeden", "okno"],
       src: "Poradnia PWN: Orzeczenie przy podmiocie liczebnikowo-rzeczownikowym; WSJP PAN: okno; GAMES-LINGUIST-AUDIT 2026-09-14"
     },
@@ -756,7 +756,7 @@ globalThis.GAME_DATA = {
     },
     {
       id: "mil-gdybym-przyszlabym", tier: 3, level: 1, topic: "Условное наклонение",
-      context: "говорит женщина",
+      context: "женщина говорит о том, что сделала бы сама",
       prompt: "Gdybym znała adres, ___ do ciebie.",
       options: ["przyszłabym", "przyszedłbym", "przyszłaby", "przyjdę"],
       answer: "przyszłabym",
@@ -766,10 +766,10 @@ globalThis.GAME_DATA = {
     },
     {
       id: "mil-czas-godzina", tier: 1, topic: "Ложные друзья",
-      prompt: "Как по-польски «час»?",
+      prompt: "Как по-польски «час», если речь о 60 минутах?",
       options: ["godzina", "czas", "chwila", "pora"],
       answer: "godzina",
-      explanation: "czas и «час» - ложные друзья: czas значит «время», а час - godzina.",
+      explanation: "Единица времени в 60 минут называется godzina. Польское czas значит «время» и в контексте может соответствовать русскому «пора».",
       ruleId: "ff-czas",
       lemmas: ["czas", "godzina"],
       drill: {deck: "falsefriends", filter: {topic: "time"}},
@@ -835,7 +835,7 @@ globalThis.GAME_DATA = {
       prompt: "___ muzeum jest zamknięte.",
       options: ["To", "Ten", "Ta", "Te"],
       answer: "To",
-      explanation: "Заимствования на -um среднего рода и в единственном числе не склоняются: to muzeum.",
+      explanation: "Muzeum среднего рода. В единственном числе оно не склоняется: to muzeum, w muzeum.",
       ruleId: "rod-um",
       lemmas: ["muzeum"]
     },
@@ -886,7 +886,7 @@ globalThis.GAME_DATA = {
       context: "student", prompt: "To są nasi nowi ___.",
       options: ["studenci", "studentów", "studentami", "studentach"],
       answer: "studenci",
-      explanation: "Мужско-личный именительный множественного: studenci, с чередованием t в ci.",
+      explanation: "В именительном множественного у student звук t чередуется с мягким ć. Перед окончанием -i эту согласную пишут буквой c: studenci.",
       ruleId: "mos-mianownik",
       lemmas: ["student"],
       drill: {deck: "nouns", filter: {case: "mian", number: "pl"}},
@@ -927,7 +927,7 @@ globalThis.GAME_DATA = {
     },
     {
       id: "mil-na-poczte", tier: 2, topic: "Предлоги: место и направление",
-      context: "poczta", prompt: "Idę na ___.",
+      context: "poczta, единственное число", prompt: "Idę na ___.",
       options: ["pocztę", "poczcie", "poczty", "pocztą"],
       answer: "pocztę",
       explanation: "Куда? Na + винительный: na pocztę.",
@@ -960,10 +960,10 @@ globalThis.GAME_DATA = {
     },
     {
       id: "mil-nikt-nie-dzwoni", tier: 2, topic: "Отрицание",
-      prompt: "Czy ktoś dzwoni? Nie, ___ nie dzwoni.",
+      prompt: "Czy ktoś dzwoni do lekarza? Nie, ___ nie dzwoni do lekarza.",
       options: ["nikt", "nic", "nikogo", "niczego"],
       answer: "nikt",
-      explanation: "С полным сказуемым нужен именительный отрицательного местоимения: nikt nie dzwoni.",
+      explanation: "Вопрос о том, звонит ли кто-нибудь врачу. Для лица в роли подлежащего нужна отрицательная форма именительного: nikt nie dzwoni.",
       ruleId: "neg-podwojne",
       lemmas: ["nikt"],
       drill: {deck: "negation", filter: {topic: "negative"}},
@@ -1015,7 +1015,7 @@ globalThis.GAME_DATA = {
     },
     {
       id: "mil-jedziemy-pociagiem", tier: 2, topic: "Narzędnik",
-      context: "pociąg", prompt: "Jedziemy nad morze ___.",
+      context: "pociąg, единственное число", prompt: "Jedziemy nad morze ___.",
       options: ["pociągiem", "pociąg", "pociągu", "pociągami"],
       answer: "pociągiem",
       explanation: "Средство передвижения стоит в творительном без предлога: pociągiem.",
@@ -1040,7 +1040,7 @@ globalThis.GAME_DATA = {
       context: "książki", prompt: "Mam pięć ___.",
       options: ["książek", "książki", "książkę", "książkami"],
       answer: "książek",
-      explanation: "После пяти и больше существительное стоит в Dopełniacz множественного: pięć książek.",
+      explanation: "После pięć здесь нужен родительный множественного: pięć książek. Сравни dwadzieścia dwie książki.",
       ruleId: "num-5-dop",
       lemmas: ["książka"],
       drill: {deck: "nouns", filter: {case: "dop", number: "pl"}},
@@ -1057,7 +1057,7 @@ globalThis.GAME_DATA = {
     },
     {
       id: "mil-panie-prosze", tier: 2, topic: "Wołacz",
-      context: "pan", prompt: "___, proszę zamknąć drzwi.",
+      context: "pan, звательный падеж", prompt: "___, proszę zamknąć drzwi.",
       options: ["Panie", "Pan", "Pana", "Panu"],
       answer: "Panie",
       explanation: "Прямое обращение к мужчине ставится в Wołacz: panie.",
@@ -1071,7 +1071,7 @@ globalThis.GAME_DATA = {
       context: "pies", prompt: "Widzę ___.",
       options: ["psa", "pies", "psu", "psem"],
       answer: "psa",
-      explanation: "У одушевлённого мужского винительный совпадает с родительным, а основа теряет e: pies даёт psa.",
+      explanation: "У pies винительный единственного совпадает с родительным: widzę psa, nie ma psa. В форме psa выпадает e.",
       ruleId: "bier-odushevl",
       lemmas: ["pies"],
       drill: {deck: "nouns", filter: {case: "bier", number: "sg"}},
@@ -1134,7 +1134,7 @@ globalThis.GAME_DATA = {
     },
     {
       id: "mil-dzwonie-do-brata", tier: 3, level: 3, topic: "Управление: предлог вместо падежа",
-      context: "brat", prompt: "Dzwonię ___.",
+      context: "brat, звонят именно ему", prompt: "Dzwonię ___.",
       options: ["do brata", "bratu", "brata", "z bratem"],
       answer: "do brata",
       explanation: "Русское «звонить кому» тянет к Celownik, но польский требует do + Dopełniacz.",
@@ -1145,10 +1145,10 @@ globalThis.GAME_DATA = {
     },
     {
       id: "mil-czekam-na-autobus", tier: 3, level: 3, topic: "Управление: предлог вместо падежа",
-      context: "autobus", prompt: "Czekam ___.",
+      context: "на остановке ждёте, когда приедет автобус", prompt: "Czekam ___.",
       options: ["na autobus", "autobusu", "na autobusie", "autobusem"],
       answer: "na autobus",
-      explanation: "Czekać na + Biernik. Русское «ждать автобуса» без предлога не переносится.",
+      explanation: "Когда ждёшь прибытия автобуса, употребляй czekać na + Biernik: czekam na autobus.",
       ruleId: "rekcja-przyimek",
       lemmas: ["czekać", "autobus"],
       drill: {deck: "government", filter: {topic: "verb", trap: "trap"}},
@@ -1189,7 +1189,7 @@ globalThis.GAME_DATA = {
     },
     {
       id: "mil-martwie-sie-o-ciebie", tier: 3, level: 3, topic: "Управление: местоимения",
-      context: "ty", prompt: "Martwię się ___.",
+      context: "переживаю за тебя; используйте сочетание с предлогом", prompt: "Martwię się ___.",
       options: ["o ciebie", "o tobie", "ciebie", "tobą"],
       answer: "o ciebie",
       explanation: "Martwić się o + Biernik, а не o + Miejscownik: martwię się o ciebie.",
@@ -1230,15 +1230,15 @@ globalThis.GAME_DATA = {
       prompt: "Raport został ___ wczoraj.",
       options: ["napisany", "pisany", "napisano", "napisał"],
       answer: "napisany",
-      explanation: "Zostać сочетается с причастием совершенного вида: został napisany. Pisany - причастие несовершенного вида, оно идёт с był. Napisano - безличная форма, napisał - обычное прошедшее.",
+      explanation: "В этой конструкции нужен совершенный вид: raport został napisany. Pisany описывает процесс: raport był pisany. О состоянии готового отчёта можно сказать raport był już napisany.",
       ruleId: "passive-zostac", lemmas: ["napisać", "zostać"]
     },
     {
-      id: "mil-zebys-zadzwonil", tier: 3, level: 3, topic: "Придаточное цели",
+      id: "mil-zebys-zadzwonil", tier: 3, level: 3, topic: "Как выразить желание",
       prompt: "Chcę, żebyś ___ do mnie jutro.",
       options: ["zadzwonił", "zadzwonić", "zadzwonisz", "zadzwoniłeś"],
       answer: "zadzwonił",
-      explanation: "После żeby глагол принимает форму на -ł, а лицо уже выражено в самом союзе: żebyś zadzwonił. Инфинитив возможен только при совпадении подлежащих: chcę zadzwonić.",
+      explanation: "Желание адресовано собеседнику. В żebyś уже обозначено второе лицо, поэтому здесь нужна форма zadzwonił. Для собственного действия достаточно инфинитива: chcę zadzwonić.",
       ruleId: "zeby-past-form", lemmas: ["zadzwonić", "żeby"]
     },
     {
@@ -1302,7 +1302,7 @@ globalThis.GAME_DATA = {
       prompt: "Klucze leżą na ___.",
       options: ["biurku", "biurko", "biurka", "biurkiem"],
       answer: "biurku",
-      explanation: "После k предложный оканчивается на -u и смягчения не происходит: na biurku.",
+      explanation: "У слова biurko в предложном единственного окончание -u: na biurku.",
       ruleId: "miej-k-g", lemmas: ["biurko"],
       drill: {deck: "nouns", filter: {case: "miej", number: "sg"}},
       drillKey: "biurko|miej|sg"
@@ -1379,7 +1379,7 @@ globalThis.GAME_DATA = {
       prompt: "Ona ___ list do babci.",
       options: ["pisze", "piszę", "piszesz", "piszą"],
       answer: "pisze",
-      explanation: "Третье лицо единственного оканчивается на обычное -e: pisze. Форма с носовым ę - это я: piszę.",
+      explanation: "У pisać формы различаются последней буквой: ja piszę, ona pisze.",
       ruleId: "conj-nasal-first-person", lemmas: ["pisać"],
       drill: {deck: "verbs", filter: {tense: "present"}},
       drillKey: "pisać|present|2"
@@ -1408,7 +1408,7 @@ globalThis.GAME_DATA = {
     },
     {
       id: "mil-bede-pracowala", tier: 3, level: 2, topic: "Будущее время",
-      context: "pracować, говорит женщина",
+      context: "женщина говорит о себе: pracować",
       prompt: "Jutro ___ przez cały dzień.",
       options: ["będę pracowała", "będę pracował", "będzie pracowała", "pracowałam"],
       answer: "będę pracowała",
@@ -1523,11 +1523,11 @@ globalThis.GAME_DATA = {
     },
     {
       id: "mil-akurat", tier: 3, level: 2, topic: "Разговорные реплики",
-      context: "иронично не верите сказанному",
+      context: "в ответ на сомнительное обещание нужна реплика недоверия, узнаваемая без иронической интонации",
       prompt: "Как сказать «ага, как же»?",
       options: ["Akurat", "No jasne", "Oczywiście", "Zgoda"],
       answer: "Akurat",
-      explanation: "Akurat выражает ироничное недоверие. Остальные три - обычное согласие разной степени.",
+      explanation: "Akurat как отдельная реплика передаёт недоверие. No jasne и Oczywiście буквально выражают согласие, но интонация может придать им иронический смысл.",
       ruleId: "replika-ironia", lemmas: ["akurat"],
       drill: {deck: "phrases", filter: {topic: "reply"}},
       drillKey: "phrase-ага-как-же"
@@ -1549,7 +1549,7 @@ globalThis.GAME_DATA = {
       prompt: "Как сказать «заодно, раз уж зашла речь»?",
       options: ["Przy okazji", "Tak naprawdę", "Wiesz co", "Jakoś"],
       answer: "Przy okazji",
-      explanation: "Przy okazji присоединяет попутное дело. Wiesz co меняет тему, Jakoś смягчает отказ.",
+      explanation: "Przy okazji вводит попутную просьбу или вопрос. Jakoś здесь отвлекающий вариант со значением «как-то, каким-то образом».",
       ruleId: "replika-pri-sluchae", lemmas: ["przy okazji"],
       drill: {deck: "phrases", filter: {topic: "link"}},
       drillKey: "phrase-заодно-раз-уж-зашла-речь"
@@ -1604,7 +1604,7 @@ globalThis.GAME_DATA = {
       prompt: "Rozmawiamy o ___.",
       options: ["pogodzie", "pogoda", "pogody", "pogodą"],
       answer: "pogodzie",
-      explanation: "O в значении темы требует предложного: o pogodzie, с чередованием d в dz.",
+      explanation: "В rozmawiać o тема стоит в местном падеже. В форме pogodzie звук d чередуется с мягким dź, который перед e пишется dzi.",
       ruleId: "prep-o-miej", lemmas: ["o", "pogoda"],
       drill: {deck: "prepositions", filter: {topic: "government"}},
       drillKey: "prepgo-7"
@@ -1633,7 +1633,7 @@ globalThis.GAME_DATA = {
     },
     {
       id: "mil-nie-ma-mleka", tier: 2, topic: "Отрицание",
-      context: "настоящее время",
+      context: "сообщите об отсутствии молока безлично",
       prompt: "W lodówce ___ mleka.",
       options: ["nie ma", "nie jest", "nie mam", "nie są"],
       answer: "nie ma",
@@ -1658,7 +1658,7 @@ globalThis.GAME_DATA = {
       prompt: "Daję Ani książkę. Daję ___ książkę.",
       options: ["jej", "ją", "nią", "niej"],
       answer: "jej",
-      explanation: "Кому? Дательный третьего лица женского рода - jej. Ją - винительный, nią и niej идут после предлога.",
+      explanation: "В ответе на komu? нужна форма jej: daję jej książkę. Ją - винительный. Nią встречается и без предлога в творительном: opiekuję się nią.",
       ruleId: "pron-celownik-ona", lemmas: ["ona"],
       drill: {deck: "pronouns", filter: {topic: "personal"}},
       drillKey: "pron-3"
@@ -1668,7 +1668,7 @@ globalThis.GAME_DATA = {
       prompt: "Rozmawiam o Ani. Rozmawiam o ___.",
       options: ["niej", "jej", "nią", "ją"],
       answer: "niej",
-      explanation: "После предлога появляется n-, а o требует предложного: o niej. Форма nią - творительный.",
+      explanation: "В rozmawiać o тема стоит в местном падеже: rozmawiam o niej. Сравни винительный: walczę o nią. В обоих примерах форма после o начинается с n-.",
       ruleId: "pron-po-przyimku-miej", lemmas: ["o"],
       drill: {deck: "pronouns", filter: {topic: "personal"}},
       drillKey: "pron-4"
@@ -1685,7 +1685,8 @@ globalThis.GAME_DATA = {
       drillKey: "pron-11"
     },
     {
-      id: "mil-maria-sama", tier: 2, topic: "Возвратные местоимения",
+      id: "mil-maria-sama", tier: 2, topic: "Местоимения",
+      context: "Мария сделала это без чужой помощи",
       prompt: "Maria zrobiła to ___.",
       options: ["sama", "sam", "samo", "sami"],
       answer: "sama",
@@ -1755,7 +1756,7 @@ globalThis.GAME_DATA = {
       prompt: "Czekam w ___.",
       options: ["pokoju", "pokój", "pokoje", "pokojem"],
       answer: "pokoju",
-      explanation: "У слов на -ój предложный оканчивается на -u, а ó переходит в o: pokój даёт pokoju.",
+      explanation: "Местный падеж единственного числа слова pokój: w pokoju. В этой форме ó чередуется с o.",
       ruleId: "miej-oj-u", lemmas: ["pokój"],
       drill: {deck: "nouns", filter: {case: "miej", number: "sg"}},
       drillKey: "pokój|miej|sg"
@@ -1788,7 +1789,7 @@ globalThis.GAME_DATA = {
       id: "det-nasze-liceum", tier: 1, topic: "Род существительных",
       text: "{Nasze|Nasz} liceum ma sto lat.",
       options: ["Nasze", "Nasza", "Naszego"],
-      explanation: "Заимствования на -um среднего рода, хотя русское «лицей» мужского: nasze liceum.",
+      explanation: "Liceum среднего рода, поэтому nasze liceum. Русское «лицей» мужского рода.",
       ruleId: "rod-um", lemmas: ["liceum", "nasz"],
       src: "ROD_ZNAK, ROD_DIFF (muzeum)"
     },
@@ -1932,7 +1933,7 @@ globalThis.GAME_DATA = {
       id: "det-kolezanki-byly", tier: 1, topic: "Прошедшее время",
       text: "Moje koleżanki {były|byli} wczoraj w kinie.",
       options: ["były", "była", "byłyśmy"],
-      explanation: "Форма на -li только для групп с мужчиной. Koleżanki - одни женщины: były.",
+      explanation: "Koleżanki - подлежащее женского рода во множественном, поэтому форма на -ły: były.",
       ruleId: "past-nonmasculine-pl", lemmas: ["koleżanka", "być"],
       drill: {deck: "verbs", filter: {tense: "past"}}, drillKey: "być|past|12",
       src: "PAST; ROD_M"
@@ -1959,7 +1960,7 @@ globalThis.GAME_DATA = {
       id: "det-brat-jest-lekarzem", tier: 1, topic: "Творительный падеж",
       text: "Mój brat {jest lekarzem|jest lekarz}.",
       options: ["jest lekarzem", "jest lekarza", "jest lekarzowi"],
-      explanation: "Профессия после być стоит в творительном: jest lekarzem. Именительный возможен только с to: Mój brat to lekarz.",
+      explanation: "Название профессии после jest в этом предложении стоит в творительном: mój brat jest lekarzem. Сравни другую конструкцию: mój brat to lekarz.",
       ruleId: "byc-narz-rola", lemmas: ["lekarz", "być"],
       drill: {deck: "nouns", filter: {case: "narz", number: "sg"}}, drillKey: "lekarz|narz|sg",
       src: "NIEMA_JEST: On nie jest lekarzem - как и в утверждении, jest + Narzędnik"
@@ -1968,7 +1969,7 @@ globalThis.GAME_DATA = {
       id: "det-jezdze-autobusem", tier: 1, topic: "Творительный падеж",
       text: "Codziennie jeżdżę do pracy {autobusem|na autobusie}.",
       options: ["autobusem", "autobusowi", "z autobusem"],
-      explanation: "Транспорт - творительный без предлога: jeżdżę autobusem. Русское «на автобусе» в польский не переносится.",
+      explanation: "О поездке на автобусе говорят jeżdżę autobusem: название транспорта здесь в творительном без предлога.",
       ruleId: "narz-srodek", lemmas: ["autobus", "jeździć"],
       drill: {deck: "nouns", filter: {case: "narz", number: "sg"}}, drillKey: "autobus|narz|sg",
       src: "cases, Narzędnik: транспорт идёт без предлога, jadę autobusem"
@@ -1977,7 +1978,7 @@ globalThis.GAME_DATA = {
       id: "det-madre-corki", tier: 1, topic: "Согласование прилагательного",
       text: "Moje córki są bardzo {mądre|mądrzy}.",
       options: ["mądre", "mądra", "mądrymi"],
-      explanation: "Mądrzy - форма для мужчин и смешанных групп. О дочерях: mądre.",
+      explanation: "Прилагательное согласуется с существительным: moje córki są mądre. Сравни moi synowie są mądrzy и moje dzieci są mądre.",
       ruleId: "adj-rod", lemmas: ["córka", "mądry"],
       drill: {deck: "adjectives", filter: {kind: "case", gender: "nmos"}},
       src: "adjectives: мн. мужско-личное и остальное"
@@ -1986,7 +1987,7 @@ globalThis.GAME_DATA = {
       id: "det-mam-starszego-brata", tier: 1, topic: "Винительный падеж",
       text: "Mam {starszego brata|starszy brat}.",
       options: ["starszego brata", "starszym bratem", "starszemu bratu"],
-      explanation: "Mieć требует винительного, а у одушевлённых мужского рода он совпадает с родительным: mam brata. Именительный подсказывает русское «у меня есть брат».",
+      explanation: "Mieć требует винительного. В единственном числе у brat он совпадает с родительным: mam starszego brata.",
       ruleId: "bier-odushevl", lemmas: ["brat", "starszy", "mieć"],
       drill: {deck: "nouns", filter: {case: "bier", number: "sg"}},
       src: "cases, Biernik: одушевлённые мужского рода = Dopełniacz"
@@ -2030,7 +2031,7 @@ globalThis.GAME_DATA = {
       id: "det-dzieci-bawily", tier: 2, topic: "Прошедшее время",
       text: "{Dzieci bawiły|Dzieci bawili} się w ogrodzie.",
       options: ["Dzieci bawiły", "Dzieci bawiło", "Dzieci bawiła"],
-      explanation: "Dzieci - не мужско-личная группа, хотя это люди: dzieci bawiły się. Форма на -li только для групп с мужчинами.",
+      explanation: "Dzieci требует формы на -ły независимо от пола детей: dzieci bawiły się. С существительным chłopcy нужна форма на -li: chłopcy bawili się.",
       ruleId: "past-nonpersonal-pl", lemmas: ["dziecko", "bawić się"],
       drill: {deck: "verbs", filter: {tense: "past"}},
       src: "ROD_M; pronouns: wszystkie dzieci wróciły"
@@ -2048,7 +2049,7 @@ globalThis.GAME_DATA = {
       id: "det-do-kina", tier: 2, topic: "Предлоги",
       text: "Idziemy dziś {do kina|w kino}.",
       options: ["do kina", "w kinie", "do kinie"],
-      explanation: "Куда: в здание - do с родительным. Русское «в кино» с винительным в польский не переносится: idziemy do kina.",
+      explanation: "С названием kino направление выражают через do с родительным: idziemy do kina. Сравни idziemy na pocztę.",
       ruleId: "prep-do-budynek", lemmas: ["kino", "iść"],
       drill: {deck: "prepositions", filter: {topic: "government"}}, drillKey: "prepgo-1",
       src: "PREPS: do + Dopełniacz, куда"
@@ -2067,7 +2068,7 @@ globalThis.GAME_DATA = {
       id: "det-dwadziescia-dwa-lata", tier: 2, topic: "Числительные",
       text: "Mam dwadzieścia {dwa lata|dwa lat}.",
       options: ["dwa lata", "dwa roku", "dwa rok"],
-      explanation: "Решает последнее слово числа: на dwa, trzy, cztery - lata, на остальные - lat. Mam 22 lata, но mam 25 lat.",
+      explanation: "О возрасте: mam rok, mam dwa lata, mam dwanaście lat. В составных числах смотри на последнее слово: dwadzieścia dwa lata, dwadzieścia pięć lat.",
       ruleId: "num-2-4", lemmas: ["rok", "dwa"],
       src: "numerals, возраст: rok · lata · lat - mam 21 lat, 22 lata, 25 lat"
     },
@@ -2093,7 +2094,7 @@ globalThis.GAME_DATA = {
       id: "det-piec-zlotych", tier: 2, topic: "Числительные",
       text: "Za bilet zapłaciłem {pięć złotych|pięć złote}.",
       options: ["pięć złotych", "pięć złotymi", "pięć złotym"],
-      explanation: "С пяти и дальше существительное стоит в родительном множественного, кроме чисел, оканчивающихся на два, три, четыре (22 złote): dwa złote, но pięć złotych.",
+      explanation: "При подсчёте: dwa złote, pięć złotych, dwanaście złotych. При составном числе с последним словом dwa, trzy или cztery: dwadzieścia dwa złote.",
       ruleId: "num-5-dop", lemmas: ["złoty", "pięć"],
       src: "numerals, деньги: złoty · złote · złotych - 2 złote, 5 złotych"
     },
@@ -2128,7 +2129,7 @@ globalThis.GAME_DATA = {
       id: "det-ile-osob", tier: 2, topic: "Числительные",
       text: "Ile {osób|osoby} przyszło na spotkanie?",
       options: ["osób", "osobom", "osobami"],
-      explanation: "После ile в роли подлежащего существительное стоит в родительном множественного, а глагол в среднем роде: ile osób przyszło.",
+      explanation: "Здесь считают людей, поэтому после ile нужен родительный множественного osób. Сказуемое в среднем роде единственного: Ile osób przyszło?",
       ruleId: "ile-dop", lemmas: ["osoba", "ile"],
       src: "numerals: ile osób, ile lat; Ilu ludzi przyszło?"
     },
@@ -2177,7 +2178,7 @@ globalThis.GAME_DATA = {
       id: "det-wiekszy-dom", tier: 2, topic: "Сравнение",
       text: "Ten dom jest {większy|bardziej duży} niż nasz.",
       options: ["większy", "większe", "największy"],
-      explanation: "Duży образует сравнительную степень от другой основы: większy. Bardziej с этим прилагательным не используется.",
+      explanation: "Когда сравниваем два предмета по размеру, нужна сравнительная степень от другой основы: duży → większy.",
       ruleId: "adj-stopien", lemmas: ["duży", "dom"],
       drill: {deck: "adjectives", filter: {kind: "degree"}}, drillKey: "duży|degree|степень сравнения|сравнительная",
       src: "adjectives: нерегулярные степени сравнения"
@@ -2185,9 +2186,9 @@ globalThis.GAME_DATA = {
     {
       id: "det-gdzie-byles", tier: 2, topic: "Прошедшее время",
       text: "Gdzie {byłeś|ty był} wczoraj?",
-      context: "спрашивают друга",
+      context: "спрашивают одного друга, где был он сам",
       options: ["byłeś", "byłem", "byliście"],
-      explanation: "Лицо в прошедшем времени выражает окончание глагола: byłeś. Одно był - это «он был».",
+      explanation: "В этом вопросе окончание второго лица -ś присоединяется к форме był: Gdzie byłeś wczoraj?",
       ruleId: "past-person-ending", lemmas: ["być"],
       drill: {deck: "verbs", filter: {tense: "past"}}, drillKey: "być|past|2",
       src: "PAST: ty robiłeś"
@@ -2367,7 +2368,7 @@ globalThis.GAME_DATA = {
       id: "det-pieciu-studentow", tier: 3, topic: "Числительные",
       text: "{Pięciu studentów|Pięć studentów} zdało egzamin.",
       options: ["Pięciu studentów", "Pięciu studentami", "Pięciom studentom"],
-      explanation: "О мужчинах числительное берёт мужско-личную форму: pięciu studentów zdało. Pięć - для остальных: pięć studentek.",
+      explanation: "О мужчинах: pięciu studentów zdało. О студентках: pięć studentek zdało. С детьми употребляют собирательное числительное: pięcioro dzieci.",
       ruleId: "num-mos-pieciu", lemmas: ["pięć", "student"],
       src: "MOSNUM: pięciu studentów, глагол в ср. роде ед. ч.; numerals: начиная с пяти он единственный"
     },
@@ -2393,7 +2394,7 @@ globalThis.GAME_DATA = {
       text: "Chcę, {żebyś przyszedł|żeby ty przyszedł} jutro.",
       context: "обращаются к мужчине",
       options: ["żebyś przyszedł", "żebyś przyjdziesz", "żeby przyszedłeś"],
-      explanation: "После żeby глагол стоит в форме на -ł, а лицо присоединяется к самому союзу: żebyś przyszedł.",
+      explanation: "В żebyś уже выражено второе лицо. Обращаясь к мужчине, говорят chcę, żebyś przyszedł jutro.",
       ruleId: "zeby-past-form", lemmas: ["żeby", "przyjść"],
       src: "conjunctions: Chcę, żebyś przyszedł; żebym, żebyś, żebyśmy"
     },
@@ -2426,8 +2427,8 @@ globalThis.GAME_DATA = {
   zdanie: [
     {
       id: "zd-dziekuje-wam-za-zaproszenie", tier: 1, topic: "Управление глаголов",
-      prompt: "Спасибо вам за приглашение.", context: "нейтрально, без выделения",
-      answers: ["Dziękuję wam za zaproszenie.", "Za zaproszenie wam dziękuję.", "Za zaproszenie dziękuję wam."],
+      prompt: "Спасибо вам за приглашение.", context: "поставьте «вам» рядом с глаголом",
+      answers: ["Dziękuję wam za zaproszenie.", "Za zaproszenie wam dziękuję.", "Za zaproszenie dziękuję wam.", "Wam dziękuję za zaproszenie."],
       extra: ["was"],
       explanation: "Dziękować требует дательного: dziękuję wam. Was - винительный, его подсказывает русское «благодарю вас». За что благодарят, можно назвать и в начале фразы.",
       ruleId: "rekcja-dziekowac", lemmas: ["dziękować", "wy", "zaproszenie"],
@@ -2456,10 +2457,10 @@ globalThis.GAME_DATA = {
     },
     {
       id: "zd-codziennie-dzwonie-do-mamy", tier: 1, topic: "Управление: предлог вместо падежа",
-      prompt: "Я каждый день звоню маме.", context: "нейтрально, без выделения",
-      answers: ["Codziennie dzwonię do mamy.", "Dzwonię do mamy codziennie.", "Dzwonię codziennie do mamy.", "Do mamy dzwonię codziennie."],
+      prompt: "Я каждый день звоню маме.", context: "рассказываете о своей привычке",
+      answers: ["Codziennie dzwonię do mamy.", "Dzwonię do mamy codziennie.", "Dzwonię codziennie do mamy.", "Do mamy dzwonię codziennie.", "Do mamy codziennie dzwonię.", "Codziennie do mamy dzwonię."],
       extra: ["mamie"],
-      explanation: "Dzwonić управляет do с родительным: dzwonię do mamy. Mamie - дательный из русского «звоню маме». Codziennie свободно встаёт в начало, середину или конец.",
+      explanation: "Dzwonić управляет do с родительным: dzwonię do mamy. Mamie - дательный из русского «звоню маме». Можно начать с частоты звонков или с того, кому звонишь. Codziennie может стоять в начале, середине или конце.",
       ruleId: "rekcja-przyimek", lemmas: ["dzwonić", "mama", "codziennie"],
       drill: {deck: "government", filter: {topic: "verb"}}, drillKey: "rekcja-dzwonie-brat",
       src: "REKCJA: dzwonić do kogo? do + Dopełniacz"
@@ -2476,7 +2477,7 @@ globalThis.GAME_DATA = {
     },
     {
       id: "zd-prosimy-o-cisze", tier: 1, topic: "Управление: предлог вместо падежа",
-      prompt: "Просим тишины.", context: "нейтрально, без выделения",
+      prompt: "Просим тишины.", context: "обращаетесь к людям с просьбой соблюдать тишину",
       answers: ["Prosimy o ciszę.", "O ciszę prosimy."],
       extra: ["ciszy"],
       explanation: "Prosić управляет o с винительным: prosimy o ciszę. Ciszy - родительный из русского «просим тишины».",
@@ -2499,7 +2500,7 @@ globalThis.GAME_DATA = {
       prompt: "Начальника нет.",
       answers: ["Szefa nie ma.", "Nie ma szefa."],
       extra: ["jest"],
-      explanation: "Отсутствие передаёт безличное nie ma с родительным: szefa nie ma. Nie jest с родительным не сочетается: оно отрицает być при подлежащем в именительном, как в szef nie jest w biurze, и эта фраза сообщает не об отсутствии, а о том, где начальника нет.",
+      explanation: "Безличное nie ma требует родительного: Szefa nie ma. Можно сообщить об отсутствии и личным предложением с именительным: Szef nie jest w biurze.",
       ruleId: "neg-ma-jest", lemmas: ["szef", "nie ma"],
       drill: {deck: "negation", filter: {topic: "construction"}}, drillKey: "neg-4",
       src: "NIEMA_JEST"
@@ -2509,17 +2510,17 @@ globalThis.GAME_DATA = {
       prompt: "Я не знаю этих людей.",
       answers: ["Nie znam tych ludzi.", "Tych ludzi nie znam.", "Ludzi tych nie znam."],
       extra: ["ci", "ludzie"],
-      explanation: "При отрицании родительный нужен и во множественном: nie znam tych ludzi. Ci ludzie - именительный, так их можно назвать только подлежащим: ci ludzie mnie nie znają.",
+      explanation: "При отрицании родительный нужен и во множественном: nie znam tych ludzi. Ci ludzie - именительный, например в роли подлежащего: ci ludzie mnie nie znają.",
       ruleId: "neg-mnozhestvennoe", lemmas: ["znać", "ten", "ludzie"],
       drill: {deck: "negation", filter: {topic: "case"}},
       src: "negation: родительный при отрицании"
     },
     {
       id: "zd-znam-go-od-dawna", tier: 1, topic: "Личные местоимения",
-      prompt: "Я давно его знаю.", context: "нейтрально, без выделения",
+      prompt: "Я давно его знаю.", context: "используйте краткое местоимение",
       answers: ["Znam go od dawna.", "Od dawna go znam.", "Od dawna znam go."],
       extra: ["jego"],
-      explanation: "Без выделения ставится краткое go. Оно не открывает фразу и держится рядом с глаголом. Jego нужно для противопоставления: jego znam od dawna, a ją dopiero od roku.",
+      explanation: "В нейтральном образце удобно поставить go после глагола в Znam go od dawna или перед ним в Od dawna go znam. Для противопоставления нужна ударная форма: Jego znam od dawna, a ją dopiero od roku.",
       ruleId: "pron-bezudarne", lemmas: ["znać", "on"],
       drill: {deck: "pronouns", filter: {topic: "personal"}}, drillKey: "pron-1",
       src: "CLITICS; WORD-ORDER: нейтрально и с акцентом"
@@ -2586,10 +2587,10 @@ globalThis.GAME_DATA = {
     },
     {
       id: "zd-dzieci-ida-do-szkoly", tier: 1, topic: "Предлоги: место и направление",
-      prompt: "Дети идут в школу.", context: "нейтрально, без выделения",
-      answers: ["Dzieci idą do szkoły."],
+      prompt: "Дети идут в школу.", context: "начните с того, кто идёт в школу",
+      answers: ["Dzieci idą do szkoły.", "Dzieci do szkoły idą."],
       extra: ["w", "szkołę"],
-      explanation: "Направление в учреждение - do с родительным: do szkoły. W szkołę - калька русского «в школу».",
+      explanation: "Для «идти в школу» употребляется iść do szkoły. После do нужна форма родительного: szkoły.",
       ruleId: "prep-do-budynek", lemmas: ["iść", "dziecko", "szkoła"],
       drill: {deck: "prepositions", filter: {topic: "government"}}, drillKey: "prepgo-1",
       src: "PREPS: do + Dopełniacz, направление"
@@ -2599,17 +2600,17 @@ globalThis.GAME_DATA = {
       prompt: "Я возвращаюсь домой на трамвае.", context: "нейтрально, без выделения",
       answers: ["Wracam do domu tramwajem.", "Wracam tramwajem do domu.", "Do domu wracam tramwajem.", "Tramwajem wracam do domu."],
       extra: ["na", "tramwaju"],
-      explanation: "Средство передвижения - творительный без предлога: tramwajem. Na tramwaju повторяет русское «на трамвае».",
+      explanation: "О трамвае как средстве передвижения говорят tramwajem: wracam tramwajem. Na tramwaju не передаёт здесь нужного значения.",
       ruleId: "narz-srodek", lemmas: ["wracać", "dom", "tramwaj"],
       drill: {deck: "nouns", filter: {case: "narz", number: "sg"}},
       src: "cases: Narzędnik, средство передвижения"
     },
     {
       id: "zd-siostra-jest-pielegniarka", tier: 1, topic: "Творительный падеж",
-      prompt: "Моя сестра - медсестра.", context: "нейтрально, без выделения",
+      prompt: "Моя сестра - медсестра.", context: "начните с той, чью профессию называете",
       answers: ["Moja siostra jest pielęgniarką.", "Siostra moja jest pielęgniarką."],
       extra: ["pielęgniarka"],
-      explanation: "Профессия после być - творительный: jest pielęgniarką. Именительный подсказывает русское «сестра - медсестра», он возможен только после to: moja siostra to pielęgniarka.",
+      explanation: "Название профессии после jest стоит в творительном: moja siostra jest pielęgniarką. Нейтральный порядок - moja siostra, выразительный - siostra moja. Сравни другую конструкцию: moja siostra to pielęgniarka.",
       ruleId: "byc-narz-rola", lemmas: ["być", "siostra", "pielęgniarka"],
       drill: {deck: "nouns", filter: {case: "narz", number: "sg"}},
       src: "cases: Narzędnik, когда нужен"
@@ -2617,19 +2618,19 @@ globalThis.GAME_DATA = {
     {
       id: "zd-moi-rodzice-mieszkaja-na-wsi", tier: 1, topic: "Мужско-личные формы",
       prompt: "Мои родители живут в деревне.", context: "ответ на вопрос, где живут родители",
-      answers: ["Moi rodzice mieszkają na wsi.", "Rodzice moi mieszkają na wsi."],
+      answers: ["Moi rodzice mieszkają na wsi.", "Rodzice moi mieszkają na wsi.", "Moi rodzice na wsi mieszkają.", "Na wsi mieszkają moi rodzice.", "Na wsi moi rodzice mieszkają."],
       extra: ["moje"],
-      explanation: "Rodzice - группа, где есть мужчина, поэтому мужско-личное moi rodzice. Moje - форма для остальных групп: moje siostry.",
+      explanation: "Rodzice требует мужско-личной формы moi: moi rodzice. С другим существительным нужна другая форма: moje siostry.",
       ruleId: "mos-zaimki", lemmas: ["mój", "rodzice", "wieś"],
       drill: {deck: "pronouns", filter: {topic: "other"}},
       src: "adjectives: мужско-личное множественное"
     },
     {
       id: "zd-nasi-goscie-juz-przyszli", tier: 1, topic: "Мужско-личные формы",
-      prompt: "Наши гости уже пришли.", context: "нейтрально, без выделения",
-      answers: ["Nasi goście już przyszli.", "Już przyszli nasi goście.", "Goście nasi już przyszli.", "Przyszli już nasi goście.", "Już nasi goście przyszli.", "Już przyszli goście nasi."],
+      prompt: "Наши гости уже пришли.", context: "сообщаете, что ваши гости уже пришли",
+      answers: ["Nasi goście już przyszli.", "Już przyszli nasi goście.", "Goście nasi już przyszli.", "Przyszli już nasi goście.", "Już nasi goście przyszli.", "Już przyszli goście nasi.", "Przyszli już goście nasi.", "Nasi goście przyszli już."],
       extra: ["nasze", "przyszły"],
-      explanation: "Goście - мужско-личное существительное: nasi goście przyszli. Nasze и przyszły - формы для групп без мужчин: nasze koleżanki przyszły.",
+      explanation: "Goście требует мужско-личного согласования: nasi goście przyszli. Сравни с существительным дети: nasze dzieci przyszły, даже если речь только о сыновьях.",
       ruleId: "past-nonpersonal-pl", lemmas: ["nasz", "gość", "przyjść"],
       drill: {deck: "verbs", filter: {tense: "past"}},
       src: "verbs: прошедшее время, -li и -ły"
@@ -2657,27 +2658,27 @@ globalThis.GAME_DATA = {
       prompt: "Ты понимаешь по-польски?", context: "нейтрально, без выделения",
       answers: ["Czy rozumiesz po polsku?"],
       extra: ["polski"],
-      explanation: "«По-польски» - наречие po polsku, с окончанием -u. Polski - прилагательное «польский», после po оно не встаёт.",
+      explanation: "В сочетании со значением языка употребляется форма po polsku. Polski - прилагательное, например polski film.",
       ruleId: "po-polsku", lemmas: ["rozumieć", "polski"],
       drill: {deck: "prepositions", filter: {topic: "meaning"}}, drillKey: "prep-government-extra-8",
       src: "people: язык, четыре разные конструкции"
     },
     {
       id: "zd-telefon-lezy-na-biurku", tier: 2, topic: "Тема и рема",
-      prompt: "Телефон лежит на письменном столе.", context: "ответ на вопрос, где лежит телефон",
-      answers: ["Telefon leży na biurku."],
+      prompt: "Телефон лежит на письменном столе.", context: "ответ на вопрос, где лежит телефон. Начните с уже названного предмета",
+      answers: ["Telefon leży na biurku.", "Telefon na biurku leży."],
       extra: ["biurko"],
-      explanation: "На вопрос «где» na требует предложного: na biurku. Na biurko - направление, «на стол»: telefon spadł na biurko. Телефон уже в вопросе, поэтому он открывает фразу, а место стоит в конце.",
+      explanation: "На вопрос «где?» здесь отвечает na biurku с местным падежом. В образце Telefon leży na biurku новое место стоит в конце. При другом порядке его можно выделить голосом.",
       ruleId: "prep-na-gdzie", lemmas: ["telefon", "leżeć", "biurko"],
       drill: {deck: "prepositions", filter: {topic: "space"}}, drillKey: "prepsp-1",
       src: "TEMA_REMA: Gdzie są klucze? Klucze są na stole"
     },
     {
       id: "zd-w-lodowce-jest-mleko", tier: 2, topic: "Тема и рема",
-      prompt: "В холодильнике есть молоко.", context: "ответ на вопрос, что есть в холодильнике",
-      answers: ["W lodówce jest mleko.", "Jest w lodówce mleko."],
+      prompt: "В холодильнике есть молоко.", context: "ответ на вопрос, что есть в холодильнике. Выделите, что именно там есть",
+      answers: ["W lodówce jest mleko.", "Jest w lodówce mleko.", "Jest mleko w lodówce.", "Mleko jest w lodówce.", "W lodówce mleko jest."],
       extra: ["mleka"],
-      explanation: "Спрашивают, что есть, поэтому mleko - новое и стоит в конце. При утвердительном jest подлежащее в именительном: mleko. Mleka было бы при отрицании: w lodówce nie ma mleka.",
+      explanation: "В вопросе уже назван холодильник. В образце W lodówce jest mleko новое слово mleko стоит в конце. При выделении голосом оно может стоять и раньше. В утвердительном предложении подлежащее в именительном: mleko. При отрицании: w lodówce nie ma mleka.",
       ruleId: "order-tema-rema", lemmas: ["lodówka", "mleko"],
       src: "TEMA_REMA: Co jest na stole? Na stole są klucze; NIEMA_JEST"
     },
@@ -2694,7 +2695,7 @@ globalThis.GAME_DATA = {
     {
       id: "zd-lekcja-zaczyna-sie-o-osmej", tier: 2, topic: "Время",
       prompt: "Урок начинается в восемь.", context: "ответ на вопрос, когда начинается урок",
-      answers: ["Lekcja zaczyna się o ósmej.", "Lekcja się zaczyna o ósmej.", "Zaczyna się lekcja o ósmej."],
+      answers: ["Lekcja zaczyna się o ósmej.", "Lekcja się zaczyna o ósmej.", "Zaczyna się lekcja o ósmej.", "O ósmej zaczyna się lekcja.", "Lekcja o ósmej się zaczyna.", "O ósmej lekcja się zaczyna."],
       extra: ["w", "osiem"],
       explanation: "«Во сколько» - o с порядковым числительным в предложном: o ósmej. W osiem - калька русского «в восемь». Się можно поставить и до, и после глагола, но не в начало фразы.",
       ruleId: "godzina-porzadkowa", lemmas: ["lekcja", "zaczynać się", "osiem"],
@@ -2713,19 +2714,19 @@ globalThis.GAME_DATA = {
     {
       id: "zd-czy-podoba-ci-sie-krakow", tier: 2, topic: "Личные местоимения",
       prompt: "Тебе нравится Краков?", context: "нейтрально, без выделения",
-      answers: ["Czy podoba ci się Kraków?", "Czy ci się podoba Kraków?", "Czy Kraków ci się podoba?", "Czy Kraków podoba ci się?", "Czy ci się Kraków podoba?"],
+      answers: ["Czy podoba ci się Kraków?", "Czy ci się podoba Kraków?", "Czy Kraków ci się podoba?", "Czy Kraków podoba ci się?", "Czy ci się Kraków podoba?", "Czy ci Kraków się podoba?"],
       extra: ["tobie"], names: ["Kraków"],
-      explanation: "Без выделения адресата нужны краткие ci się. Они держатся вместе и не открывают фразу, а после czy могут стоять сразу. Tobie - ударная форма для противопоставления: czy tobie podoba się Kraków, a nie jej?",
+      explanation: "В этом вопросе без выделения адресата употребляется краткое ci. Ci и się можно поставить рядом, например сразу после czy. Tobie - ударная форма для противопоставления: czy tobie podoba się Kraków, a nie jej?",
       ruleId: "order-klityki", lemmas: ["podobać się", "ty", "Kraków"],
       drill: {deck: "pronouns", filter: {topic: "personal"}},
       src: "SIE_POS: Czy podoba ci się ten film?"
     },
     {
       id: "zd-nie-widze-tu-zadnego-sklepu", tier: 2, topic: "Отрицание",
-      prompt: "Я не вижу здесь ни одного магазина.",
-      answers: ["Nie widzę tu żadnego sklepu.", "Tu nie widzę żadnego sklepu.", "Żadnego sklepu tu nie widzę.", "Tu żadnego sklepu nie widzę."],
+      prompt: "Я не вижу здесь ни одного магазина.", context: "поставьте «здесь» в начале или в середине фразы",
+      answers: ["Nie widzę tu żadnego sklepu.", "Tu nie widzę żadnego sklepu.", "Żadnego sklepu tu nie widzę.", "Tu żadnego sklepu nie widzę.", "Nie widzę tu sklepu żadnego.", "Tu sklepu żadnego nie widzę."],
       extra: ["żaden", "sklep"],
-      explanation: "При отрицании дополнение уходит в родительный, и żaden вместе с ним: żadnego sklepu. Żaden sklep - именительный, так бывает только подлежащее: żaden sklep nie jest otwarty.",
+      explanation: "В утвердительной фразе видим форму винительного: widzę sklep. При отрицании прямое дополнение становится родительным, вместе с ним меняется żaden: nie widzę żadnego sklepu.",
       ruleId: "neg-dopelniacz", lemmas: ["widzieć", "żaden", "sklep"],
       drill: {deck: "negation", filter: {topic: "case"}}, drillKey: "neg-6",
       src: "negation: родительный при отрицании; ani-ani и żaden"
@@ -2735,15 +2736,15 @@ globalThis.GAME_DATA = {
       prompt: "Вчера не было электричества.",
       answers: ["Wczoraj nie było prądu.", "Nie było wczoraj prądu.", "Wczoraj prądu nie było.", "Prądu wczoraj nie było.", "Nie było prądu wczoraj.", "Prądu nie było wczoraj."],
       extra: ["prąd", "był"],
-      explanation: "Безличное nie ma в прошедшем становится nie było, и тоже с родительным: nie było prądu. Личное być без именной части фразы не даёт: prąd nie był drogi.",
+      explanation: "Отсутствие в настоящем и прошедшем: nie ma prądu, nie było prądu. В обоих случаях нужен родительный. Сравни наличие: wczoraj prąd był.",
       ruleId: "neg-ma-bezlichnoe", lemmas: ["prąd", "nie ma"],
       drill: {deck: "negation", filter: {topic: "construction"}}, drillKey: "neg-13",
       src: "NIEMA_JEST: Wczoraj nie było czasu"
     },
     {
       id: "zd-ci-chlopcy-graja-w-pilke", tier: 2, topic: "Мужско-личные формы",
-      prompt: "Эти мальчики играют в мяч.", context: "нейтрально, без выделения",
-      answers: ["Ci chłopcy grają w piłkę.", "Chłopcy ci grają w piłkę."],
+      prompt: "Эти мальчики играют в мяч.", context: "нейтральный порядок, начните с ci chłopcy",
+      answers: ["Ci chłopcy grają w piłkę."],
       extra: ["te", "piłce"],
       explanation: "Chłopcy - мужско-личное, поэтому ci, а не te. Grać w управляет винительным: w piłkę.",
       ruleId: "wskaz-rod", lemmas: ["ten", "chłopiec", "grać", "piłka"],
@@ -2752,18 +2753,18 @@ globalThis.GAME_DATA = {
     },
     {
       id: "zd-anna-i-piotr-byli-w-kinie", tier: 2, topic: "Мужско-личные формы",
-      prompt: "Анна и Пётр были в кино.", context: "нейтрально, без выделения",
-      answers: ["Anna i Piotr byli w kinie.", "Piotr i Anna byli w kinie."],
+      prompt: "Анна и Пётр были в кино.", context: "начните с имён тех, кто был в кино",
+      answers: ["Anna i Piotr byli w kinie.", "Piotr i Anna byli w kinie.", "Anna i Piotr w kinie byli.", "Piotr i Anna w kinie byli."],
       extra: ["były"], names: ["Anna", "Piotr"],
-      explanation: "В группе есть мужчина, поэтому мужско-личная форма byli. Były - для групп без мужчин: Anna i Ewa były w kinie.",
+      explanation: "При сочетании мужского и женского имени сказуемое имеет мужско-личную форму: Anna i Piotr byli w kinie. При двух женских именах: Anna i Ewa były w kinie.",
       ruleId: "past-nonpersonal-pl", lemmas: ["Anna", "Piotr", "być", "kino"],
       drill: {deck: "verbs", filter: {tense: "past"}}, drillKey: "być|past|11",
       src: "verbs: прошедшее время, -li и -ły"
     },
     {
       id: "zd-nasi-sasiedzi-sa-bardzo-mili", tier: 2, topic: "Мужско-личные формы",
-      prompt: "Наши соседи очень милые.", context: "нейтрально, без выделения",
-      answers: ["Nasi sąsiedzi są bardzo mili.", "Sąsiedzi nasi są bardzo mili."],
+      prompt: "Наши соседи очень милые.", context: "начните с тех, кого описываете",
+      answers: ["Nasi sąsiedzi są bardzo mili.", "Sąsiedzi nasi są bardzo mili.", "Nasi sąsiedzi bardzo mili są."],
       extra: ["nasze", "miłe"],
       explanation: "Sąsiedzi - мужско-личное, и притяжательное, и прилагательное берут мужско-личную форму: nasi, mili. Nasze и miłe - для остальных групп: nasze sąsiadki są miłe.",
       ruleId: "mos-zaimki", lemmas: ["nasz", "sąsiad", "miły"],
@@ -2772,25 +2773,25 @@ globalThis.GAME_DATA = {
     {
       id: "zd-w-grupie-jest-piec-kobiet", tier: 2, topic: "Числительные",
       prompt: "В группе пять женщин.", context: "ответ на вопрос, сколько женщин в группе",
-      answers: ["W grupie jest pięć kobiet.", "Jest w grupie pięć kobiet.", "Kobiet w grupie jest pięć.", "W grupie kobiet jest pięć.", "Kobiet jest w grupie pięć."],
+      answers: ["W grupie jest pięć kobiet.", "Jest w grupie pięć kobiet.", "Kobiet w grupie jest pięć.", "W grupie kobiet jest pięć.", "Kobiet jest w grupie pięć.", "Jest pięć kobiet w grupie.", "Pięć kobiet jest w grupie.", "W grupie jest kobiet pięć."],
       extra: ["są", "kobiety"],
-      explanation: "С пяти существительное стоит в родительном множественного, а глагол - в единственном: jest pięć kobiet. Są и kobiety - согласование как при dwie, trzy, cztery.",
+      explanation: "При подлежащем pięć kobiet существительное стоит в родительном множественного, а глагол в единственном: w grupie jest pięć kobiet. Сравни: w grupie są dwie kobiety.",
       ruleId: "num-5-dop", lemmas: ["grupa", "pięć", "kobieta"],
       src: "numerals: согласование с существительным"
     },
     {
       id: "zd-przy-stole-stoja-cztery-krzesla", tier: 2, topic: "Числительные",
       prompt: "У стола стоят четыре стула.", context: "ответ на вопрос, сколько стульев у стола",
-      answers: ["Przy stole stoją cztery krzesła.", "Stoją przy stole cztery krzesła."],
+      answers: ["Przy stole stoją cztery krzesła.", "Stoją przy stole cztery krzesła.", "Stoją cztery krzesła przy stole.", "Cztery krzesła stoją przy stole.", "Przy stole cztery krzesła stoją."],
       extra: ["krzeseł", "stoi"],
-      explanation: "После dwa, trzy, cztery существительное в именительном множественного, а глагол во множественном: stoją cztery krzesła. Родительный и единственное число - правило для пяти и больше. Число - новое, поэтому оно в конце.",
+      explanation: "В подлежащем cztery krzesła существительное и сказуемое во множественном: stoją cztery krzesła. Сравни: stoi pięć krzeseł. Число отвечает на вопрос, поэтому в нейтральной реплике оно вместе с существительным ближе к концу.",
       ruleId: "num-2-4", lemmas: ["stół", "cztery", "krzesło"],
       src: "numerals: число, прилагательное, существительное, глагол"
     },
     {
       id: "zd-pieciu-kolegow-czekalo", tier: 2, topic: "Числительные",
-      prompt: "Меня ждали пять коллег.", context: "нейтрально, без выделения",
-      answers: ["Pięciu kolegów czekało na mnie.", "Czekało na mnie pięciu kolegów.", "Pięciu kolegów na mnie czekało.", "Na mnie czekało pięciu kolegów."],
+      prompt: "Меня ждали пять коллег.", context: "рассказываете о пяти коллегах-мужчинах",
+      answers: ["Pięciu kolegów czekało na mnie.", "Czekało na mnie pięciu kolegów.", "Pięciu kolegów na mnie czekało.", "Na mnie czekało pięciu kolegów.", "Na mnie pięciu kolegów czekało.", "Czekało pięciu kolegów na mnie.", "Kolegów pięciu czekało na mnie."],
       extra: ["czekali", "pięć"],
       explanation: "С мужско-личным существительным нужна форма pięciu, а глагол прошедшего времени стоит в среднем роде единственного: pięciu kolegów czekało. Czekali подсказывает русское «ждали».",
       ruleId: "numeral-predicate-neuter", lemmas: ["pięć", "kolega", "czekać"],
@@ -2818,8 +2819,8 @@ globalThis.GAME_DATA = {
     },
     {
       id: "zd-uzywamy-tego-programu", tier: 2, topic: "Управление: родительный вместо винительного",
-      prompt: "Мы каждый день используем эту программу.", context: "нейтрально, без выделения",
-      answers: ["Używamy tego programu codziennie.", "Codziennie używamy tego programu.", "Używamy codziennie tego programu."],
+      prompt: "Мы каждый день используем эту программу.", context: "сохраните сочетание tego programu",
+      answers: ["Używamy tego programu codziennie.", "Codziennie używamy tego programu.", "Używamy codziennie tego programu.", "Tego programu używamy codziennie.", "Tego programu codziennie używamy.", "Codziennie tego programu używamy."],
       extra: ["ten", "program"],
       explanation: "Używać требует родительного: używamy tego programu. Ten program - винительный из русского «используем эту программу».",
       ruleId: "rekcja-dopelniacz-bez-przyimka", lemmas: ["używać", "ten", "program"],
@@ -2828,8 +2829,8 @@ globalThis.GAME_DATA = {
     },
     {
       id: "zd-pociag-odjezdza-za-dziesiec-minut", tier: 2, topic: "Время",
-      prompt: "Поезд отходит через десять минут.", context: "ответ на вопрос, когда отходит поезд",
-      answers: ["Pociąg odjeżdża za dziesięć minut.", "Odjeżdża pociąg za dziesięć minut."],
+      prompt: "Поезд отходит через десять минут.", context: "ответьте на вопрос, когда отходит поезд. В обороте времени поставьте числительное перед существительным",
+      answers: ["Pociąg odjeżdża za dziesięć minut.", "Odjeżdża pociąg za dziesięć minut.", "Za dziesięć minut odjeżdża pociąg.", "Pociąg za dziesięć minut odjeżdża.", "Za dziesięć minut pociąg odjeżdża."],
       extra: ["przez", "minuty"],
       explanation: "«Через» о времени в будущем - za: za dziesięć minut. Przez с тем же словом значит «в течение». После dziesięć существительное в родительном множественного: minut.",
       ruleId: "czas-za", lemmas: ["pociąg", "odjeżdżać", "minuta"],
@@ -2840,17 +2841,17 @@ globalThis.GAME_DATA = {
       prompt: "Сын возвращается из школы.", context: "нейтрально, без выделения",
       answers: ["Syn wraca ze szkoły."],
       extra: ["z"],
-      explanation: "Перед сочетанием согласных sz- предлог получает гласную: ze szkoły.",
+      explanation: "В начале слова szkoła после звука, обозначенного sz, идёт ещё один согласный, k: ze szkoły. Сравни z szafy, где после sz стоит гласный.",
       ruleId: "prep-rozszerzone", lemmas: ["syn", "wracać", "szkoła"],
       drill: {deck: "prepositions", filter: {topic: "government"}}, drillKey: "prepgo-2",
       src: "prepositions: краткие и расширенные формы"
     },
     {
       id: "zd-dziadek-byl-dobrym-lekarzem", tier: 2, topic: "Творительный падеж",
-      prompt: "Мой дедушка был хорошим врачом.", context: "нейтрально, без выделения",
+      prompt: "Мой дедушка был хорошим врачом.", context: "начните с того, о ком рассказываете",
       answers: ["Mój dziadek był dobrym lekarzem.", "Dziadek mój był dobrym lekarzem."],
       extra: ["dobry", "lekarz"],
-      explanation: "После być профессия стоит в творительном, и прилагательное при ней тоже: był dobrym lekarzem. Именительный возможен только после to: to był dobry lekarz.",
+      explanation: "После był название профессии и согласованное с ним прилагательное стоят в творительном: dobrym lekarzem. Обычный порядок притяжательного местоимения: mój dziadek. Dziadek mój звучит стилистически выделенно.",
       ruleId: "byc-narz-rola", lemmas: ["dziadek", "dobry", "lekarz"],
       drill: {deck: "nouns", filter: {case: "narz", number: "sg"}}, drillKey: "lekarz|narz|sg",
       src: "adjectives: подводные камни, jestem dobrym lekarzem"
@@ -2888,7 +2889,7 @@ globalThis.GAME_DATA = {
     {
       id: "zd-o-co-pytasz", tier: 2, topic: "Управление: предлог вместо падежа",
       prompt: "О чём ты спрашиваешь?",
-      answers: ["O co pytasz?"],
+      answers: ["O co pytasz?", "Pytasz o co?"],
       extra: ["czym"],
       explanation: "Pytać управляет o с винительным: pytam o cenę, поэтому o co pytasz. O czym - предложный из русского «о чём», так спрашивают при mówić: o czym mówisz?",
       ruleId: "rekcja-o-bier", lemmas: ["pytać", "co"],
@@ -2900,7 +2901,7 @@ globalThis.GAME_DATA = {
       prompt: "Мама хочет, чтобы я вернулся раньше.",
       answers: ["Mama chce, żebym wrócił wcześniej.", "Mama chce, żebym wcześniej wrócił."],
       extra: ["że", "wrócę"],
-      explanation: "Желание, которое исполняет другой человек, вводит żeby, лицо прирастает к союзу: żebym, а глагол стоит в форме на -ł: wrócił. Że вводит факт, а не желание.",
+      explanation: "Действие должен выполнить говорящий. Первое лицо обозначено в żebym, затем идёт форма wrócił. В этой фразе мама выражает желание.",
       ruleId: "zeby-past-form", lemmas: ["chcieć", "wrócić", "mama"],
       src: "conjunctions: że или żeby, Chcę, żeby on przyszedł"
     },
@@ -2916,10 +2917,10 @@ globalThis.GAME_DATA = {
     },
     {
       id: "zd-ludzie-ktorzy-mi-pomogli", tier: 3, topic: "Относительное który",
-      prompt: "Это люди, которые мне помогли.", context: "нейтрально, без выделения",
+      prompt: "Это люди, которые мне помогли.", context: "используйте краткую форму личного местоимения",
       answers: ["To są ludzie, którzy mi pomogli.", "To są ludzie, którzy pomogli mi.", "Są to ludzie, którzy mi pomogli.", "Są to ludzie, którzy pomogli mi."],
       extra: ["które", "pomogły"],
-      explanation: "Ludzie - мужско-личное, и który в роли подлежащего, и глагол берут мужско-личную форму: którzy pomogli.",
+      explanation: "Ludzie требует мужско-личного согласования: którzy pomogli. Нейтральный образец с безударным местоимением: którzy mi pomogli.",
       ruleId: "past-nonpersonal-pl", lemmas: ["ludzie", "który", "pomóc"],
       src: "questions: ludzie, którzy przyszli"
     },
@@ -2928,7 +2929,7 @@ globalThis.GAME_DATA = {
       prompt: "Это машина, которую мы купили в мае.",
       answers: ["To jest samochód, który kupiliśmy w maju.", "To jest samochód, który w maju kupiliśmy.", "Jest to samochód, który kupiliśmy w maju.", "Jest to samochód, który w maju kupiliśmy."],
       extra: ["którego"],
-      explanation: "Samochód - мужской неодушевлённый, у него винительный совпадает с именительным: który kupiliśmy. Którego - винительный одушевлённых: mężczyzna, którego znam.",
+      explanation: "Samochód - мужское неодушевлённое существительное. Здесь нужен винительный единственного, совпадающий с именительным: samochód, który kupiliśmy. Сравни mężczyzna, którego znam.",
       ruleId: "bier-odushevl", lemmas: ["samochód", "który", "kupić", "maj"],
       src: "questions: dom, który kupiłem; mężczyzna, którego znam"
     },
@@ -2937,7 +2938,7 @@ globalThis.GAME_DATA = {
       prompt: "Я попросил его закрыть окно.",
       answers: ["Poprosiłem go, żeby zamknął okno.", "Poprosiłem go, żeby okno zamknął."],
       extra: ["że", "zamknie"],
-      explanation: "Просьба вводится żeby с формой на -ł: żeby zamknął. Że с будущим временем сообщало бы факт, а не просьбу.",
+      explanation: "Содержание просьбы здесь передаёт żeby с формой на -ł: poprosiłem go, żeby zamknął okno.",
       ruleId: "ze-zeby", lemmas: ["poprosić", "on", "zamknąć", "okno"],
       src: "conjunctions: косвенная речь, Powiedział, żebym to zrobił"
     },
@@ -2946,13 +2947,13 @@ globalThis.GAME_DATA = {
       prompt: "Я коплю, чтобы купить квартиру.",
       answers: ["Oszczędzam, żeby kupić mieszkanie.", "Żeby kupić mieszkanie, oszczędzam.", "Oszczędzam, żeby mieszkanie kupić.", "Żeby mieszkanie kupić, oszczędzam."],
       extra: ["że", "kupię"],
-      explanation: "Цель при одном исполнителе - żeby с инфинитивом: żeby kupić. Że и будущее время сообщали бы факт, а не цель.",
+      explanation: "Цель выражает żeby. Исполнитель в обеих частях один, поэтому после żeby стоит инфинитив: oszczędzam, żeby kupić mieszkanie.",
       ruleId: "ze-zeby", lemmas: ["oszczędzać", "kupić", "mieszkanie"],
       src: "conjunctions: Uczę się, żeby zdać egzamin"
     },
     {
       id: "zd-chetnie-bym-z-wami-pojechal", tier: 3, topic: "Условное наклонение",
-      prompt: "Я бы с удовольствием поехал с вами.", context: "нейтрально, без выделения",
+      prompt: "Я бы с удовольствием поехал с вами.", context: "начните с chętnie. Bym дано отдельным словом",
       answers: ["Chętnie bym z wami pojechał.", "Chętnie bym pojechał z wami.", "Chętnie z wami bym pojechał."],
       extra: ["pojechałem"],
       explanation: "Bym отошло от глагола к наречию: chętnie bym pojechał. Лицо уже выражено в bym, поэтому глагол стоит в форме на -ł без окончания: pojechał, а не pojechałem.",
@@ -2964,16 +2965,16 @@ globalThis.GAME_DATA = {
       prompt: "Если бы я знал, я бы тебе сказал.",
       answers: ["Gdybym wiedział, powiedziałbym ci.", "Powiedziałbym ci, gdybym wiedział."],
       extra: ["jeśli", "wiedziałem"],
-      explanation: "Нереальное условие - gdyby с личным окончанием: gdybym wiedział, и условное наклонение во второй части. Jeśli вводит реальное условие, а wiedziałem с gdybym повторило бы лицо дважды.",
+      explanation: "Здесь нереальное условие выражает gdybym wiedział. Первое лицо уже обозначено в gdybym, поэтому форма wiedziałem повторила бы его. Другая возможная конструкция: jeśli bym wiedział.",
       ruleId: "gdyby-warunek", lemmas: ["wiedzieć", "powiedzieć", "ty"],
       src: "verbs: условие целиком, Gdybym miał czas, poszedłbym z tobą"
     },
     {
       id: "zd-ja-bym-tak-nie-powiedzial", tier: 3, topic: "Условное наклонение",
-      prompt: "Я бы так не сказал.",
+      prompt: "Я бы так не сказал.", context: "начните с ja и отрицайте глагол",
       answers: ["Ja bym tak nie powiedział.", "Ja tak bym nie powiedział.", "Ja bym nie powiedział tak."],
       extra: ["powiedziałem"],
-      explanation: "Bym может стоять после местоимения, тогда пишется раздельно: ja bym. Лицо выражено в bym, поэтому глагол в форме на -ł: nie powiedział.",
+      explanation: "Лицо выражено в bym, поэтому глагол в форме на -ł. Здесь отрицается действие: nie powiedział.",
       ruleId: "conditional-person-gender", lemmas: ["ja", "powiedzieć"],
       src: "verbs: куда прилипает -by, Ja bym tego nie zrobił"
     },
@@ -2989,18 +2990,18 @@ globalThis.GAME_DATA = {
     {
       id: "zd-przyszlo-dziesieciu-pracownikow", tier: 3, topic: "Числительные",
       prompt: "На встречу пришли десять сотрудников.", context: "ответ на вопрос, сколько человек пришло на встречу",
-      answers: ["Na spotkanie przyszło dziesięciu pracowników.", "Przyszło na spotkanie dziesięciu pracowników."],
+      answers: ["Na spotkanie przyszło dziesięciu pracowników.", "Przyszło na spotkanie dziesięciu pracowników.", "Dziesięciu pracowników przyszło na spotkanie."],
       extra: ["przyszli", "dziesięć"],
-      explanation: "С мужско-личным существительным нужна форма dziesięciu, существительное в родительном множественного, а глагол в среднем роде единственного: przyszło. Число - новое, поэтому оно в конце.",
+      explanation: "В подлежащем нужна мужско-личная форма dziesięciu и родительный множественного pracowników. Глагол стоит в среднем роде единственного: przyszło. Когда отвечаем на вопрос о количестве, удобно поставить число в конце. Его можно выделить голосом и в начале.",
       ruleId: "num-mos-pieciu", lemmas: ["spotkanie", "przyjść", "dziesięć", "pracownik"],
       src: "numerals: мужско-личные формы, Dwudziestu ludzi przyszło"
     },
     {
       id: "zd-brat-gra-w-pilke-nozna", tier: 3, topic: "Порядок прилагательного",
-      prompt: "Мой брат играет в футбол.", context: "нейтрально, без выделения",
-      answers: ["Mój brat gra w piłkę nożną.", "Brat mój gra w piłkę nożną."],
+      prompt: "Мой брат играет в футбол.", context: "начните с того, кто играет",
+      answers: ["Mój brat gra w piłkę nożną.", "Brat mój gra w piłkę nożną.", "Mój brat w piłkę nożną gra."],
       extra: ["piłce"],
-      explanation: "Piłka nożna - название вида спорта, тип стоит после существительного, как в język polski. Grać w управляет винительным: w piłkę nożną.",
+      explanation: "Piłka nożna - устойчивое название спорта. После grać w нужен винительный: w piłkę nożną. Нейтрально mój brat; brat mój звучит стилистически выделенно.",
       ruleId: "order-przymiotnik", lemmas: ["brat", "grać", "piłka"],
       src: "adjectives: подводные камни, порядок слов"
     },
@@ -3015,10 +3016,10 @@ globalThis.GAME_DATA = {
     },
     {
       id: "zd-wiem-ze-go-znasz", tier: 3, topic: "Личные местоимения",
-      prompt: "Я знаю, что ты его знаешь.", context: "нейтрально, без выделения",
+      prompt: "Я знаю, что ты его знаешь.", context: "начните с Wiem и используйте краткое местоимение в придаточной части",
       answers: ["Wiem, że go znasz.", "Wiem, że znasz go."],
       extra: ["jego"],
-      explanation: "В придаточном краткое go тоже без ударения и держится у глагола; после że оно может стоять сразу. Jego - для противопоставления: wiem, że jego znasz, a jej nie.",
+      explanation: "В нейтральном образце краткое go стоит после że: Wiem, że go znasz. Ударное jego уместно при противопоставлении: Wiem, że jego znasz, a jej nie.",
       ruleId: "pron-bezudarne", lemmas: ["wiedzieć", "znać", "on"],
       drill: {deck: "pronouns", filter: {topic: "personal"}}, drillKey: "pron-1",
       src: "CLITICS; Bańko, Poradnia PWN: Nie widzę go, ale Jego nie widzę"
@@ -3035,18 +3036,18 @@ globalThis.GAME_DATA = {
     },
     {
       id: "zd-dziadek-choruje-na-serce", tier: 3, topic: "Управление: предлог вместо падежа",
-      prompt: "Мой дедушка болеет сердцем.", context: "нейтрально, без выделения",
-      answers: ["Mój dziadek choruje na serce.", "Dziadek mój choruje na serce."],
+      prompt: "Мой дедушка болеет сердцем.", context: "рассказываете о болезни своего деда",
+      answers: ["Mój dziadek choruje na serce.", "Dziadek mój choruje na serce.", "Mój dziadek na serce choruje.", "Na serce choruje mój dziadek."],
       extra: ["sercem"],
-      explanation: "Chorować управляет na с винительным: choruje na serce, na grypę. Творительный подсказывает русское «болеет сердцем».",
+      explanation: "Chorować управляет na с винительным: choruje na serce, na grypę. Нейтрально mój dziadek; dziadek mój звучит стилистически выделенно.",
       ruleId: "rekcja-przyimek", lemmas: ["dziadek", "chorować", "serce"],
       drill: {deck: "government", filter: {topic: "verb"}}, drillKey: "rekcja-choruje-grypa",
       src: "REKCJA: chorować na co? na + Biernik"
     },
     {
       id: "zd-nie-mamy-wolnych-miejsc", tier: 3, topic: "Отрицание",
-      prompt: "У нас уже нет свободных мест.",
-      answers: ["Nie mamy już wolnych miejsc.", "Już nie mamy wolnych miejsc.", "Wolnych miejsc już nie mamy.", "Już wolnych miejsc nie mamy.", "Wolnych miejsc nie mamy już."],
+      prompt: "У нас уже нет свободных мест.", context: "начните с Już nie mamy",
+      answers: ["Już nie mamy wolnych miejsc.", "Już nie mamy miejsc wolnych."],
       extra: ["wolne", "miejsca"],
       explanation: "При отрицании дополнение и во множественном уходит в родительный, прилагательное вместе с ним: wolnych miejsc.",
       ruleId: "neg-mnozhestvennoe", lemmas: ["mieć", "wolny", "miejsce"],
@@ -3055,15 +3056,17 @@ globalThis.GAME_DATA = {
     },
     {
       id: "zd-zapytaj-czy-sklep-jest-otwarty", tier: 3, topic: "Косвенный вопрос",
+      context: "после czy сначала назовите магазин",
       prompt: "Спроси, открыт ли магазин.",
       answers: ["Zapytaj, czy sklep jest otwarty."],
       extra: ["że"],
-      explanation: "Косвенный вопрос «да или нет» вводится czy, дальше порядок как в утверждении: czy sklep jest otwarty. Русское «ли» после глагола здесь не переносится, а że вводит не вопрос, а факт.",
+      explanation: "Косвенный вопрос «да или нет» вводится czy: czy sklep jest otwarty. Польский союз ставится в начале придаточного. Союз że вводит содержание сообщения, мнения или надежды: Mam nadzieję, że sklep jest otwarty.",
       ruleId: "pytanie-posrednie", lemmas: ["zapytać", "sklep", "otwarty"],
       src: "conjunctions: косвенная речь, Zapytał, czy mam czas"
     },
     {
       id: "zd-gdzie-bys-chcial-pojechac", tier: 3, topic: "Условное наклонение",
+      context: "поставьте инфинитив в конце вопроса",
       prompt: "Куда бы ты хотел поехать?",
       answers: ["Gdzie byś chciał pojechać?"],
       extra: ["chciałeś"],
@@ -3074,7 +3077,7 @@ globalThis.GAME_DATA = {
     {
       id: "zd-zeby-nie-obudzic-dziecka", tier: 3, topic: "Придаточное с żeby",
       prompt: "Говори тише, чтобы не разбудить ребёнка.",
-      answers: ["Mów ciszej, żeby nie obudzić dziecka.", "Mów ciszej, żeby dziecka nie obudzić.", "Ciszej mów, żeby nie obudzić dziecka.", "Ciszej mów, żeby dziecka nie obudzić.", "Żeby nie obudzić dziecka, mów ciszej.", "Żeby dziecka nie obudzić, mów ciszej."],
+      answers: ["Mów ciszej, żeby nie obudzić dziecka.", "Mów ciszej, żeby dziecka nie obudzić.", "Ciszej mów, żeby nie obudzić dziecka.", "Ciszej mów, żeby dziecka nie obudzić.", "Żeby nie obudzić dziecka, mów ciszej.", "Żeby dziecka nie obudzić, mów ciszej.", "Żeby nie obudzić dziecka, ciszej mów.", "Żeby dziecka nie obudzić, ciszej mów."],
       extra: ["dziecko"],
       explanation: "Отрицание при инфинитиве тоже переводит дополнение в родительный: żeby nie obudzić dziecka.",
       ruleId: "neg-dopelniacz", lemmas: ["mówić", "obudzić", "dziecko"],
@@ -3092,19 +3095,20 @@ globalThis.GAME_DATA = {
     },
     {
       id: "zd-wygrala-nasza-druzyna", tier: 3, topic: "Тема и рема",
-      prompt: "Выиграла наша команда.", context: "ответ на вопрос, кто выиграл; без выделения голосом",
+      prompt: "Выиграла наша команда.", context: "ответ на вопрос, кто выиграл; начните с глагола",
       answers: ["Wygrała nasza drużyna.", "Wygrała drużyna nasza."],
       extra: ["wygrał"],
-      explanation: "Новое - кто выиграл, поэтому nasza drużyna в конце. Nasza drużyna wygrała без ударения на drużyna отвечает на вопрос, что сделала команда. Глагол согласуется с drużyna в женском роде.",
+      explanation: "На вопрос «кто выиграл?» отвечает группа nasza drużyna. В нейтральной реплике она стоит в конце: Wygrała nasza drużyna. Порядок drużyna nasza стилистически выделен.",
       ruleId: "order-tema-rema", lemmas: ["wygrać", "nasz", "drużyna"],
       src: "TEMA_REMA"
     },
     {
       id: "zd-ktora-jest-godzina", tier: 3, topic: "Время",
+      context: "в вопросе поставьте jest сразу после która",
       prompt: "Простите, который час?",
-      answers: ["Przepraszam, która jest godzina?", "Która jest godzina, przepraszam?"],
+      answers: ["Przepraszam, która jest godzina?", "Która jest godzina, przepraszam?", "Która jest, przepraszam, godzina?"],
       extra: ["który", "czas"],
-      explanation: "«Час» по-польски godzina, женского рода, и вопрос согласуется с ней: która jest godzina. Czas значит «время», его подсказывает похожее русское слово.",
+      explanation: "«Час» по-польски godzina, женского рода, и вопрос согласуется с ней: która jest godzina. Вставное przepraszam в середине вопроса выделяют двумя запятыми. Czas значит «время», его подсказывает похожее русское слово.",
       ruleId: "godzina-porzadkowa", lemmas: ["godzina", "który", "przepraszać"],
       src: "numerals: который час; bridges: czas - ложный друг"
     },

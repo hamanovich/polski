@@ -3,17 +3,17 @@ function renderConj(){
     <h2>Союзы</h2>
     <p class="term">по-польски: <span class="pl">spójniki</span></p>
     <p class="lead">Не склоняются, но помогают увидеть границы частей предложения. Запятая в польском часто похожа на русскую, но её ставят по синтаксической границе, а не автоматически перед отдельным словом.</p>
-    <div class="tip"><b>Главное правило запятой.</b> Придаточное обычно отделяется запятой: <span class="pl">Wiem, że on przyjdzie</span>; <span class="pl">Zostanę, jeśli będzie czas</span>. Но перед вторым <span class="pl">że</span> запятой нет, если союзы соединяют однородные придаточные: <span class="pl">Powiedział, że zadzwoni i że przyjdzie.</span> Перед простым соединительным <span class="pl">i</span> запятая обычно не нужна: <span class="pl">Poszedłem do sklepu i kupiłem chleb.</span></div>
+    <div class="tip"><b>Главное правило запятой.</b> Придаточное обычно отделяется запятой: <span class="pl">Wiem, że on przyjdzie</span>; <span class="pl">Zostanę, jeśli będzie czas</span>. Но перед вторым <span class="pl">że</span> запятой нет, если однородные придаточные соединены одиночным <span class="pl">i</span> или <span class="pl">albo</span>: <span class="pl">Powiedział, że zadzwoni i że przyjdzie.</span> Перед простым соединительным <span class="pl">i</span> запятая обычно не нужна: <span class="pl">Poszedłem do sklepu i kupiłem chleb.</span></div>
 
     <h3>Сочинительные - соединяют равноправное</h3>
     <p class="term">по-польски: <span class="pl">spójniki współrzędne</span></p>
-    <p class="note">Здесь собраны союзы и другие средства связи: <span class="pl">jednak</span>, <span class="pl">dlatego</span> и <span class="pl">więc</span> современные словари описывают как связующие частицы, но в пунктуации они ведут себя так же.</p>
+    <p class="note">Здесь собраны союзы и другие средства связи: <span class="pl">jednak</span>, <span class="pl">dlatego</span> и <span class="pl">więc</span> помогают показать связь между мыслями. В словарях их грамматическая классификация может различаться.</p>
     <div class="scroll"><table class="vt">
       <tr><th>союз</th><th>значение</th><th>пример</th><th></th></tr>
       ${CONJ_COORD.map(c => `<tr><td class="w">${c[0]}</td><td class="dim">${c[1]}</td><td class="g">${c[2]}</td><td class="note">${c[3]}</td></tr>`).join("")}
     </table></div>
 
-    <div class="tip"><b>Запятая при сочинении - короткая карта.</b> Обычно без запятой одиночные <span class="pl">i, oraz, lub, albo, ani</span>: <span class="pl">chleb i mleko</span>. Обычно с запятой <span class="pl">a, ale, lecz, natomiast, więc, zatem, dlatego, czyli</span>: <span class="pl">On czyta, a ja piszę</span>. При повторе запятая идёт перед вторым и каждым следующим: <span class="pl">ani czasu, ani pieniędzy</span> · <span class="pl">albo dziś, albo jutro</span> · <span class="pl">i chleb, i mleko</span>. Отдельно <span class="pl">a</span> без запятой в <span class="pl">między Anną a Piotrem</span> и в сопоставительных заголовках.</div>
+    <div class="tip"><b>Запятая при сочинении - короткая карта.</b> Обычно без запятой одиночные <span class="pl">i, oraz, lub, albo, ani</span>: <span class="pl">chleb i mleko</span>. Обычно с запятой <span class="pl">a, ale, lecz, natomiast, więc, zatem, dlatego, czyli</span>: <span class="pl">On czyta, a ja piszę</span>. При повторе союза в одном ряду, в той же синтаксической функции, запятая идёт перед вторым и каждым следующим: <span class="pl">ani czasu, ani pieniędzy</span> · <span class="pl">albo dziś, albo jutro</span> · <span class="pl">i chleb, i mleko</span>. Отдельно <span class="pl">a</span> без запятой в <span class="pl">między Anną a Piotrem</span> и в сопоставительных заголовках.</div>
 
     <h3>Подчинительные - вводят придаточное</h3>
     <p class="term">по-польски: <span class="pl">spójniki podrzędne · zdanie podrzędne</span></p>
@@ -26,10 +26,10 @@ function renderConj(){
     <table>
       <tr><td style="width:46%" class="w">Wiem, że on przyjdzie.</td><td>факт: «знаю, что придёт» - просто изъяснение</td></tr>
       <tr><td class="w">Chcę, żeby on przyszedł.</td><td>желание, исполнитель другой - нужен <span class="pl">żeby / aby</span>, а не <span class="pl">że</span></td></tr>
-      <tr><td class="w">Chcę przyjść.</td><td>после <span class="pl">chcieć</span> при одном исполнителе - просто инфинитив, без że/żeby</td></tr>
+      <tr><td class="w">Chcę przyjść.</td><td>после <span class="pl">chcieć</span> при одном исполнителе обычно употребляется инфинитив</td></tr>
       <tr><td class="w">Uczę się, żeby zdać egzamin.</td><td>придаточное цели: <span class="pl">żeby</span> + инфинитив нормально и при одном исполнителе</td></tr>
     </table>
-    <div class="tip"><b>bo vs ponieważ vs dlatego że.</b> <span class="pl">bo</span> - разговорное и самое частое, <span class="pl">ponieważ</span> - нейтральное, особенно в письменной речи, <span class="pl">gdyż</span> - книжное. <span class="pl">dlatego że</span> отличается не регистром, а строением: это составной союз, и запятая идёт перед всей конструкцией - <span class="pl">Zostałem, dlatego że padało</span>. Но если <span class="pl">dlatego</span> относится к главной части и на нём смысловой акцент, граница проходит перед <span class="pl">że</span>: <span class="pl">Zrobiłem to dlatego, że mnie prosiłeś</span>.</div>
+    <div class="tip"><b>bo vs ponieważ vs dlatego że.</b> <span class="pl">bo</span> - нейтральное, в том числе в разговоре, <span class="pl">ponieważ</span> - нейтральное, особенно в письменной речи, <span class="pl">gdyż</span> - книжное. <span class="pl">dlatego że</span> отличается не регистром, а строением: это составной союз, и запятая идёт перед всей конструкцией - <span class="pl">Zostałem, dlatego że padało</span>. Но если <span class="pl">dlatego</span> относится к главной части и на нём смысловой акцент, граница проходит перед <span class="pl">że</span>: <span class="pl">Zrobiłem to dlatego, że mnie prosiłeś</span>.</div>
 
     <h3>Из придаточного - в короткую конструкцию</h3>
     <p class="lead">Ту же мысль часто можно выразить без придаточного - через существительное или отглагольное существительное. Это особенно обычно в письменной и официальной речи.</p>
@@ -43,25 +43,25 @@ function renderConj(){
       <tr><td class="w flow">Uczę się, żeby zdać egzamin.</td><td class="g flow">Uczę się w celu zdania egzaminu. <span class="note">официально</span></td></tr>
     </table></div>
     <div class="tip"><b>Падеж задаёт новая конструкция.</b> <span class="pl">po + Miejscownik</span>: <span class="pl">po powrocie, po podpisaniu</span>; <span class="pl">przed + Narzędnik</span>: <span class="pl">przed wyjściem</span>; <span class="pl">z powodu, mimo, w celu + Dopełniacz</span>: <span class="pl">z powodu deszczu, mimo zmęczenia, w celu zdania</span>.</div>
-    <div class="tip"><b>Проверь, кто выполняет действие.</b> При одном субъекте сокращение прямое: <span class="pl">Kiedy wróciłem, zadzwoniłem → Po powrocie zadzwoniłem</span>. Если субъекты разные, их нужно назвать: <span class="pl">Kiedy wróciłem, Anna zadzwoniła → Po moim powrocie Anna zadzwoniła</span>. Без <span class="pl">moim</span> смысл станет двусмысленным.</div>
+    <div class="tip"><b>Проверь, кто выполняет действие.</b> При одном субъекте сокращение прямое: <span class="pl">Kiedy wróciłem, zadzwoniłem → Po powrocie zadzwoniłem</span>. Если после сокращения станет неясно, кто действовал, назови исполнителя: <span class="pl">Kiedy wróciłem, Anna zadzwoniła → Po moim powrocie Anna zadzwoniła</span>. Без <span class="pl">moim</span> смысл станет двусмысленным.</div>
 
     <h3>Косвенная речь</h3>
     <p class="term">по-польски: <span class="pl">mowa zależna</span></p>
-    <p class="lead">Главное здесь - в польском нет обязательного сдвига времён, как в английском. Форма времени не меняется механически, а выбирается по смыслу и моменту пересказа, как в русском.</p>
+    <p class="lead">Главное здесь - в польском нет обязательного сдвига времён. Форма времени не меняется механически, а выбирается по смыслу и моменту пересказа, как в русском.</p>
     <div class="scroll"><table class="vt">
       <tr><th>прямая речь</th><th>косвенная</th><th>что произошло</th></tr>
       ${MOWA_ZAL.map(m => `<tr><td class="w">${m[0]}</td><td class="g flow">${m[1]}</td><td class="dim sm flow">${m[2]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>Могут измениться лицо и точка отсчёта.</b> Местоимения и окончания глагола переходят на новое лицо. Слова «здесь и сейчас» сдвигаются только если сдвинулась точка отсчёта: при позднем пересказе <span class="pl">jutro → następnego dnia</span>, <span class="pl">wczoraj → dzień wcześniej</span>, <span class="pl">tutaj → tam</span>, <span class="pl">teraz → wtedy</span>. Если пересказываешь в тот же день и в том же месте, <span class="pl">jutro</span> и <span class="pl">tutaj</span> остаются на месте. Обязательного сдвига времени нет: <span class="pl">Powiedział, że jest chory</span> означает, что состояние представлено как актуальное, а <span class="pl">Powiedział, że był chory</span> относит его к прошлому.</div>
+    <div class="tip"><b>Могут измениться лицо и точка отсчёта.</b> Местоимения и окончания глагола переходят на новое лицо. Слова «здесь и сейчас» сдвигаются только если сдвинулась точка отсчёта: при позднем пересказе <span class="pl">jutro → następnego dnia</span>, <span class="pl">wczoraj → dzień wcześniej</span>, <span class="pl">tutaj → tam</span>, <span class="pl">teraz → wtedy</span>. Если пересказываешь в тот же день и в том же месте, <span class="pl">jutro</span> и <span class="pl">tutaj</span> можно сохранить. Обязательного сдвига времени нет: <span class="pl">Powiedział, że jest chory</span> передаёт состояние на момент исходной реплики; болен ли человек по-прежнему, понятно лишь из контекста. Форма <span class="pl">Powiedział, że był chory</span> относит его к прошлому.</div>
     <div class="tip"><b>В косвенном вопросе - обычный порядок слов.</b> Сохраняется вопросительное слово или <span class="pl">czy</span>, а дальше фраза строится как утверждение: <span class="pl">Zapytał, gdzie mieszkam</span>. Никакой перестановки, как в английском, в польском нет и в прямом вопросе. Для вопросов «да/нет» вводится <span class="pl">czy</span>: <span class="pl">Nie wiem, czy przyjdzie</span>. Запятая отделяет придаточное от главного, но она отмечает границу, а не ставится автоматически перед самим словом <span class="pl">że</span> или <span class="pl">czy</span> - см. врезку ниже.</div>
-    <div class="tip"><b>Где запятая на самом деле.</b> Три модели, которые надо различать. Обычный союз - запятая прямо перед ним: <span class="pl">Wiem, że przyjdzie</span>. Составной союз - запятая перед всей конструкцией, а не перед вторым словом: <span class="pl">Zostałem w domu, mimo że padało</span>, не <span class="bad">mimo, że</span>; так же <span class="pl">chyba że, zwłaszcza że, podczas gdy</span>. Два союза подряд - между ними запятой нет: <span class="pl">Miał nadzieję, że jeśli wróci, porozmawiają</span>, не <span class="bad">że, jeśli</span>. И при повторе показателя после <span class="pl">i</span> или <span class="pl">albo</span> запятая не нужна: <span class="pl">Powiedział, że zadzwoni i że przyjdzie</span>.</div>
+    <div class="tip"><b>Где запятая на самом деле.</b> Три модели, которые надо различать. Запятая отделяет придаточное: <span class="pl">Wiem, że przyjdzie · Jeśli wróci, porozmawiamy</span>. Когда придаточное идёт после главного и начинается составным союзом, запятая ставится перед всей конструкцией: <span class="pl">Zostałem w domu, mimo że padało</span>, не <span class="bad">mimo, że</span>; так же <span class="pl">chyba że, zwłaszcza że, podczas gdy</span>. Между двумя соседними союзами обычно нет запятой: <span class="pl">Miał nadzieję, że jeśli wróci, porozmawiają</span>, не <span class="bad">że, jeśli</span>. Если здесь вставлена отдельная ремарка, её выделяют с двух сторон. И при повторе показателя после <span class="pl">i</span> или <span class="pl">albo</span> запятая не нужна: <span class="pl">Powiedział, że zadzwoni i że przyjdzie</span>.</div>
   </div>${topicPracticeHTML(CONJ_PRACTICE, "conjunction")}`;
 }
 
 function renderLudzie(){
   $("#s-ludzie").innerHTML = `<div class="panel">
     <h2>Люди: обращение, имена, национальности</h2>
-    <p class="lead">Вежливое «вы» в польском - это третье лицо, а не второе множественное. Один этот сдвиг делает половину бытовых фраз непохожими на русские, и с него же начинается любой разговор с незнакомым.</p>
+    <p class="lead">В обращении к одному взрослому употребляют <span class="pl">pan / pani</span> с глаголом в 3-м лице. С <span class="pl">państwo</span> нейтрально-вежливо 3-е лицо множественного: <span class="pl">Jak państwo wiedzą</span>. В менее официальной беседе встречается и <span class="pl">Jak państwo wiecie</span>.</p>
 
     <h3>pan · pani · państwo</h3>
     <div class="scroll"><table class="vt">
@@ -76,9 +76,9 @@ function renderLudzie(){
       ${PAN_USE.map(r => `<tr><td class="w">${r[0]}</td><td class="dim">${r[1]}</td><td class="sm flow">${r[2]}</td></tr>`).join("")}
     </table></div>
     <ol class="pit gap">
-      <li><b>Глагол в третьем лице, а не во втором множественном.</b> <span class="pl">Czy pan ma czas?</span> - буквально «имеет ли пан время». Русское «вы» - это польское <span class="pl">wy</span>, и <span class="pl">wy</span> к незнакомому звучит как обращение к толпе или как хамство.</li>
-      <li><b><span class="pl">państwo</span> - три разных слова.</b> Вежливое «вы» к смешанной компании (<span class="pl">Czy państwo są gotowi?</span>), «супруги» (<span class="pl">państwo Kowalscy</span>) и «государство» (средний род: <span class="pl">państwo polskie, w tym państwie</span>). Различает только контекст.</li>
-      <li><b>Дистанция задаётся тем, что стоит после pan.</b> <span class="pl">Proszę pana</span> - незнакомый. <span class="pl">Panie Adamie</span> - знакомы, но на «вы». <span class="pl">Pan Kowalski</span> - официально и обычно о третьем лице, а не в лицо.</li>
+      <li><b>Глагол в третьем лице, а не во втором множественном.</b> <span class="pl">Czy pan ma czas?</span> - буквально «имеет ли пан время». Вежливое обращение к одному взрослому обычно передаётся через <span class="pl">pan / pani</span>. Польское <span class="pl">wy</span> - неофициальное обращение к двум или нескольким людям.</li>
+      <li><b>Три употребления <span class="pl">państwo</span>.</b> При обращении к группе (<span class="pl">Czy państwo są gotowi?</span>) и о супругах (<span class="pl">Państwo Kowalscy są gotowi</span>) глагол во множественном числе. О государстве слово среднего рода: <span class="pl">państwo polskie, w tym państwie</span>.</li>
+      <li><b>Дистанция задаётся тем, что стоит после pan.</b> <span class="pl">Proszę pana</span> - вежливо привлекаешь внимание мужчины; вы можете быть знакомы. <span class="pl">Panie Adamie</span> - обращение на «вы» по имени, с меньшей дистанцией. <span class="pl">Pan Kowalski</span> - официально и обычно о третьем лице, а не в лицо.</li>
       <li><b>На «ты» переходят по взаимному согласию.</b> <span class="pl">Może przejdziemy na ty?</span> В традиционном этикете предложение чаще исходит от старшего или вышестоящего, но в современной неформальной и рабочей среде правила гибче. Без приглашения безопаснее оставаться на <span class="pl">pan / pani</span>.</li>
     </ol>
 
@@ -86,7 +86,7 @@ function renderLudzie(){
     <div class="tip"><b>Сначала выбирай безопасный вариант.</b> К незнакомому человеку - <span class="pl">pan / pani</span> и глагол в третьем лице: <span class="pl">Czy pani ma chwilę?</span> В публичном тексте предпочтительны <span class="pl">w Ukrainie / do Ukrainy</span>, хотя традиционные варианты с <span class="pl">na</span> тоже нормативны. В названиях профессий и уменьшительных нет одного обязательного выбора: учитывай регистр и известное предпочтение человека; в сомнении выбирай нейтральную, неуменьшительную форму.</div>
 
     <h3>Имена и фамилии: склонение</h3>
-    <p class="lead">Мужские польские фамилии и большинство иностранных фамилий склоняются. Не оставляй <span class="pl">Kowalski, Nowak, Smith</span> неизменными только потому, что это фамилия. Небольшая группа иностранных фамилий не склоняется из-за окончания или произношения, поэтому редкую форму лучше проверить словарно.</p>
+    <p class="lead">Мужские польские фамилии и большинство мужских иностранных фамилий склоняются. Не оставляй <span class="pl">Kowalski, Nowak, Smith</span> неизменными только потому, что это фамилия. Небольшая группа иностранных фамилий не склоняется из-за окончания или произношения, поэтому редкую форму лучше проверить словарно.</p>
     <div class="scroll"><table class="vt">
       <tr><th>падеж</th><th>Adam Kowalski</th><th>Anna Kowalska</th><th>Kowalscy</th></tr>
       ${NAZW_DEKL.map(r => `<tr><td>${r[0]}</td><td class="w">${r[1]}</td><td class="w">${r[2]}</td><td class="g">${r[3]}</td></tr>`).join("")}
@@ -97,7 +97,7 @@ function renderLudzie(){
       <tr><th>окончание</th><th>пример</th><th>мужчина</th><th>женщина</th><th>семья, супруги</th></tr>
       ${NAZW_TYP.map(r => `<tr><td class="c">${r[0]}</td><td class="w">${r[1]}</td><td class="g flow">${r[2]}</td><td class="dim sm flow">${r[3]}</td><td class="w">${r[4]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>Женская фамилия на согласную не склоняется никогда.</b> <span class="pl">pani Nowak · nie ma pani Nowak · dla pani Nowak · z panią Nowak</span> - форма одна на все падежи, падеж показывает только слово <span class="pl">pani</span>. У мужчины та же фамилия склоняется полностью: <span class="pl">pana Nowaka, panu Nowakowi</span>.</div>
+    <div class="tip"><b>Женская фамилия на согласную не склоняется никогда.</b> <span class="pl">pani Nowak · nie ma pani Nowak · dla pani Nowak · z panią Nowak</span> - форма одна на все падежи, падеж показывает только слово <span class="pl">pani</span>. У мужчины та же фамилия склоняется полностью: <span class="pl">pana Nowaka, panu Nowakowi</span>. У польских мужских фамилий на <span class="pl">-o</span> после мягкой согласной тоже мужской образец: <span class="pl">Puzio → Puzia, Puziowi, Puziem</span>.</div>
     <div class="tip"><b>Фамилии на -ski ведут себя как прилагательные.</b> Значит, и род у них настоящий: <span class="pl">Kowalski / Kowalska</span>, а во множественном - мужско-личное <span class="pl">Kowalscy</span> (вся семья или супруги) против <span class="pl">Kowalskie</span> (только женщины). Отсюда и <span class="pl">państwo Kowalscy byli</span>, а не «były».</div>
 
     <h3>Страны, национальности, языки</h3>
@@ -116,13 +116,13 @@ function renderLudzie(){
     <div class="tip"><b>Название языка меняет форму вместе с конструкцией.</b> <span class="pl">po polsku</span> - наречие и не склоняется вообще, <span class="pl">polskiego</span> - родительный после <span class="pl">uczyć się</span>, <span class="pl">polski</span> - винительный после <span class="pl">znać</span>. Для «я учу польский» - <span class="pl">Uczę się polskiego.</span> <span class="pl">Uczę się po polsku</span> грамматично, но значит «я учусь на польском языке».</div>
 
     <h3>Женские формы профессий</h3>
-    <p class="lead">Образуются от мужской формы суффиксом. Список открытый: новые формы появляются на глазах и не всегда успевают закрепиться.</p>
+    <p class="lead">Многие образуются от мужской формы суффиксом. Есть и пары с разными родовыми окончаниями: <span class="pl">woźny / woźna</span>. Список открытый: новые формы появляются на глазах и не всегда успевают закрепиться.</p>
     <div class="scroll"><table class="vt">
       <tr><th>суффикс</th><th>когда</th><th>примеры</th></tr>
       ${FEMIN.map(f => `<tr><td class="c">${f[0]}</td><td class="dim flow">${f[1]}</td><td class="g flow">${f[2]}</td></tr>`).join("")}
     </table></div>
     <div class="tip"><b>Выбор зависит от контекста и предпочтения человека.</b> <span class="pl">Pani doktor, pani prezes, pani minister</span> широко употребляются, особенно в официальном обращении. Формы <span class="pl">doktorka, profesorka, ministra, gościni</span> нормативны и употребляются, но различаются по регистру и степени закреплённости. Поэтому <span class="pl">u pani doktorki</span> не ошибка; если предпочтение человека известно, лучше следовать ему, а без такой информации в официальном контакте безопасна модель <span class="pl">pani + название должности</span>.</div>
-    <div class="tip"><b>После <span class="pl">być</span> - творительный.</b> <span class="pl">Jestem lekarką. · Ona jest nauczycielką. · Chcę zostać tłumaczką.</span> Женская форма попадает в ту же ловушку, что и мужская, - вкладка «Существительные», Narzędnik.</div>
+    <div class="tip"><b>Название профессии в конструкции <span class="pl">Jestem lekarką</span> стоит в творительном.</b> <span class="pl">Jestem lekarką. · Ona jest nauczycielką. · Chcę zostać tłumaczką.</span> Женская форма попадает в ту же ловушку, что и мужская, - вкладка «Существительные», Narzędnik.</div>
 
     <h3>Письмо и сообщение</h3>
     <p class="lead">Регистр письма задают две строки: обращение сверху и формула прощания снизу. Их берут парой, иначе официальное начало и дружеский конец противоречат друг другу.</p>
@@ -160,7 +160,7 @@ function renderDim(){
       ${DIM_N.map(d => `<tr><td class="w">${d[0]}</td><td class="g">${d[1]}</td><td class="note">${d[2]}</td><td class="dim">${d[3]}</td></tr>`).join("")}
     </table></div>
     <div class="tip"><b>Вторая степень усиливает малость и/или экспрессию.</b> <span class="pl">kot → kotek → koteczek</span> образует всё более уменьшительно-экспрессивную цепочку, но не обязательно сообщает возраст животного: отдельное слово для котёнка - <span class="pl">kocię</span>. Точный оттенок зависит от контекста.</div>
-    <div class="tip"><b>Форма может стать обычным названием.</b> Некоторые образования получают отдельное предметное значение и не всегда ощущаются как ласковые: <span class="pl">torebka</span> может быть небольшой сумкой или упаковкой, <span class="pl">okienko</span> - окошком обслуживания.</div>
+    <div class="tip"><b>Форма может стать обычным названием.</b> Некоторые образования получают отдельное предметное значение и не всегда ощущаются как ласковые. Среднее <span class="pl">okienko</span> может быть окошком обслуживания, а женское <span class="pl">torebka</span> - небольшой сумкой или упаковкой.</div>
 
     <h3>Экспрессивные формы прилагательных</h3>
     <div class="scroll"><table class="vt">
@@ -217,7 +217,7 @@ function renderRod(){
       <tr><th>подрод</th><th>кто это</th><th>Biernik ед.</th><th>Biernik мн.</th><th>Mianownik мн.</th><th>указат.</th><th>прош.</th></tr>
       ${ROD_M.map(r => `<tr><td class="c">${r[0]}</td><td class="dim sm">${r[1]}</td><td class="g">${r[2]}</td><td class="g">${r[3]}</td><td class="g flow">${r[4]}</td><td class="w">${r[5]}</td><td class="w">${r[6]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>m2 - класс грамматический, а не только биологический.</b> Мужские названия животных обычно относятся к m2. К этой же модели лексически присоединяются некоторые неживые слова и смысловые серии: <span class="pl">palę papierosa · jem hamburgera · tańczę poloneza · kupiłem opla · zjadłem banana</span>. Тенденции есть, но полностью надёжного списка нет. Если слово не называет лицо мужского пола, Biernik единственного помогает отличить m2 от m3: совпадение с Dopełniacz указывает на m2, с Mianownik - на m3. У части слов норма колеблется: <span class="pl">mam laptop</span> и разговорное <span class="pl">mam laptopa</span> оба встречаются.</div>
+    <div class="tip"><b>m2 - класс грамматический, а не только биологический.</b> Мужские названия животных обычно относятся к m2. К этой же модели лексически присоединяются некоторые неживые слова и смысловые серии: <span class="pl">palę papierosa · jem hamburgera · tańczę poloneza · kupiłem opla · zjadłem banana</span>. Тенденции есть, но полностью надёжного списка нет. Если мужское существительное не относится к m1, Biernik единственного помогает отличить m2 от m3: совпадение с Dopełniacz указывает на m2, с Mianownik - на m3. У части слов норма колеблется: <span class="pl">mam laptop</span> и разговорное <span class="pl">mam laptopa</span> оба встречаются.</div>
 
     <h3>Три опорных слова для главных различий</h3>
     <p class="lead">По тройке <span class="pl">student · pies · telefon</span> легко проверить Biernik и согласование. Остальные падежные окончания и формы Mianownik множественного нужно сверять по таблицам склонения.</p>
@@ -276,7 +276,7 @@ function renderAlt(){
     <div class="scroll"><table class="vt">
       <tr><th>где</th><th>чередование основы</th><th>примеры</th></tr>
       <tr><td class="flow">Mianownik мужско-личного множественного</td><td class="c">k → c · t → ci</td><td class="w flow">Polak → Polacy · student → studenci</td></tr>
-      <tr><td class="flow">настоящее или простое будущее: формы <span class="pl">ja / ty</span></td><td class="c">s → sz · g → ż · r → rz · d → dzi</td><td class="w flow">piszę / piszesz · mogę / możesz · biorę / bierzesz · jadę / jedziesz</td></tr>
+      <tr><td class="flow">настоящее или простое будущее: формы <span class="pl">ja / ty</span></td><td class="c">s → sz · g → ż · r → rz · d → dzi</td><td class="w flow">pisać → piszę / piszesz · mogę / możesz · biorę / bierzesz · jadę / jedziesz</td></tr>
       <tr><td class="flow">II спряжение: формы <span class="pl">ja / ty</span></td><td class="c">si → sz · zi → ż · ci → c · dzi → dz</td><td class="w flow">proszę / prosisz · wożę / wozisz · płacę / płacisz · chodzę / chodzisz</td></tr>
     </table></div>
     <div class="tip"><b>Глагольную форму не строй по одной букве.</b> Распределение вариантов основы зависит от модели глагола. Учи вместе формы <span class="pl">ja, ty, oni</span>: <span class="pl">piszę, piszesz, piszą</span>; <span class="pl">jadę, jedziesz, jadą</span>.</div>
@@ -301,7 +301,7 @@ function renderAlpha(){
     <h3>Обычные буквы - на что обратить внимание</h3>
     <p class="lead">Русские подсказки ниже приблизительны. Для звуков без точного русского соответствия в таблицах букв и сочетаний дана запись IPA.</p>
     ${ngrid(ABASE.map(a => [a[0], a[1]]))}
-    <div class="tip"><b>Не переноси русскую редукцию гласных.</b> Безударные <span class="pl">a, e, o</span> остаются отчётливыми: в польских <span class="pl">Polska, kobieta, telefon</span> безударное <span class="pl">o</span> не превращается в русское «а».</div>
+    <div class="tip"><b>Не переноси русскую редукцию гласных.</b> Безударные <span class="pl">a, e, o</span> остаются отчётливыми: в польских <span class="pl">kobieta, telefon</span> безударное <span class="pl">o</span> не превращается в русское «а».</div>
 
     <h3>Девять особых букв</h3>
     <div class="scroll"><table class="vt">
@@ -319,8 +319,8 @@ function renderAlpha(){
       <tr><th>запись</th><th>тип</th><th>IPA</th><th>как читать</th><th>примеры</th></tr>
       ${LETTER_GROUPS.map(d => `<tr><td class="g" style="font-size:var(--fs-lead)">${d[0]}</td><td>${d[1]}</td><td class="c">${d[2]}</td><td class="dim">${d[3]}</td><td class="w">${d[4]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>ż и rz - один и тот же звук.</b> На слух не различить, только по написанию слова. Какую букву когда писать - см. таблицу орфографии ниже.</div>
-    <div class="tip"><b><span class="pl">szcz</span> и <span class="pl">ść</span> обозначают по два звука.</b> В <span class="pl">szcz</span> оба твёрдые: <span class="pl">[ʂt͡ʂ]</span>. В <span class="pl">ść</span> оба мягкие: <span class="pl">[ɕt͡ɕ]</span>. Русское щ похоже только на первый мягкий звук <span class="pl">ś [ɕ]</span>, но обычно дольше него. В слове <span class="pl">szczęście</span> начало твёрдое, а сочетание <span class="pl">ść</span> ближе к концу мягкое.</div>
+    <div class="tip"><b>Буква <span class="pl">ż</span> и диграф <span class="pl">rz</span> обозначают один звук.</b> В отдельных словах, например <span class="pl">marznąć</span>, <span class="pl">r</span> и <span class="pl">z</span> произносятся раздельно.</div>
+    <div class="tip"><b><span class="pl">szcz</span> и <span class="pl">ść</span> обозначают по два звука.</b> В <span class="pl">szcz</span> оба твёрдые: <span class="pl">[ʂt͡ʂ]</span>. В <span class="pl">ść</span> оба мягкие: <span class="pl">[ɕt͡ɕ]</span>. Русское щ похоже только на первый мягкий звук <span class="pl">ś [ɕ]</span>, но обычно дольше него. В слове <span class="pl">szczęście</span> начало твёрдое, а буквы <span class="pl">ści</span> перед <span class="pl">e</span> ближе к концу передают два мягких звука.</div>
 
     <h3>Две записи мягкой согласной</h3>
     <p class="lead">Перед согласной и на конце слова мягкость обозначается диакритикой: <span class="pl">ś, ć, ź, ń, dź</span>. Перед другой гласной пишется <span class="pl">i</span>: в <span class="pl">siostra</span> оно только обозначает мягкость и отдельного слога не образует. Если следующим звуком служит само <span class="pl">i</span>, оно одновременно является гласной и смягчает согласную: <span class="pl">siwy</span>.</p>
@@ -336,14 +336,14 @@ function renderAlpha(){
       ${NASAL.map(n => `<tr><td>${n[0]}</td><td class="c">${n[1]}</td><td class="w">${n[2]}</td></tr>`).join("")}
     </table></div>
     <div class="tip"><b>Не дописывай <span class="pl">n</span> или <span class="pl">ń</span> по слуху.</b> Носовая согласная в произношении уже входит в позиционную реализацию одной буквы <span class="pl">ą</span> или <span class="pl">ę</span>. Пиши <span class="pl">dziękuję, ręka, zęby</span>, а не <span class="pl">*dzienkuję, *renka, *zemby</span>.</div>
-    <div class="tip"><b>Мост для русскоязычных.</b> Там, где в польском ą/ę, в русском часто «у» или «я»: после твёрдой согласной - «у» (<span class="pl">ręka</span> - рука, <span class="pl">mąka</span> - мука, <span class="pl">ząb</span> - зуб), после мягкой - «я» (<span class="pl">pięć</span> - пять, <span class="pl">mięso</span> - мясо).</div>
+    <div class="tip"><b>Мост для русскоязычных.</b> В некоторых родственных словах польским <span class="pl">ą / ę</span> соответствуют русские «у» (<span class="pl">ręka</span> - рука, <span class="pl">mąka</span> - мука, <span class="pl">ząb</span> - зуб) или «я» (<span class="pl">pięć</span> - пять, <span class="pl">mięso</span> - мясо). Запоминай эти пары целиком.</div>
 
     <h3>Частые ловушки русской орфографии</h3>
     <p class="lead">Похожие слова и окончания помогают узнать смысл, но русское написание нельзя переносить буква за буквой.</p>
     <div class="scroll"><table class="vt">
       <tr><th>ловушка</th><th>по-польски</th><th>неверный перенос</th><th>как запомнить</th></tr>
       <tr><td>интернациональные слова на <span class="pl">-ция / -сия / -зия</span></td><td class="w"><span class="pl">informacja, dyskusja, wizja, telewizja</span></td><td class="w"><span class="pl">*informacia, *diskussia, *televisia</span></td><td>В частых польских соответствиях пишутся модели <span class="pl">-cja, -sja, -zja</span>.</td></tr>
-      <tr><td>русское окончание прилагательного</td><td class="w"><span class="pl">dobry, nowy, stary</span></td><td class="w"><span class="pl">*dobryj, *nowyj, *staryj</span></td><td>В польском именительном мужского рода окончание уже заканчивается на <span class="pl">-y</span> или <span class="pl">-i</span>; отдельная <span class="pl">j</span> не добавляется.</td></tr>
+      <tr><td>русское окончание прилагательного</td><td class="w"><span class="pl">dobry, nowy, stary</span></td><td class="w"><span class="pl">*dobryj, *nowyj, *staryj</span></td><td>В обычной полной форме именительного мужского рода прилагательное заканчивается на <span class="pl">-y</span> или <span class="pl">-i</span>; отдельная <span class="pl">j</span> не добавляется.</td></tr>
       <tr><td>мягкость русского <span class="pl">л</span></td><td class="w"><span class="pl">lekarz, lampa, lato</span></td><td class="w"><span class="pl">*liekarz, *liampa, *liato</span></td><td>Польская буква <span class="pl">l</span> уже обозначает свой согласный; не вставляй после неё <span class="pl">i</span> по русской модели.</td></tr>
     </table></div>
     <div class="tip"><b>Это частотные соответствия, а не способ переделать любое русское слово.</b> Если польское слово тебе незнакомо, проверь его по словарю: таблица защищает от переноса написания в уже известных родственных словах.</div>
@@ -359,7 +359,7 @@ function renderAlpha(){
       ${DZW_RULES.map(d => `<tr><td class="w">${d[0]}</td><td class="dim">${d[1]}</td><td class="g flow">${d[2]}</td></tr>`).join("")}
     </table></div>
     <div class="tip"><b>prz-, trz-, krz- звучат как [пш-], [тш-], [кш-].</b> После глухой согласной <span class="pl">rz</span> оглушается в <span class="pl">sz</span>: <span class="pl">przepraszam</span> [пшепрашам] · <span class="pl">przez</span> [пшес] · <span class="pl">trzy</span> [тшы] · <span class="pl">krzesło</span> [кшэсўо] · <span class="pl">chrzan</span> [хшан]. Эти сочетания встречаются во многих частотных словах.</div>
-    <div class="tip"><b>Русский даёт полезную опору.</b> «Хлеб» → [хлеп], «лодка» → [лотка], «сделать» → [зделать] показывают знакомые типы ассимиляции. В польском важно дополнительно выучить пары <span class="pl">ż / sz, ź / ś, dż / cz, dź / ć</span> и не переносить изменение произношения на письмо: пишем <span class="pl">chleb, nóż, weź</span>, даже когда слышим глухой звук.</div>
+    <div class="tip"><b>Русский даёт полезную опору.</b> «Хлеб» → [хлеп], «лодка» → [лотка], «сделать» → [зделать] показывают оглушение в конце слова и уподобление соседних согласных по звонкости. В польском важно дополнительно выучить пары <span class="pl">ż / sz, ź / ś, dż / cz, dź / ć</span> и не переносить изменение произношения на письмо: пишем <span class="pl">chleb, nóż, weź</span>, даже когда слышим глухой звук.</div>
 
     <h3>Ударение</h3>
     <p class="term">по-польски: <span class="pl">akcent</span></p>
@@ -380,14 +380,14 @@ function renderAlpha(){
       <tr><th>буква</th><th>когда</th><th>примеры</th></tr>
       ${ORTHO_RZ.map(o => `<tr><td class="c">${o[0]}</td><td>${o[1]}</td><td class="w">${o[2]}</td></tr>`).join("")}
     </table></div>
-    <p class="lead">Родственное русское слово иногда подсказывает историческое <span class="pl">rz</span>: <span class="pl">rzeka - река, morze - море</span>. Но это не надёжное правило: например, <span class="pl">róża - роза</span> пишется с <span class="pl">ż</span>. Сначала используй польские чередования и позиции из таблицы.</p>
+    <p class="lead">Пары <span class="pl">rzeka - река</span> и <span class="pl">morze - море</span> помогают запомнить написание этих слов. Для проверки <span class="pl">rz</span> используй польские чередования и позиции из таблицы.</p>
 
     <h3>Правописание: u или ó</h3>
     <div class="scroll"><table class="vt">
       <tr><th>буква</th><th>когда</th><th>примеры</th></tr>
       ${ORTHO_U.map(o => `<tr><td class="c">${o[0]}</td><td>${o[1]}</td><td class="w">${o[2]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>Проверка родственным словом.</b> Если в польской форме или родственном польском слове на этом месте появляется <span class="pl">o, e</span> или <span class="pl">a</span>, пиши <span class="pl">ó</span>: <span class="pl">mróz → mrozu, siódmy → siedem, wrócić → wracać</span>. Если чередования нет, не угадывай: частотные слова с непроверяемым <span class="pl">ó</span> нужно запомнить или проверить по словарю.</div>
+    <div class="tip"><b>Проверка родственным словом.</b> В установившихся чередованиях <span class="pl">ó</span> соответствует <span class="pl">o, e</span> или <span class="pl">a</span>: <span class="pl">mróz → mrozu, siódmy → siedem, wrócić → wracać</span>. Если написание или чередование вызывает сомнения, проверь слово по словарю.</div>
     <div class="tip"><b>Одинаково звучит, по-разному пишется.</b> Значение различает слова и формы с <span class="pl">u / ó</span>: <span class="pl">Bóg</span> «Бог», <span class="pl">Bug</span> «Буг», <span class="pl">buk</span> «бук»; <span class="pl">lód</span> «лёд», <span class="pl">lud</span> «народ», <span class="pl">lut</span> «припой»; <span class="pl">bród</span> «брод», <span class="pl">brud</span> «грязь».</div>
 
     <h3>Прописная буква</h3>
@@ -402,7 +402,7 @@ function renderAlpha(){
     </table></div>
     <div class="tip"><b>Главная ловушка: <span class="pl">Polak</span> с большой, <span class="pl">polski</span> и <span class="pl">po polsku</span> с маленькой.</b> В русском «поляк» с маленькой, «польский» тоже - то есть расходится только существительное. <span class="pl">Jestem Polakiem, mówię po polsku</span>: в одной фразе обе буквы разные.</div>
     <div class="tip"><b>Что изменилось с 1 января 2026.</b> Жители городов, районов и деревень теперь пишутся <b>с большой</b>: <span class="pl">Warszawianin, Mokotowianin, Zakopianin</span> - раньше было с маленькой. Родовое слово в названиях городских объектов тоже поднялось: <span class="pl">Plac Zbawiciela, Aleja Róż, Park Kościuszki</span>. Единственное исключение - <span class="pl">ulica</span>, она осталась строчной: <span class="pl">ulica Długa</span>. В книгах и вывесках, изданных раньше, встретится старое написание.</div>
-    <div class="tip"><b><span class="pl">Pan / Pani / Państwo</span> пишутся с большой при прямом письменном обращении к адресату.</b> <span class="pl">Szanowna Pani, dziękuję Pani za wiadomość</span> выражает вежливость. В обычном повествовании нужна строчная: <span class="pl">ten pan czeka od godziny</span>. То же относится к <span class="pl">Ty, Ciebie, Tobie, Wasz</span> в письмах и других текстах, прямо обращённых к читателю.</div>
+    <div class="tip"><b><span class="pl">Pan / Pani / Państwo</span> пишутся с большой при прямом письменном обращении к адресату.</b> <span class="pl">Szanowna Pani, dziękuję Pani za wiadomość</span> выражает вежливость. В обычном повествовании нужна строчная: <span class="pl">ten pan czeka od godziny</span>. То же относится к <span class="pl">Ty, Ciebie, Tobie, Wasz</span> в вежливой переписке. В общей инструкции читателям допустима строчная буква.</div>
   </div>${topicPracticeHTML(ALPHA_PRACTICE, "alphabet")}`;
 }
 
@@ -441,7 +441,7 @@ function casePanelHTML(c, num){
   const curNum = num;
   return `
     <h2 class="pl">${c.name}</h2>
-    <p class="lead">${c.ru} · вопросы: <span class="pl">${c.q}</span></p>
+    <p class="lead">${c.ru} · ${c.id === "woł" ? "обращение" : "вопросы"}: <span class="pl">${c.q}</span></p>
     <h3>Когда нужен</h3><ul>${c.use.map(u => `<li>${u}</li>`).join("")}</ul>
     <h3>Предлоги</h3><p class="pl">${c.preps}</p>
     <h3>Окончания существительных</h3>
@@ -587,22 +587,22 @@ function vConj(){
   return `<div class="panel">
     <h2>Четыре спряжения</h2>
     <p class="term">по-польски: <span class="pl">koniugacja · czas teraźniejszy</span></p>
-    <p class="lead">Тип определяется парой форм «я» и «ты»: <span class="pl">-ę/-esz</span>, <span class="pl">-ę/-isz</span>, <span class="pl">-am/-asz</span>, <span class="pl">-em/-esz</span>. Знаешь пару - знаешь всю парадигму.</p>
-    <div class="tip"><b>Одной формы «ты» не хватает.</b> I и IV спряжения дают одинаковое <span class="pl">-esz</span>: <span class="pl">piszesz</span> и <span class="pl">jesz</span>. Различает их «я»: <span class="pl">piszę</span> против <span class="pl">jem</span>. Поэтому смотреть надо на пару. «Я» кончается на <span class="pl">-ę</span> у I и II, на <span class="pl">-am</span> у III (это большая продуктивная группа, а не исключения) и на <span class="pl">-em</span> у IV - там закрытый список из пяти глаголов.</div>
+    <p class="lead">Тип определяется парой форм «я» и «ты»: <span class="pl">-ę/-esz</span>, <span class="pl">-ę/-isz</span> или <span class="pl">-ę/-ysz</span>, <span class="pl">-am/-asz</span>, <span class="pl">-em/-esz</span>. Особые формы третьего лица множественного числа запоминай отдельно.</p>
+    <div class="tip"><b>Одной формы «ты» не хватает.</b> I и IV спряжения дают одинаковое <span class="pl">-esz</span>: <span class="pl">piszesz</span> и <span class="pl">jesz</span>. Различает их «я»: <span class="pl">piszę</span> против <span class="pl">jem</span>. Поэтому смотреть надо на пару. «Я» кончается на <span class="pl">-ę</span> у I и II, на <span class="pl">-am</span> у III (это большая продуктивная группа, а не исключения) и на <span class="pl">-em</span> у IV - там пять базовых глаголов и их приставочные производные.</div>
 
     <h3>Сводка окончаний</h3>
     <div class="scroll"><table>
-      <tr><th></th><th>I<span class="tr">-ę / -esz</span></th><th>II<span class="tr">-ę / -isz</span></th><th>III<span class="tr">-am / -asz</span></th><th>IV<span class="tr">-em / -esz</span></th></tr>
+      <tr><th></th><th>I<span class="tr">-ę / -esz</span></th><th>II<span class="tr">-ę / -isz, -ysz</span></th><th>III<span class="tr">-am / -asz</span></th><th>IV<span class="tr">-em / -esz</span></th></tr>
       ${PERS.map((p,i) => `<tr><td class="dim" style="width:96px">${p}</td>${
         ["I","II","III","IV"].map(k => `<td class="c">-${KEND[k][i].join(" / -")}</td>`).join("")}</tr>`).join("")}
     </table></div>
 
     <h3>Как определить спряжение по инфинитиву</h3>
     ${KON.map(c => `<p><span class="kbadge">${c.n}</span> ${c.find}</p>`).join("")}
-    <div class="tip"><b>Приём для -ać и -eć.</b> Переведи глагол на русский и поставь в форму «ты». Слышишь <b>-ае-</b> (чит<b>ае</b>шь) → III: <span class="pl">czytasz</span>. Слышишь <b>-и-</b> (сто<b>и</b>шь) → II: <span class="pl">stoisz</span>. Слышишь <b>-е-</b> (п<b>и</b>ш<b>е</b>шь) → I: <span class="pl">piszesz</span>. Работает только на похожих словах.</div>
+    <div class="tip"><b>Приём для -ać и -eć.</b> Переведи глагол на русский и поставь в форму «ты». Слышишь <b>-ае-</b> (чит<b>ае</b>шь) → III: <span class="pl">czytasz</span>. Слышишь <b>-и-</b> (сто<b>и</b>шь) → II: <span class="pl">stoisz</span>. Слышишь <b>-е-</b> (п<b>и</b>ш<b>е</b>шь) → I: <span class="pl">piszesz</span>. Используй это как подсказку для этих примеров. Даже у похожих слов возможны расхождения: «умеешь» - <span class="pl">umiesz</span>, а по паре <span class="pl">umiem, umiesz</span> видно IV спряжение.</div>
 
     <h3>Правило бабочки</h3>
-    <p class="lead">В настоящем времени у глагола максимум две основы. Маленькое крыло - <b>ja</b> и <b>oni</b>, большое - <b>ty, on, my, wy</b>. Знаешь по одному слову из каждого крыла - достроишь всю таблицу. Прошедшее и будущее строятся отдельно, а <span class="pl">być</span> вне схемы: <span class="pl">jestem</span> идёт с большим крылом, <span class="pl">są</span> остаётся в малом.</p>
+    <p class="lead">У многих глаголов формы настоящего времени удобно объединить в две группы. Маленькое крыло - <b>ja</b> и <b>oni</b>, большое - <b>ty, on, my, wy</b>. У некоторых глаголов форму <span class="pl">oni</span> нужно запомнить отдельно: <span class="pl">jem, jesz, jedzą</span> и <span class="pl">wiem, wiesz, wiedzą</span>. Простое будущее у совершенных глаголов имеет те же личные окончания: <span class="pl">zaniosę, zaniesiesz, zaniosą</span>. Отдельно строятся прошедшее и составное будущее, а <span class="pl">być</span> вне схемы: <span class="pl">jestem</span> идёт с большим крылом, <span class="pl">są</span> остаётся в малом.</p>
     <div class="scroll"><table>
       <tr><th>глагол</th><th>малое крыло · ja, oni</th><th>большое крыло · ty, on, my, wy</th></tr>
       ${MOTYL.map(m => `<tr><td class="w">${m[0]}</td><td class="g">${m[1]}</td><td class="w">${m[2]}</td></tr>`).join("")}
@@ -621,16 +621,16 @@ function vConj(){
     </table></div>
     <p class="pl" style="margin-top:10px">kupować → kupuję · studiować → studiuję · gotować → gotuję · dziękować → dziękuję · fotografować → fotografuję · wychowywać → wychowuję · pokazywać → pokazuję · zapisywać → zapisuję</p>
     <div class="tip">Не все глаголы с похожим окончанием идут по этой модели: <span class="pl">bywać → bywam, zdobywać → zdobywam, przeżywać → przeżywam</span>. <span class="pl">chować → chowam, chowasz</span> тоже относится к III спряжению.</div>
-    <div class="tip"><b>В <span class="pl">-owywać</span> отбрасывается только <span class="pl">-ywać</span>, <span class="pl">-ow-</span> остаётся.</b> <span class="pl">przygotow|ywać → przygotow|uj|emy</span>. Если потерять слог, получится форма совершенного глагола, то есть будущее время: <span class="pl">przygotować → przygotujemy</span> - «приготовим», а не «готовим». Так же <span class="pl">rozczarowywać → rozczarowuję</span>, но <span class="pl">rozczarować → rozczaruję</span>; <span class="pl">doładowywać → doładowuję</span>, но <span class="pl">doładować → doładuję</span>. Проверка: форма от несовершенного глагола длиннее, чем от совершенного.</div>
+    <div class="tip"><b>В <span class="pl">-owywać</span> отбрасывается только <span class="pl">-ywać</span>, <span class="pl">-ow-</span> остаётся.</b> <span class="pl">przygotow|ywać → przygotow|uj|emy</span>. В следующих трёх парах при потере слога получится форма совершенного глагола, то есть будущее время: <span class="pl">przygotować → przygotujemy</span> - «приготовим», а не «готовим». Так же <span class="pl">rozczarowywać → rozczarowuję</span>, но <span class="pl">rozczarować → rozczaruję</span>; <span class="pl">doładowywać → doładowuję</span>, но <span class="pl">doładować → doładuję</span>. В других парах проверяй обе основы: <span class="pl">zachowywać → zachowuję</span>, <span class="pl">zachować → zachowam</span>.</div>
     <div class="tip"><b><span class="pl">-uję</span> и <span class="pl">-uje</span> - разные лица.</b> <span class="pl">ja parkuję</span>, но <span class="pl">on parkuje</span>; <span class="pl">ja kupuję</span>, но <span class="pl">ona kupuje</span>. Без хвостика у <span class="pl">ę</span> форма читается как 3-е лицо.</div>
 
     <h3>Глаголы на -nąć</h3>
     <p>Настоящее (или простое будущее, если вид совершенный) - по I спряжению: <span class="pl">zamknę, zamkniesz, zamknie, zamkniemy, zamkniecie, zamkną</span>.</p>
     <div class="scroll"><table>
       <tr><th>тип</th><th>прошедшее</th><th>пример</th></tr>
-      <tr><td>-ną- остаётся (ą → ę)</td><td class="c">zamknął / zamknęła</td><td class="w">zamknąć, ciągnąć, krzyknąć, zniknąć</td></tr>
+      <tr><td>-ną- остаётся (ą → ę)</td><td class="c">zamknął / zamknęła</td><td class="w">zamknąć, ciągnąć, krzyknąć</td></tr>
       <tr><td>-ną- выпадает</td><td class="c">rósł / rosła / rośli</td><td class="w">rosnąć, marznąć</td></tr>
-      <tr><td>две формы</td><td class="c">niknął = nikł</td><td class="w">niknąć, więdnąć</td></tr>
+      <tr><td>две формы</td><td class="c">niknął = nikł</td><td class="w">niknąć, więdnąć; zniknąć → znikł / zniknął</td></tr>
     </table></div>
     <p class="lead">Вид не предсказывает форму: <span class="pl">ciągnąć</span> несовершенный, но <span class="pl">ciągnął</span>; <span class="pl">zniknąć</span> совершенный, но <span class="pl">zniknął</span>. Форму прошедшего времени у таких глаголов нужно запоминать вместе с инфинитивом.</p>
 
@@ -650,10 +650,10 @@ function vConj(){
 
     <h3>Модальные</h3>
     <p class="pl">muszę (должен) · mogę (могу) · chcę (хочу) · umiem (умею) · potrafię (в состоянии)</p>
-    <p class="lead"><span class="pl">trzeba, można, wolno, warto, należy</span> - безличные, лица не имеют: <span class="pl">trzeba iść, można wejść, nie wolno palić</span>. Прошедшее - с <span class="pl">było</span>: <span class="pl">trzeba było iść</span>.</p>
+    <p class="lead"><span class="pl">trzeba, można, wolno, warto, należy</span> - безличные, лица не имеют: <span class="pl">trzeba iść, można wejść, nie wolno palić</span>. Прошедшее - с <span class="pl">było</span>: <span class="pl">trzeba było iść</span>. У <span class="pl">należy</span> своя форма: <span class="pl">należało iść</span>.</p>
     <p class="lead" style="margin-top:6px"><span class="pl">powinienem / powinnam</span> - «следует, надо бы». Не спрягается ни по одному из четырёх типов: форма зависит от рода, как в прошедшем времени. Полная парадигма и разбор <span class="pl">musieć / powinien / trzeba</span> - во вкладке «Наклонения».</p>
-    <div class="tip"><b>znać или wiedzieć.</b> Критерий не «объект или факт», а конструкция. <span class="pl">znać</span> + существительное, называющее конкретный объект, в Bierniku - даже если это информация: <span class="pl">Znam pana Kowalskiego · Znam polski · Znam adres · Znam odpowiedź.</span> Под отрицанием этот Biernik, как обычно, уходит в Dopełniacz: <span class="pl">Nie znam drogi, nie znam adresu.</span> <span class="pl">wiedzieć</span> - с придаточным (<span class="pl">że, gdzie, kiedy, czy</span>) или с <span class="pl">o + Miejscownik</span>: <span class="pl">Wiem, że przyjdzie · Nie wiem, gdzie on jest · Wiem o tym.</span> Сказать <span class="bad">wiem adres</span> нельзя - объект назван, значит <span class="pl">znać</span>.</div>
-    <div class="tip"><b>Стык: to, coś, nic, wszystko.</b> Эти местоимения формально стоят на месте прямого дополнения, но идут с <span class="pl">wiedzieć</span>: <span class="pl">Wiem to · Nic nie wiem · Wiem wszystko · Skąd to wiesz?</span> Они не называют объект, а заменяют придаточное - «знаю то, что…». Проверка на границе: <span class="pl">Znam tę odpowiedź</span> (ответ назван) - <span class="pl">znać</span>; <span class="pl">Wiem to</span> (отсылка вместо называния) - <span class="pl">wiedzieć</span>.</div>
+    <div class="tip"><b>znać или wiedzieć.</b> Критерий не «объект или факт», а конструкция. <span class="pl">znać</span> + существительное или местоимение в Bierniku. Дополнение может обозначать человека, понятие или сведения: <span class="pl">Znam pana Kowalskiego · Znam polski · Znam adres · Znam odpowiedź.</span> Под отрицанием этот Biernik, как обычно, уходит в Dopełniacz: <span class="pl">Nie znam drogi, nie znam adresu.</span> <span class="pl">wiedzieć</span> - с придаточным (<span class="pl">że, gdzie, kiedy, czy</span>) или с <span class="pl">o + Miejscownik</span>: <span class="pl">Wiem, że przyjdzie · Nie wiem, gdzie on jest · Wiem o tym.</span> Об адресе говорят <span class="pl">Znam adres</span> или <span class="pl">Wiem, jaki jest adres</span>. У <span class="pl">wiedzieć</span> возможно и прямое дополнение с общим значением: <span class="pl">Wiem różne rzeczy</span>.</div>
+    <div class="tip"><b>Стык: to, coś, nic, wszystko.</b> Эти местоимения формально стоят на месте прямого дополнения, и могут употребляться с <span class="pl">wiedzieć</span>: <span class="pl">Wiem to · Nic nie wiem · Wiem wszystko · Skąd to wiesz?</span> В этих примерах они передают содержание сообщения - «знаю то, что…». Проверка на границе: <span class="pl">Znam tę odpowiedź</span> (ответ назван) - <span class="pl">znać</span>; <span class="pl">Wiem to</span> относится к известному сообщению. О знакомой мелодии можно сказать <span class="pl">Znam to</span>.</div>
   </div>`;
 }
 
@@ -671,8 +671,8 @@ function vCzasy(){
       <tr><th>способ</th><th>что делает</th><th>примеры</th></tr>
       ${ASPEKT_JAK.map(a => `<tr><td class="c">${a[0]}</td><td class="dim flow">${a[1]}</td><td class="g flow">${a[2]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>Приставка меняет не только вид.</b> <span class="pl">pisać → napisać</span> - тот же смысл, только законченный. Но <span class="pl">pisać → podpisać</span> (подписать), <span class="pl">przepisać</span> (переписать), <span class="pl">zapisać</span> (записать), <span class="pl">wypisać</span> (выписать) - это уже другие глаголы. «Чистая» приставка, которая меняет только вид, у каждого глагола своя, и её учат вместе со словом.</div>
-    <div class="tip"><b>Цепочка работает в обе стороны.</b> <span class="pl">pisać</span> (несов.) → <span class="pl">podpisać</span> (сов., новое значение) → <span class="pl">podpisywać</span> (несов. от нового значения). Приставка даёт совершенный вид, суффикс возвращает несовершенный. Так устроена почти вся глагольная лексика: <span class="pl">czytać → przeczytać</span>, но <span class="pl">czytać → odczytać → odczytywać</span>.</div>
+    <div class="tip"><b>Приставка меняет не только вид.</b> <span class="pl">pisać → napisać</span> - тот же смысл, только законченный. Но <span class="pl">pisać → podpisać</span> (подписать), <span class="pl">przepisać</span> (переписать), <span class="pl">zapisać</span> (записать), <span class="pl">wypisać</span> (выписать) - это уже другие глаголы. Если члены видовой пары различаются приставкой, учи её вместе со словом. Есть и пары без добавления приставки: <span class="pl">kupować → kupić</span>.</div>
+    <div class="tip"><b>Цепочка работает в обе стороны.</b> <span class="pl">pisać</span> (несов.) → <span class="pl">podpisać</span> (сов., новое значение) → <span class="pl">podpisywać</span> (несов. от нового значения). В таких цепочках приставка образует совершенный глагол, а суффикс - его несовершенную пару: <span class="pl">czytać → przeczytać</span>, но <span class="pl">czytać → odczytać → odczytywać</span>.</div>
 
     <h3>Вид не генерируется механически</h3>
     <div class="tip"><b>Запоминай не приставку, а цепочку.</b> Сначала проверь словарную пару: <span class="pl">czytać → przeczytać</span>. Если приставка создаёт новое значение, это уже новое слово: <span class="pl">pisać → podpisać</span>. Для такого совершенного глагола при необходимости учи и вторичный несовершенный: <span class="pl">podpisać → podpisywać</span>. В записи слова полезно держать сразу три пометы: значение, вид и управление.</div>
@@ -684,6 +684,12 @@ function vCzasy(){
     </table></div>
     <div class="tip"><b>Сидеть, садиться, сесть - три глагола, как и в русском.</b> Состояние и смена положения - разные слова: <span class="pl">siedzieć</span> (сидеть), <span class="pl">siadać</span> (садиться, несов.), <span class="pl">usiąść</span> (сесть, сов.). <span class="pl">Siedzę przy stole</span> - уже сижу. <span class="pl">Codziennie siadam przy stole o ósmej</span> - сажусь каждый день. <span class="pl">Usiadłem przy stole</span> - сел. Так же устроены <span class="pl">leżeć - kłaść się / położyć się</span> и <span class="pl">stać - wstawać / wstać</span>.</div>
 
+    <div class="tip"><b>Поиск и результат.</b> <span class="pl">Szukałem kluczy, ale ich nie znalazłem.</span> Искать и найти обозначают разные действия. Для «находить / найти» видовая пара <span class="pl">znajdować / znaleźć</span>. Так же различаются <span class="pl">pamiętać</span> «помнить» и <span class="pl">zapamiętywać / zapamiętać</span> «запоминать / запомнить».</div>
+    <div class="tip">
+      <p><b>Практика.</b> Закончи <span class="pl">Wczoraj szukałem kluczy…</span> дважды: в одном рассказе ключи нашлись, в другом их найти не удалось. Затем выбери форму глагола «находить / найти»: <span class="pl">Kiedyś często ___ monety na plaży. Wczoraj ___ na plaży jedną monetę.</span> Используй <span class="pl">znajdowałem</span> и <span class="pl">znalazłem</span>.</p>
+      <details><summary>Образцы ответов</summary><p class="pl">Wczoraj szukałem kluczy i w końcu znalazłem je w kurtce. · Wczoraj szukałem kluczy, ale ich nie znalazłem.</p><p><span class="pl">Kiedyś często znajdowałem monety na plaży. Wczoraj znalazłem na plaży jedną monetę.</span> В первой фразе речь о повторявшихся находках, во второй - об одной конкретной находке.</p></details>
+    </div>
+
     <h3>Как выбрать вид</h3>
     <p class="lead">Образовать пару - полдела. Дальше каждый раз надо решать, какую половину брать. Русская интуиция здесь часто помогает, но пары и управление лучше сверять, особенно у приставочных глаголов.</p>
     <div class="scroll"><table class="vt">
@@ -694,8 +700,8 @@ function vCzasy(){
       <tr><th>слова-маркеры</th><th>какие</th></tr>
       ${WYBOR_SLOWA.map(w => `<tr><td class="w">${w[0]}</td><td class="g flow">${w[1]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>Единственная настоящая ловушка - настоящее время.</b> Русское «я делаю» нельзя перевести совершенным: <span class="bad">zrobię</span> значит «сделаю». Если действие происходит сейчас, вид только несовершенный, без вариантов: <span class="pl">robię, czytam, piszę</span>.</div>
-    <div class="tip"><b><span class="pl">przez godzinę</span> и <span class="pl">w godzinę</span> - не одно и то же.</b> <span class="pl">Czytałem przez godzinę</span> - час читал, дочитал или нет, неизвестно. <span class="pl">Przeczytałem to w godzinę</span> - уложился за час и закончил. В русском это тоже две разные конструкции: «читал час» и «прочитал за час». Различие несёт предлог: <span class="pl">przez</span> + Biernik - сколько длилось, <span class="pl">w</span> + Biernik - за какой срок уложился, а вид просто согласуется. Подробнее - «Отрезки времени» во вкладке «Числительные».</div>
+    <div class="tip"><b>Вид в настоящем времени.</b> Русское «я делаю» нельзя перевести совершенным: <span class="bad">zrobię</span> значит «сделаю». Для действия, которое сейчас идёт, употребляй настоящее время несовершенного вида: <span class="pl">robię, czytam, piszę</span>. Саму просьбу можно выразить формой будущего: <span class="pl">Poproszę o rachunek</span>.</div>
+    <div class="tip"><b><span class="pl">przez godzinę</span> и <span class="pl">w godzinę</span> - не одно и то же.</b> <span class="pl">Czytałem przez godzinę</span> - час читал, дочитал или нет, неизвестно. <span class="pl">Przeczytałem to w godzinę</span> - уложился за час и закончил. В русском это тоже две разные конструкции: «читал час» и «прочитал за час». Различие несёт предлог: <span class="pl">przez</span> + Biernik - сколько длилось, <span class="pl">w</span> + Biernik - за какой срок уложился. Сам предлог вид не определяет: <span class="pl">Poczytałem przez godzinę</span> - «я почитал час». Подробнее - «Отрезки времени» во вкладке «Числительные».</div>
 
     <h3>Сетка: какой вид в каком времени</h3>
     <div class="scroll"><table>
@@ -707,19 +713,19 @@ function vCzasy(){
 
     <h3>Прошедшее время</h3>
     <p class="term">по-польски: <span class="pl">czas przeszły</span></p>
-    <p>Основа: инфинитив минус <b>-ć</b>, дальше <b>-ł-</b> и окончание рода и лица. В единственном числе род есть и в русском («я делал / делала»), польская особенность - родовые формы ещё и в 1-м и 2-м лице множественного: <span class="pl">robiliśmy / robiłyśmy</span>, <span class="pl">robiliście / robiłyście</span>.</p>
+    <p>У глаголов типа <span class="pl">robić, czytać</span> убери <b>-ć</b> и добавь <b>-ł-</b> или <b>-l-</b> с окончанием рода и лица. <b>-l-</b> нужен в мужско-личном множественном: <span class="pl">robili, robiliśmy</span>. У других глаголов основа может меняться: <span class="pl">rozumieć → rozumiał, piec → piekł</span>. В единственном числе род есть и в русском («я делал / делала»), польская особенность - родовые формы ещё и в 1-м и 2-м лице множественного: <span class="pl">robiliśmy / robiłyśmy</span>, <span class="pl">robiliście / robiłyście</span>.</p>
     <div class="scroll"><table>
       <tr><th>лицо</th><th>м. род</th><th>ж. род</th><th>ср. род</th></tr>
       ${PAST.map(p => `<tr><td class="dim">${p[0]}</td><td class="w">${p[1]}</td><td class="w">${p[2]}</td><td class="${p[3]==="-"?"none":"w"}">${p[3]}</td></tr>`).join("")}
     </table></div>
-    <p class="lead">Множественное различает только два рода: <b>мужско-личный</b> (есть хоть один мужчина) - <span class="pl">robili</span>, и <b>всё остальное</b> - <span class="pl">robiły</span>.</p>
-    <div class="tip"><b>Перед <span class="pl">i</span> пишется <span class="pl">l</span>, а не <span class="pl">ł</span>.</b> В мужско-личной форме основа меняется: <span class="pl">był → byli · planował → planowali · robił → robili</span>. У глаголов на <span class="pl">-eć</span> меняется ещё и гласная: <span class="pl">miał → mieli · widział → widzieli</span>. Во всех остальных формах <span class="pl">ł</span> остаётся: <span class="pl">byłam, planowały, zorganizowałyśmy</span>. Сочетания <span class="pl">łi</span> в польских словах не бывает.</div>
+    <p class="lead">Во множественном форма зависит от подлежащего: <b>мужско-личное</b> <span class="pl">ludzie robili</span> и <b>немужско-личное</b> <span class="pl">kobiety robiły, dzieci robiły</span>. Если подлежащее перечисляет мужчин и женщин, употребляется форма на <span class="pl">-li</span>.</p>
+    <div class="tip"><b>В прошедшем времени в мужско-личной форме <span class="pl">ł</span> меняется на <span class="pl">l</span>.</b> В мужско-личной форме основа меняется: <span class="pl">był → byli · planował → planowali · robił → robili</span>. У части глаголов на <span class="pl">-eć</span> меняется ещё и гласная: <span class="pl">miał → mieli · widział → widzieli</span>. Во всех остальных формах <span class="pl">ł</span> остаётся: <span class="pl">byłam, planowały, zorganizowałyśmy</span>.</div>
 
     <h3>Чередования в прошедшем</h3>
     <div class="scroll"><table>
       <tr><td style="width:34%">часть глаголов на <b>-eć</b></td><td class="c">e → a</td><td class="w">musieć → musiał, musiała, <b>но</b> musieli</td></tr>
-      <tr><td>инфинитив на <b>-ąć</b></td><td class="c">ą → ę</td><td class="w">zacząć → zaczął, <b>но</b> zaczęła, zaczęli</td></tr>
-      <tr><td>основа на <b>-o-</b></td><td class="c">o → ó</td><td class="w">móc → mógł, nieść → niósł (но mogła, niosła)</td></tr>
+      <tr><td>часть глаголов на <b>-ąć</b></td><td class="c">ą → ę</td><td class="w">zacząć → zaczął, <b>но</b> zaczęła, zaczęli</td></tr>
+      <tr><td>у некоторых глаголов с <b>o</b> в основе</td><td class="c">o → ó</td><td class="w">móc → mógł, nieść → niósł (но mogła, niosła)</td></tr>
     </table></div>
 
     <h3>Нерегулярные в прошедшем</h3>
@@ -736,7 +742,7 @@ function vCzasy(){
 
     <h3>Будущее: несовершенный вид → составное</h3>
     <p class="term">по-польски: <span class="pl">czas przyszły złożony</span></p>
-    <p><span class="pl">będę</span> + инфинитив <b>или</b> + форма на -ł. Смысл одинаковый.</p>
+    <p><span class="pl">będę</span> + инфинитив <b>или</b> + форма на -ł. Смысл одинаковый. Сам глагол <span class="pl">być</span> в будущем имеет простые формы: <span class="pl">będę, będziesz, będzie</span>.</p>
     <div class="scroll"><table>
       <tr><th>лицо</th><th>+ инфинитив</th><th>+ форма на -ł (м. / ж.)</th></tr>
       <tr><td class="dim">ja</td><td class="w">będę czytać</td><td class="g">będę czytał / czytała</td></tr>
@@ -749,7 +755,7 @@ function vCzasy(){
     <div class="tip"><b>Три ловушки.</b> 1) Никогда <span class="bad">będę być</span> - просто <span class="pl">będę</span>. 2) Никогда <span class="bad">będę zrobić</span> и <span class="bad">będę zrobił</span>: совершенный <span class="pl">zrobić</span> образует простое будущее <span class="pl">zrobię</span>. 3) Модальные почти всегда идут в форме на -ł: <span class="pl">będę mógł, będę musiała, będzie chciał</span>.</div>
 
     <h3>Слова-подсказки</h3>
-    <p class="pl">wczoraj · przedwczoraj · w zeszłym tygodniu · rok temu - прошедшее<br>teraz · zawsze · codziennie · zwykle - настоящее<br>jutro · pojutrze · za godzinę · w przyszłym roku - будущее</p>
+    <p class="pl">wczoraj · przedwczoraj · w zeszłym tygodniu · rok temu - прошедшее<br>teraz - сейчас; zawsze · codziennie · zwykle - частота в настоящем, прошедшем или будущем<br>jutro · pojutrze · za godzinę · w przyszłym roku - будущее</p>
   </div>`;
 }
 
@@ -761,22 +767,22 @@ function vTryby(){
 
     <h3>Повелительное: как образуется</h3>
     <p class="term">по-польски: <span class="pl">tryb rozkazujący</span></p>
-    <p>I и II спряжение - берём форму <b>ty</b> и отбрасываем окончание. III и IV - берём форму <b>oni</b> и отбрасываем <b>-ą</b>. Дальше <b>+ -my</b> для «мы» и <b>+ -cie</b> для «вы».</p>
+    <p>В I и II спряжении часто помогает форма <b>ty</b> без окончания с учётом чередований: <span class="pl">robisz → rób</span>. В III и IV часто помогает форма <b>oni</b> без <b>-ą</b>. Особые формы запоминай отдельно: <span class="pl">mieć → miej, chcieć → chciej</span>. Формы на <span class="pl">-ij / -yj</span> смотри под таблицей. Дальше <b>+ -my</b> для «мы» и <b>+ -cie</b> для «вы».</p>
     <div class="scroll"><table>
       <tr><th>глагол</th><th>от чего</th><th>ty</th><th>my</th><th>wy</th><th>on / ona / oni / one</th><th></th></tr>
       ${IMPER.map(v => `<tr><td class="w">${v[0]}</td><td class="dim sm">${v[1]}</td>
         <td class="g">${v[2]}</td><td class="w">${v[3]}</td><td class="w">${v[4]}</td><td class="w">${v[5]}</td>
         <td class="dim sm">${v[6]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>Смягчение на конце.</b> si → ś, zi → ź, ci → ć, dzi → dź, ni → ń: <span class="pl">prosić → proś, wozić → woź, chodzić → chodź, zaprosić → zaproś</span>. Если основа не выговаривается - добавляем <b>-ij / -yj</b>: <span class="pl">spać → śpij, zapomnieć → zapomnij, zamknąć → zamknij, trzeć → trzyj</span>. Отдельно: <span class="pl">otworzyć → otwórz, pomóc → pomóż</span> - здесь o → ó.</div>
+    <div class="tip"><b>Смягчение на конце.</b> si → ś, zi → ź, ci → ć, dzi → dź, ni → ń: <span class="pl">prosić → proś, wozić → woź, chodzić → chodź, zaprosić → zaproś</span>. У части глаголов повелительная форма оканчивается на <b>-ij / -yj</b>: <span class="pl">spać → śpij, zapomnieć → zapomnij, zamknąć → zamknij, trzeć → trzyj</span>. Отдельно: <span class="pl">otworzyć → otwórz, pomóc → pomóż</span> - здесь o → ó.</div>
     <h3>Повелительное по лицам</h3>
-    <p>Лицо в скобках задания сразу говорит, какая нужна конструкция. Своя форма повелительного есть только у <b>ty, my, wy</b>. Для всех остальных лиц берут <span class="pl">niech</span> и обычную форму глагола.</p>
+    <p>Лицо в скобках задания сразу говорит, какая нужна конструкция. Своя форма повелительного есть только у <b>ty, my, wy</b>. Для третьего лица берут <span class="pl">niech</span> и обычную форму глагола.</p>
     <div class="scroll"><table class="vt">
       <tr><th>лицо</th><th>конструкция</th><th>пример</th></tr>
       ${IMPER_PERSON.map(p => `<tr><td class="w">${p[0]}</td><td class="flow">${p[1]}</td><td class="g flow">${p[2]}</td></tr>`).join("")}
     </table></div>
     <div class="tip"><b>Откуда <span class="pl">niech</span>.</b> Это частица «пусть», из старого глагола <span class="pl">niechać</span> «оставить, позволить»: его повелительное <span class="pl">niechaj!</span> сократилось до <span class="pl">niech</span>. Родня - белорусское <span class="pl">няхай / хай</span> и украинское <span class="pl">нехай</span>. Полное <span class="pl">niechaj</span> живёт в торжественной речи, а в разговоре - формулы <span class="pl">Niech żyje! · Niech będzie</span> («ладно, пусть так»).</div>
-    <div class="tip"><b><span class="pl">nie</span> - перед глаголом, <span class="pl">się</span> - после.</b> <span class="pl">Nie denerwuj się. · Nie spóźniajcie się. · Umówcie się.</span> Форму строят как обычно: <span class="pl">spóźniają → spóźniaj → spóźniajcie</span>. Вид при отрицании обычно несовершенный, об этом ниже.</div>
+    <div class="tip"><b>В коротком приказе <span class="pl">się</span> часто стоит после глагола. Если перед глаголом есть другие слова, возможна и позиция перед ним: <span class="pl">Tylko się nie spóźnij!</span></b> <span class="pl">Nie denerwuj się. · Nie spóźniajcie się. · Umówcie się.</span> Форму строят как обычно: <span class="pl">spóźniają → spóźniaj → spóźniajcie</span>. Вид при отрицании обычно несовершенный, об этом ниже.</div>
     <div class="tip"><b>Формы с niech.</b> Для 3-го лица берём обычную форму глагола: <span class="pl">niech czyta / niech czytają, niech zrobi / niech zrobią</span>. Так же строится официальное обращение: <span class="pl">Niech pan czyta. Niech państwo czytają.</span></div>
 
     <h3>Вежливость вместо приказа</h3>
@@ -791,7 +797,7 @@ function vTryby(){
 
     <h3>Условное наклонение</h3>
     <p class="term">по-польски: <span class="pl">tryb przypuszczający</span></p>
-    <p>Форма прошедшего времени + <b>-by</b> + окончание лица. Род сохраняется.</p>
+    <p>Форма 3-го лица прошедшего времени + <b>-by</b> с личным окончанием, если оно есть: <span class="pl">chciał + bym → chciałbym</span>. Род сохраняется.</p>
     <div class="scroll"><table>
       <tr><th>лицо</th><th>окончание</th><th>chcieć - м. род</th><th>chcieć - ж. род</th></tr>
       <tr><td class="dim">ja</td><td class="c">-bym</td><td class="w">chciałbym</td><td class="w">chciałabym</td></tr>
@@ -810,10 +816,10 @@ function vTryby(){
       <tr><td class="w">Chętnie bym pojechał.</td><td>раздельно после наречия</td></tr>
       <tr><td class="w">Należałoby zadzwonić.</td><td>безличная форма</td></tr>
     </table>
-    <div class="tip"><b>Условие целиком.</b> <span class="pl">Gdyby + условное, to + условное</span>: <span class="pl">Gdybym miał czas, poszedłbym z tobą.</span> Оба глагола в условном. Русское «бы» тоже стоит в обеих частях («если бы у меня было время, я бы пошёл»), но оно неизменяемо, а польская <span class="pl">-by</span> спрягается по лицам: <span class="pl">gdybym, gdybyś, gdybyśmy</span>.</div>
+    <div class="tip"><b>Условие целиком.</b> В условной части показатель <span class="pl">by</span> уже входит в <span class="pl">gdybym</span>, а в главной присоединяется к глаголу: <span class="pl">Gdybym miał czas, poszedłbym z tobą.</span> Оба глагола в условном. Русское «бы» тоже стоит в обеих частях («если бы у меня было время, я бы пошёл»), но оно неизменяемо, а польская <span class="pl">-by</span> спрягается по лицам: <span class="pl">gdybym, gdybyś, gdybyśmy</span>.</div>
 
     <h3>Окончание лица ставится один раз</h3>
-    <p class="lead">Когда <span class="pl">-by</span> стоит отдельно от глагола (<span class="pl">gdyby, żeby, aby</span> или <span class="pl">bym</span> после местоимения и наречия), окончание лица уходит вместе с ним. Глагол остаётся голой формой на <span class="pl">-ł, -ła, -li, -ły</span>, как в 3-м лице прошедшего. Род и число он при этом сохраняет: <span class="pl">gdybym miała</span>, <span class="pl">żebyście przyszły</span>.</p>
+    <p class="lead">Когда <span class="pl">-by</span> стоит отдельно от глагола (<span class="pl">gdyby, żeby, aby</span> или <span class="pl">bym</span> после местоимения и наречия), окончание лица уходит вместе с ним. В личной конструкции остаётся форма глагола на <span class="pl">-ł, -ła, -ło, -li, -ły</span>, как в 3-м лице прошедшего. Род и число он при этом сохраняет: <span class="pl">gdybym miała</span>, <span class="pl">żebyście przyszły</span>.</p>
     <div class="scroll"><table class="vt">
       <tr><th>ошибка</th><th>верно</th><th>где окончание</th></tr>
       <tr><td class="bad">Gdybym miałem czas</td><td class="g">Gdybym miał czas</td><td class="dim">gdyby<b>m</b></td></tr>
@@ -822,26 +828,26 @@ function vTryby(){
       <tr><td class="bad">Chcę, żebyś przyszedłeś</td><td class="g">Chcę, żebyś przyszedł</td><td class="dim">żeby<b>ś</b></td></tr>
       <tr><td class="bad">Gdybyśmy się nie przygotowaliśmy</td><td class="g">Gdybyśmy się nie przygotowali</td><td class="dim">gdyby<b>śmy</b></td></tr>
     </table></div>
-    <div class="tip"><b>Проверка.</b> Посчитай окончания лица в конструкции: оно должно быть ровно одно. Если оно уже есть в <span class="pl">gdyby-, żeby-</span> или <span class="pl">bym</span>, глагол без него. В слитной форме оно в конце самого глагола: <span class="pl">zrobiłbym, poszlibyśmy</span>.</div>
+    <div class="tip"><b>Проверка.</b> В 1-м и 2-м лице личное окончание появляется один раз. В 3-м лице употребляется <span class="pl">by</span> без личного окончания: <span class="pl">zrobiłby</span>. Если оно уже есть в <span class="pl">gdyby-, żeby-</span> или <span class="pl">bym</span>, глагол без него. В слитной форме оно в конце самого глагола: <span class="pl">zrobiłbym, poszlibyśmy</span>.</div>
     <div class="tip"><b>Собрать форму за три шага.</b> 1. Кто действует в этой части предложения? Отсюда окончание: <span class="pl">-bym, -byś, -by, -byśmy, -byście, -by</span>. 2. Возьми прошедшее 3-го лица нужного рода и числа, без <span class="pl">-m, -ś, -śmy</span>: <span class="pl">zabrała, znaleźli, mogli</span>. 3. Склей: <span class="pl">zabrała + by, znaleźli + byście, mogli + by</span>. Нерегулярное прошедшее переходит как есть: <span class="pl">wziął → wziąłby, wzięła → wzięłaby, mógł → mógłby</span>. Если в ответе <span class="pl">-liśmy</span> без <span class="pl">by</span>, это прошедшее время: <span class="bad">Gdyby pogoda była lepsza, wyruszyliśmy</span> → <span class="pl">wyruszylibyśmy</span>.</div>
     <div class="tip"><b>Лицо берут из подлежащего, а не из образца.</b> Чаще всего оно одно в обеих частях: <span class="pl">Gdybyście mieli mapę, znaleźlibyście szlak</span>. <span class="pl">Gdyby ona wiedziała, zabrałaby kije</span>, а не <span class="bad">zabrałabym</span>. Вид тоже не меняется: условное строят от того глагола, который дан. <span class="pl">nie marzłbym</span> (от <span class="pl">marznąć</span>) и <span class="pl">nie zmarzłbym</span> (от <span class="pl">zmarznąć</span>) - формы двух разных глаголов.</div>
 
     <h3>żeby + форма на -ł</h3>
-    <p class="lead">После глаголов желания, просьбы и совета (<span class="pl">chcieć, prosić, polecić, radzić, zależeć na tym</span>) при разных подлежащих нужно <span class="pl">żeby</span> + окончание лица + форма на <span class="pl">-ł</span>. По-русски так же: «хочу, чтобы ты пришёл», только русское «бы» не спрягается, а польское да.</p>
+    <p class="lead">После глаголов желания, просьбы, совета и распоряжения (<span class="pl">chcieć, prosić, polecić, radzić, zależeć na tym</span>) при разных исполнителях можно использовать <span class="pl">żeby</span> + окончание лица + форма на <span class="pl">-ł</span>. У <span class="pl">polecić</span> возможен и инфинитив: <span class="pl">Poleciłem im zabrać ciepłe ubrania</span>. Сравни с русским: «хочу, чтобы ты пришёл», только русское «бы» не спрягается, а польское да.</p>
     <div class="scroll"><table class="vt">
       <tr><th>пример</th><th>перевод</th><th>кто действует</th></tr>
       <tr><td class="g flow">Chcę, żebyś przyszedł.</td><td class="flow">Хочу, чтобы ты пришёл.</td><td class="dim flow">ty: żeby<b>ś</b></td></tr>
       <tr><td class="g flow">Mama prosi, żebyśmy wrócili przed dziesiątą.</td><td class="flow">Мама просит, чтобы мы вернулись до десяти.</td><td class="dim flow">my: żeby<b>śmy</b>, мужско-личное -li</td></tr>
-      <tr><td class="g flow">Poleciłem im, żeby zabrali ciepłe ubrania.</td><td class="flow">Я посоветовал им взять тёплую одежду.</td><td class="dim flow">oni: żeby без окончания, мужско-личное -li</td></tr>
+      <tr><td class="g flow">Poleciłem im, żeby zabrali ciepłe ubrania.</td><td class="flow">Я велел им взять тёплую одежду.</td><td class="dim flow">oni: żeby без окончания, мужско-личное -li</td></tr>
       <tr><td class="g flow">Proszę, żeby pan zaczekał.</td><td class="flow">Прошу вас подождать.</td><td class="dim flow">pan - 3-е лицо: żeby без окончания</td></tr>
       <tr><td class="g flow">Zależy mi na tym, żebyście zdążyli.</td><td class="flow">Мне важно, чтобы вы успели.</td><td class="dim flow">wy: żeby<b>ście</b></td></tr>
     </table></div>
-    <div class="tip"><b>Подлежащее одно - инфинитив.</b> <span class="pl">Chcę przyjść</span>, а не <span class="bad">Chcę, żebym przyszedł</span>. То же с целью: <span class="pl">Uczę się, żeby zdać egzamin</span> (сдаю я сам), но <span class="pl">Tłumaczę powoli, żebyś zrozumiał</span> (понимаешь ты).</div>
+    <div class="tip"><b>При одном исполнителе базовый вариант - инфинитив.</b> <span class="pl">Chcę przyjść</span>. Форма на -ł возможна и при одном лице, например когда речь о событии, которое не зависит от воли говорящего: <span class="pl">Nie chcę, żebym się rozchorowała</span>. В выражении цели сравни: <span class="pl">Uczę się, żeby zdać egzamin</span> (сдаю я сам), но <span class="pl">Tłumaczę powoli, żebyś zrozumiał</span> (понимаешь ты).</div>
     <div class="tip"><b>Ударение в условном.</b> Оно тоже сдвигается: <span class="pl">${akcent("zrobiłbym",["zro","bił","bym"],3)}</span>, <span class="pl">${akcent("robiliby",["ro","bi","li","by"],3)}</span> - третий слог от конца, <span class="pl">${akcent("robilibyśmy",["ro","bi","li","by","śmy"],4)}</span>, <span class="pl">${akcent("robilibyście",["ro","bi","li","by","ście"],4)}</span> - четвёртый.</div>
     <p class="lead">Рабочие вежливые заготовки: <span class="pl">Chciałbym / Chciałabym…</span> · <span class="pl">Czy mógłbym prosić o…?</span> · <span class="pl">Czy mogłaby pani powtórzyć?</span> · <span class="pl">Wolałbym nie.</span></p>
 
     <h3>powinien - «следует»</h3>
-    <p class="lead">По форме это прилагательное с приросшими личными окончаниями, по функции - модальный глагол. Инфинитива нет, будущего времени нет, спряжения нет - есть только эта таблица.</p>
+    <p class="lead">Это модальный глагол без инфинитива. Его формы меняются по лицам, числам и роду. Для прошедшего времени встречается сочетание <span class="pl">powinienem był</span> («мне следовало»).</p>
     <div class="scroll"><table>
       <tr><th>лицо</th><th>м. род</th><th>ж. род</th></tr>
       ${POWINIEN.map(p => `<tr><td class="dim">${p[0]}</td><td class="w">${p[1]}</td><td class="w">${p[2]}</td></tr>`).join("")}
@@ -849,7 +855,7 @@ function vTryby(){
     <div class="tip"><b>Род обязателен, как в прошедшем времени.</b> Мужчина говорит <span class="pl">powinienem</span>, женщина - <span class="pl">powinnam</span>. И ударение то же, что в прошедшем времени: <span class="pl">${akcent("powinniśmy",["po","win","ni","śmy"],3)}</span>, <span class="pl">${akcent("powinniście",["po","win","ni","ście"],3)}</span> - третий слог от конца.</div>
 
     <h3>powinien в прошедшем</h3>
-    <p class="lead">Добавляется <span class="pl">był / była / byli</span> - «следовало сделать». Обычно из контекста понятно, что сделано не было, хотя буквально форма говорит только о том, что было бы правильно. Для однозначной передачи прошлого используют связку, особенно в письменной речи; в разговоре прошлый смысл часто выражает одна форма настоящего вместе с контекстом.</p>
+    <p class="lead">Добавляется <span class="pl">był / była / byli</span> - «следовало сделать». В значении обязанности контекст может подсказывать, что действие не выполнено. Форма может также передавать ожидание: <span class="pl">Według rozkładu pociąg powinien był już dotrzeć na miejsce</span>. Для однозначной передачи прошлого используют связку, особенно в письменной речи; в разговоре прошлый смысл часто выражает одна форма настоящего вместе с контекстом.</p>
     <table>
       ${POWINIEN_PAST.map(p => `<tr><td style="width:44%" class="w">${p[0]}</td><td>${p[1]}</td></tr>`).join("")}
     </table>
@@ -859,7 +865,7 @@ function vTryby(){
       <tr><th>форма</th><th>значение</th><th>чем отличается</th></tr>
       ${MODAL_MUST.map(m => `<tr><td class="w">${m[0]}</td><td class="g">${m[1]}</td><td class="dim sm flow">${m[2]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>Отрицание разводит смыслы.</b> <span class="pl">Nie muszę</span> - «не обязан, но могу», <span class="pl">nie mogę</span> - «не могу», <span class="pl">nie wolno</span> - «нельзя, запрещено». Русское «не должен» покрывает все три сразу, поэтому выбирать приходится заново каждый раз.</div>
+    <div class="tip"><b>Отрицание разводит смыслы.</b> <span class="pl">Nie muszę</span> - «не обязан», <span class="pl">nie mogę</span> - «не могу», <span class="pl">nie wolno</span> - «нельзя, запрещено». <span class="pl">Nie mogę</span> может означать и «мне нельзя», если речь о запрете: <span class="pl">Nie mogę tu parkować</span>. <span class="pl">Nie wolno</span> выражает запрет прямо.</div>
   </div>`;
 }
 
@@ -867,20 +873,20 @@ function vFormy(){
   return `<div class="panel">
     <h2>Причастия, пассив, отглагольные существительные</h2>
     <p class="term">по-польски: <span class="pl">imiesłowy · strona bierna · rzeczowniki odczasownikowe</span></p>
-    <p class="lead">Пласт письменного польского: объявления, инструкции, документы, urząd. В живой речи всё это заменяется придаточными с który и kiedy - но читать без этого не получится.</p>
+    <p class="lead">Пласт письменного польского: объявления, инструкции, документы, urząd. В разговоре некоторые причастные и деепричастные обороты можно заменить придаточными с <span class="pl">który</span> и <span class="pl">kiedy</span>. Отглагольные существительные встречаются и в обычных репликах: <span class="pl">Dzięki za zaproszenie!</span></p>
 
     <h3>Действительное причастие: -ący</h3>
     <p class="term">по-польски: <span class="pl">imiesłów przymiotnikowy czynny</span></p>
-    <p>Только от несовершенного вида. Берём форму <b>oni</b> и добавляем <b>-cy</b>. Склоняется как прилагательное.</p>
+    <p>Только от несовершенного вида. Обычно к форме <b>oni</b> настоящего времени добавляем <b>-cy</b>: <span class="pl">czytają → czytający</span>. У <span class="pl">być</span> особая форма <span class="pl">będący</span>. Склоняется как прилагательное.</p>
     <div class="scroll"><table class="vt">
       <tr><th>глагол</th><th>от чего</th><th>причастие</th><th>перевод</th></tr>
       ${IMIES_CZ.map(i => `<tr><td class="w">${i[0]}</td><td class="dim">${i[1]}</td><td class="g">${i[2]}</td><td class="dim">${i[3]}</td></tr>`).join("")}
     </table></div>
-    <p class="lead"><span class="pl">Kobieta czytająca gazetę siedzi przy oknie.</span> = <span class="pl">Kobieta, która czyta gazetę, siedzi przy oknie.</span> - «женщина, читающая газету, сидит у окна». Придаточное с <span class="pl">która</span> отделяется запятыми с двух сторон, причастный оборот - нет. В разговоре чаще звучит второй вариант, но в объявлениях и документах причастие обычно: <span class="pl">osoby mieszkające w Polsce</span>.</p>
+    <p class="lead"><span class="pl">Kobieta czytająca gazetę siedzi przy oknie.</span> = <span class="pl">Kobieta, która czyta gazetę, siedzi przy oknie.</span> - «женщина, читающая газету, сидит у окна». Придаточное с <span class="pl">która</span> отделяется запятыми с двух сторон, в первом примере причастный оборот определяет, о какой женщине идёт речь, и запятые ему не нужны. В разговоре чаще звучит второй вариант, но в объявлениях и документах причастие обычно: <span class="pl">osoby mieszkające w Polsce</span>.</p>
 
     <h3>Страдательное причастие: -ny / -ony / -ty</h3>
     <p class="term">по-польски: <span class="pl">imiesłów przymiotnikowy bierny</span></p>
-    <p>Только от переходных глаголов, то есть таких, от которых возможна пассивная конструкция: <span class="pl">szukać książki → książka jest szukana</span>, <span class="pl">używać telefonu → telefon jest używany</span>. От <span class="pl">korzystać z</span>, <span class="pl">opiekować się</span>, <span class="pl">iść</span> его нет: форм <span class="bad">korzystany</span>, <span class="bad">zaopiekowany</span> не существует.</p>
+    <p>Только от переходных глаголов, то есть таких, от которых возможна пассивная конструкция: <span class="pl">szukać książki → książka jest szukana</span>, <span class="pl">używać telefonu → telefon jest używany</span>. От <span class="pl">korzystać z</span>, <span class="pl">opiekować się</span>, <span class="pl">iść</span> его нет. Слово <span class="pl">zaopiekowany</span> встречается, но его нельзя использовать как образец образования страдательного причастия.</p>
     <div class="scroll"><table class="vt">
       <tr><th>тип</th><th>примеры</th></tr>
       ${IMIES_B.map(i => `<tr><td>${i[0]}</td><td class="w">${i[1]}</td></tr>`).join("")}
@@ -896,7 +902,7 @@ function vFormy(){
       <tr><th>тип</th><th>когда</th><th>образование</th><th>пример</th></tr>
       ${IMIES_PRZYS.map(i => `<tr><td class="c">${i[0]}</td><td class="dim sm">${i[1]}</td><td class="w">${i[2]}</td><td class="g">${i[3]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>Два ограничения.</b> 1) Субъект деепричастия и главного глагола - один и тот же человек: <span class="pl">Idąc do pracy, zgubiłem telefon</span> - шёл и потерял один и тот же «я». 2) Форма на <span class="pl">-wszy / -łszy</span> - книжная; в разговоре вместо <span class="pl">Zrobiwszy zakupy…</span> скажут <span class="pl">Kiedy zrobiłem zakupy…</span></div>
+    <div class="tip"><b>Два ограничения.</b> 1) Субъект деепричастия и главного глагола - один и тот же участник ситуации: <span class="pl">Idąc do pracy, zgubiłem telefon</span> - шёл и потерял один и тот же «я». 2) Форма на <span class="pl">-wszy / -łszy</span> - книжная; в разговоре вместо <span class="pl">Zrobiwszy zakupy…</span> скажут <span class="pl">Kiedy zrobiłem zakupy…</span></div>
 
     <h3>Страдательный залог: zostać / być + причастие</h3>
     <p class="term">по-польски: <span class="pl">strona bierna</span></p>
@@ -905,11 +911,11 @@ function vFormy(){
       <tr><th>конструкция</th><th>смысл</th><th>примеры</th></tr>
       ${PASSIVE_Z.map(p => `<tr><td class="c">${p[0]}</td><td class="dim sm">${p[1]}</td><td class="w">${p[2]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>Три способа сказать «построили дом».</b> <span class="pl">Zbudowano dom</span> - безличное, кто - неизвестно и неважно (вкладка «Безличные»). <span class="pl">Dom został zbudowany</span> - пассив, дом в центре внимания. <span class="pl">Firma zbudowała dom</span> - обычный актив. Урядовый и газетный текст живёт первыми двумя.</div>
+    <div class="tip"><b>Три способа сказать «построили дом».</b> <span class="pl">Zbudowano dom</span> - безличное, исполнитель не назван (вкладка «Безличные»). <span class="pl">Dom został zbudowany</span> - пассив, дом в центре внимания. <span class="pl">Firma zbudowała dom</span> - обычный актив. Урядовый и газетный текст живёт первыми двумя.</div>
 
     <h3>Отглагольные существительные: -anie / -enie / -cie</h3>
     <p class="term">по-польски: <span class="pl">rzeczownik odczasownikowy</span></p>
-    <p>Средний род, склоняются как <span class="pl">mieszkanie</span>. Дополнение уходит в Dopełniacz: <span class="pl">palenie papierosów, mycie rąk</span>. Отрицание пишется слитно: <span class="pl">niepalenie</span>.</p>
+    <p>Средний род, склоняются как <span class="pl">mieszkanie</span>. Прямое дополнение обычно переходит из Biernik в Dopełniacz: <span class="pl">palenie papierosów, mycie rąk</span>. Косвенное дополнение сохраняет управление: <span class="pl">pomagać dzieciom → pomaganie dzieciom</span>. Отрицание пишется слитно: <span class="pl">niepalenie</span>.</p>
     <div class="scroll"><table class="vt">
       <tr><th>тип</th><th>примеры</th></tr>
       ${VNOUN.map(v => `<tr><td>${v[0]}</td><td class="w">${v[1]}</td></tr>`).join("")}
@@ -925,25 +931,25 @@ function vRekcja(){
   return `<div class="panel">
     <h2>Управление</h2>
     <p class="term">по-польски: <span class="pl">rekcja</span></p>
-    <p class="lead">Самая частая ошибка русскоязычных - не окончание, а падеж после слова. У глаголов это заметно сразу, у прилагательных и существительных - нет, но механизм тот же. В таблице глаголов красным помечено то, где польский расходится с русским.</p>
+    <p class="lead">Предлог и падеж могут зависеть от глагола, прилагательного или существительного. Например, по-русски «похожий на отца», а по-польски <span class="pl">podobny do ojca</span>. В таблице глаголов красным помечено то, где польский расходится с русским.</p>
     <div class="scroll"><table class="vt">
       <tr><th>глагол</th><th>вопрос</th><th>требует</th><th>по-русски</th><th>пример</th></tr>
       ${REKCJA.map(r => `<tr><td class="w">${r[0]}</td><td class="dim nw">${r[1]}</td>
         <td class="${r[5]?"c":"cq"}">${r[2]}</td><td class="dim sm">${r[3]}</td>
         <td class="w">${r[4]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>Отрицание съедает Biernik.</b> При <span class="pl">nie</span> прямое дополнение уходит в Dopełniacz: <span class="pl">Mam czas → Nie mam czasu</span> · <span class="pl">Znam ją → Nie znam jej</span> · <span class="pl">Lubię kawę → Nie lubię kawy</span>.</div>
+    <div class="tip"><b>Отрицание съедает Biernik.</b> При отрицании глагола беспредложное дополнение из Biernika обычно переходит в Dopełniacz: <span class="pl">Mam czas → Nie mam czasu</span> · <span class="pl">Znam ją → Nie znam jej</span> · <span class="pl">Lubię kawę → Nie lubię kawy</span>.</div>
     <h3>Перевёрнутые конструкции</h3>
-    <p class="lead">Русское «я люблю» и польское <span class="pl">smakuje mi</span> описывают одно и то же, но подлежащее в них разное. В перевёрнутой конструкции подлежащим становится предмет, а человек уходит в Celownik или Biernik. Глагол согласуется с предметом: <span class="pl">smakuje mi zupa</span>, но <span class="pl">smakują mi pierogi</span>.</p>
+    <p class="lead"><span class="pl">Smakuje mi zupa</span> означает «мне нравится суп на вкус». Здесь суп - подлежащее, а тот, кому он нравится, стоит в Celownik. В безличном <span class="pl">Brakuje mi czasu</span> подлежащего в именительном нет. Глагол smakować согласуется с подлежащим: <span class="pl">smakuje mi zupa</span>, но <span class="pl">smakują mi pierogi</span>.</p>
     <div class="scroll"><table class="vt">
       <tr><th>обычная</th><th>перевёрнутая</th><th>глагол</th><th>кто в каком падеже</th><th>заметка</th></tr>
       ${REKCJA_FLIP.map(r => `<tr><td class="w flow">${r[0]}</td><td class="g flow">${r[1]}</td><td class="c">${r[2]}</td><td class="dim sm flow">${r[3]}</td><td class="dim sm flow">${r[4]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>Типичная ошибка - оставить подлежащее на месте.</b> <span class="bad">Mój brat smakuje zupę</span> значит «мой брат вкусный». Правильно <span class="pl">Mojemu bratu smakuje zupa</span>: суп - подлежащее, брат - Celownik.</div>
+    <div class="tip"><b>Смена падежа меняет смысл.</b> <span class="pl">Mój brat smakuje zupę</span> значит «мой брат пробует суп». Если брату нравится вкус супа, скажи <span class="pl">Mojemu bratu smakuje zupa</span>: суп - подлежащее, брат - Celownik.</div>
 
     <h3>Перефразирование на экзамене</h3>
-    <p class="lead">Задание «użyć wyrazu w nawiasie i przekształcić zdanie» оценивается целиком: одна неверная форма или лишнее слово - и балл за предложение потерян. Ошибки почти всегда сводятся к трём правилам.</p>
-    <div class="tip"><b>1. Новое слово диктует конструкцию.</b> Выясни его падеж, предлог и то, кто теперь подлежащее, и перестрой под него только нужное место. <b>2. Падеж меняет вся группа.</b> <span class="pl">nagłe ocieplenie → nagłym ociepleniem</span>, <span class="pl">tamtego niskiego stolika → tamtym niskim stoliku</span>: проверь каждое прилагательное и местоимение. <b>3. Остальное переписывай дословно.</b> Ничего не выбрасывай (<span class="pl">bardzo dobrym pianistą → bardzo dobrze gra</span>), не подменяй (<span class="pl">tamtym</span>, а не <span class="pl">tym</span>) и не добавляй лишних слов.</div>
+    <p class="lead">В задании «użyć wyrazu w nawiasie i przekształcić zdanie» нужно использовать указанное слово, сохранить смысл исходного предложения и соблюсти условия задания.</p>
+    <div class="tip"><b>1. Новое слово диктует конструкцию.</b> Выясни его падеж, предлог и то, кто теперь подлежащее, и перестрой под него только нужное место. <b>2. Падеж меняет вся группа.</b> <span class="pl">nagłe ocieplenie → nagłym ociepleniem</span>, <span class="pl">tamtego niskiego stolika → tamtym niskim stoliku</span>: проверь каждое прилагательное и местоимение. <b>3. Сохрани смысл.</b> Передай даже такие детали, как <span class="pl">bardzo</span> (<span class="pl">bardzo dobrym pianistą → bardzo dobrze gra</span>) и <span class="pl">tamtym</span> (именно «тем»). Если в задании ограничено число слов, проверь и его.</div>
     <div class="scroll"><table class="vt">
       <tr><th>исходное</th><th>слово</th><th>результат</th><th>что меняется</th></tr>
       ${PRZEKSZT.map(r => `<tr><td class="w flow">${r[0]}</td><td class="c">${r[1]}</td><td class="g flow">${r[2]}</td><td class="dim sm flow">${r[3]}</td></tr>`).join("")}
@@ -951,7 +957,7 @@ function vRekcja(){
 
     <h3>Глаголы движения: пара «однонаправленный / разнонаправленный»</h3>
     <p class="term">по-польски: <span class="pl">czasowniki ruchu</span></p>
-    <p class="lead">Первый глагол - движение в одну сторону в конкретный момент, второй - движение туда и обратно, вообще или по привычке. Ровно как русское «иду / хожу».</p>
+    <p class="lead">Первый глагол представляет движение в одном направлении. Второй может обозначать движение туда и обратно, в разных направлениях (<span class="pl">chodzę po parku</span>) или привычку. Ровно как русское «иду / хожу».</p>
     <div class="scroll"><table class="vt">
       <tr><th>в одну сторону, сейчас</th><th>в разные стороны, вообще</th><th>перевод</th><th>пример</th></tr>
       ${RUCH.map(r => `<tr><td class="g">${r[0]}</td><td class="w">${r[1]}</td><td class="dim sm">${r[2]}</td><td class="w">${r[3]}</td></tr>`).join("")}
@@ -959,34 +965,34 @@ function vRekcja(){
 
     <h3>Приставки: общая система</h3>
     <p class="term">по-польски: <span class="pl">przedrostki</span></p>
-    <p class="lead">Приставка обычно сохраняет одно и то же общее направление значения. Выучив четырнадцать, читаешь незнакомый глагол по частям - но проверять по словарю всё равно приходится: приставочные глаголы быстро обрастают собственным смыслом. <span class="pl">przypisać, odpisać, zapisać</span> - три разных слова, а не три оттенка одного.</p>
+    <p class="lead">В таблице приведены некоторые значения приставок. В последнем столбце собраны и другие глаголы с той же приставкой: их значение проверяй целиком. <span class="pl">przypisać, odpisać, zapisać</span> - три разных слова, а не три оттенка одного.</p>
     <div class="scroll"><table class="vt">
-      <tr><th>приставка</th><th>значение</th><th>движение</th><th>остальные глаголы</th></tr>
+      <tr><th>приставка</th><th>некоторые значения</th><th>глаголы движения</th><th>другие глаголы с той же приставкой</th></tr>
       ${PREF_ALL.map(p => `<tr><td class="c">${p[0]}</td><td class="dim flow">${p[1]}</td><td class="g flow">${p[2]}</td><td class="w flow">${p[3]}</td></tr>`).join("")}
     </table></div>
 
     <h3>Приставка задаёт вид - несовершенный берётся от многократного</h3>
-    <p class="lead">Ключ ко всей системе движения. Приставка плюс однократный глагол (<span class="pl">iść, jechać</span>) даёт совершенный вид. Несовершенный к нему делается не от него самого, а от многократного (<span class="pl">chodzić, jeździć</span>) - с той же приставкой.</p>
+    <p class="lead">У многих направительных приставок сочетание с однонаправленным глаголом (<span class="pl">iść, jechać</span>) даёт совершенный вид. Соответствующий несовершенный глагол часто образуется от разнонаправленного (<span class="pl">chodzić, jeździć</span>) - с той же приставкой. Отдельно запомни <span class="pl">iść / pójść</span>: <span class="pl">pochodzić</span> в значении «походить немного» обозначает другое действие.</p>
     <div class="scroll"><table class="vt">
       <tr><th>сов. от iść</th><th>несов. от chodzić</th><th>сов. от jechać</th><th>несов. от jeździć</th></tr>
       ${PREF_ASPEKT.map(p => `<tr><td class="w">${p[0]}</td><td class="g">${p[1]}</td><td class="w">${p[2]}</td><td class="g">${p[3]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>Основа меняется предсказуемо.</b> <span class="pl">-jść → -chodzić</span>, <span class="pl">-jechać → -jeżdżać</span>, <span class="pl">-nieść → -nosić</span>, <span class="pl">-wieźć → -wozić</span>, <span class="pl">-lecieć → -latywać</span>. Отсюда <span class="pl">przyniosę / przynoszę</span>, <span class="pl">przywiozę / przywożę</span>. Формы <span class="bad">przyiść</span> или <span class="bad">przyjeżdżeć</span> не существуют.</div>
+    <div class="tip"><b>Типичные соответствия основ у направительных приставок.</b> <span class="pl">-jść → -chodzić</span>, <span class="pl">-jechać → -jeżdżać</span>, <span class="pl">-nieść → -nosić</span>, <span class="pl">-wieźć → -wozić</span>, <span class="pl">-lecieć → -latywać</span>. Отсюда <span class="pl">przyniosę / przynoszę</span>, <span class="pl">przywiozę / przywożę</span>. Формы <span class="bad">przyiść</span> или <span class="bad">przyjeżdżeć</span> не существуют.</div>
     <div class="tip"><b>Зачем это нужно на практике.</b> «Поезд отходит в пять» - настоящее время, а у совершенного вида его нет, значит несовершенный: <span class="pl">Pociąg odjeżdża o piątej</span>. Так же говорят о расписании и о запланированном будущем. «Поезд ушёл» - однократно и законченно: <span class="pl">Pociąg odjechał</span>. Оба слова от <span class="pl">jechać</span>, но берутся из разных половин пары.</div>
     <h3>iść с приставками: рабочие фразы</h3>
     <div class="scroll"><table>
       <tr><th>глагол</th><th>перевод</th><th>пример</th></tr>
       ${PREF.map(p => `<tr><td class="w">${p[0]}</td><td class="dim">${p[1]}</td><td class="w">${p[2]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>Куда именно.</b> <span class="pl">do</span> + Dopełniacz - в здание, город, страну: <span class="pl">do sklepu, do Polski</span>. <span class="pl">na</span> + Biernik - на мероприятие, открытое место, «в» для некоторых стран: <span class="pl">na pocztę, na uniwersytet, na Węgry</span>. <span class="pl">w</span> + Biernik - <span class="pl">w góry</span>. <span class="pl">do</span> - идти к человеку: <span class="pl">idę do lekarza</span>.</div>
+    <div class="tip"><b>Куда именно.</b> <span class="pl">do</span> + Dopełniacz - например, в магазин, парк, страну: <span class="pl">do sklepu, do parku, do Polski</span>. <span class="pl">na</span> + Biernik - на мероприятие, в некоторые учреждения и страны: <span class="pl">na pocztę, na uniwersytet, na Węgry</span>. <span class="pl">w</span> + Biernik - <span class="pl">w góry</span>. <span class="pl">do</span> - идти к человеку: <span class="pl">idę do lekarza</span>.</div>
 
     <h3>Управление прилагательных</h3>
-    <p class="lead">Та же проблема, что у глаголов, только менее заметная: <span class="pl">być</span> оставляет прилагательное в именительном, но собственное управление прилагательного никуда не девается.</p>
+    <p class="lead">В личной конструкции типа <span class="pl">Jestem dumny</span> прилагательное согласуется с подлежащим в именительном. При этом оно сохраняет собственное управление.</p>
     <div class="scroll"><table class="vt">
       <tr><th>прилагательное</th><th>требует</th><th>по-русски</th><th>пример</th></tr>
       ${REKCJA_ADJ.map(r => `<tr><td class="w">${r[0]}</td><td class="c">${r[1]}</td><td class="dim sm">${r[2]}</td><td class="g flow">${r[3]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>Две вещи в одной фразе.</b> <span class="pl">Jestem dumny z syna</span>: <span class="pl">dumny</span> - именительный, потому что после <span class="pl">być</span>; <span class="pl">z syna</span> - родительный, потому что этого требует само прилагательное. Правила не конфликтуют, они про разные слова.</div>
+    <div class="tip"><b>Две вещи в одной фразе.</b> <span class="pl">Jestem dumny z syna</span>: <span class="pl">dumny</span> - именительный, по согласованию с подлежащим; <span class="pl">z syna</span> - родительный, потому что этого требует само прилагательное. Правила не конфликтуют, они про разные слова.</div>
 
     <h3>Управление существительных</h3>
     <div class="scroll"><table class="vt">
@@ -1037,7 +1043,7 @@ function listHTML(q){
       <td class="f">${vform(v[4], v[2], 1)}</td>
       <td class="f">${vform(v[5], v[2], 5)}</td>
       <td class="f">${pform(v[6])}</td><td class="f">${pform(v[7])}</td>
-      <td class="${v[8]==="сов."||v[8]==="-"?"dim sm":"g flow"}">${v[8]}${ASPEKT_UWAGI[v[0]]?`<span class="sub">${ASPEKT_UWAGI[v[0]]}</span>`:""}</td>
+      <td class="${v[8]==="сов."||v[8]==="-"?"dim sm":"g flow"}">${v[8]}${ASPEKT_UWAGI[v[0]]?` <span class="sub">${ASPEKT_UWAGI[v[0]]}</span>`:""}</td>
     </tr>`).join("")}
   </table>${rows.length ? "" : `<p class="lead" style="padding:12px 0">Ничего не нашлось.</p>`}`;
 }
@@ -1071,9 +1077,8 @@ function trainPresent(row){
   return [row[3], row[4], on, trainAdd(on, "my"), trainAdd(on, "cie"), row[5]];
 }
 
-function trainPast(row){
+function trainPast(row, [on, ona] = row.slice(6, 8)){
   const irr = TRAIN_IRR.find(item => item[0] === row[0]) || [];
-  const ona = row[7];
   const stem = trainSplit(ona)[0];
   const one = trainCut(ona, "a", "y");
   const oni = irr[2] || (
@@ -1085,7 +1090,7 @@ function trainPast(row){
   return [
     ja, trainAdd(ona, "m"),
     trainCut(ja, "em", "eś"), trainAdd(ona, "ś"),
-    row[6], ona, trainCut(ona, "a", "o"),
+    on, ona, trainCut(ona, "a", "o"),
     trainAdd(oni, "śmy"), trainAdd(one, "śmy"),
     trainAdd(oni, "ście"), trainAdd(one, "ście"),
     oni, one
@@ -1103,9 +1108,9 @@ function trainFutureCell(aux, participle, infinitive){
 }
 
 const SPEED_TOPICS = {
-  gender:{label:"Род", ask:"Какое указательное слово?", url:"/gender/#~как-определить-род"},
+  gender:{label:"Род", ask:"Согласуйте ten, ta или to с существительным", url:"/gender/#~как-определить-род"},
   aspect:{label:"Вид глагола", ask:"Какой вид?", lang:"ru", url:"/verbs/#czasy/~вид-пары-глаголов"},
-  ortho:{label:"Орфография", ask:"Какая буква пропущена?"},
+  ortho:{label:"Орфография", ask:"Что пропущено?"},
   falsefriends:{label:"Ложные друзья", ask:"Что значит слово?", lang:"ru", url:"/language-bridges/#~ложные-друзья", shuffle:true},
   spacing:{label:"Слитно или раздельно", ask:"Как пишется?", lang:"ru", url:"/particles/#~слитно-или-раздельно"},
   capitals:{label:"Прописная буква", ask:"Какая буква в середине предложения?", url:"/alphabet/#~прописная-буква"}
@@ -1153,9 +1158,13 @@ function speedDeck(){
   for(const row of VERBS){
     if(row[8] === "сов.") mark(row[0], "pf");
     else if(row[8] === "-") mark(row[0], "impf");
-    else pair(row[0], row[8]);
+    else if(ASPEKT_UWAGI[row[0]]){
+      mark(row[0], "impf");
+      mark(row[8], "pf");
+    }else pair(row[0], row[8]);
   }
   for(const [imperfective, perfective] of ASPECT) pair(imperfective, perfective);
+  aspects.delete("potrafić");
   for(const [verb, kind] of aspects){
     const partner = partners.get(verb);
     const name = kind === "pf" ? "совершенный" : "несовершенный";
@@ -1167,26 +1176,31 @@ function speedDeck(){
     });
   }
 
-  for(const [marked, reason] of SPEED_ORTHO){
+  for(const [marked, reason, note] of SPEED_ORTHO){
     const [, before, letters, after] = marked.match(/^(.*)\((.+)\)(.*)$/);
     const [options, url] = SPEED_ORTHO_PAIRS.find(([pair]) => pair.includes(letters));
     items.push({
-      k:"ortho", id:`ortho-${before}${letters}${after}`, p:[before, after],
+      k:"ortho", id:`ortho-${before}${letters}${after}`, p:[before, after], n:note,
       o:options, a:options.indexOf(letters),
       w:`${before}${letters}${after}: ${reason}.`, u:url
     });
   }
-  for(const [word, meaning, lure] of FALSE){
+  for(const [word, meaning, lure, , training] of FALSE){
     const parts = lure.replace(/^(?:только|просто) /, "").split(" - ");
     if(parts.length !== 2) continue;
     const right = meaning.split("; ")[0];
     items.push({
-      k:"falsefriends", id:`falsefriends-${word}`, p:word,
+      k:"falsefriends", id:`falsefriends-${word}`, p:word, n:training?.speedNote,
       o:[right, parts[0]], a:0,
       w:`${word}: ${meaning}. «${parts[0]}» по-польски ${parts[1]}.`, u:""
     });
   }
 
+  const spacingNotes = {
+    "czy by":"Zastanawiam się, … nie wyjść.",
+    nieprawda:"существительное со значением «ложь»",
+    "nie wolno":"здесь в значении «запрещено»"
+  };
   for(const [kind, rule, examples] of PARTPIS){
     const joined = kind.startsWith("слитно");
     for(const example of examples.split(" · ")){
@@ -1195,16 +1209,17 @@ function speedDeck(){
         ? example.match(/^(nie)(.+)$/) || example.match(/^(.+?)(by(?:m|ś|śmy|ście)?)$/)
         : example.match(/^(nie) (.+)$/i) || example.match(/^(.+?) (by(?:m|ś|śmy|ście)?\b.*)$/);
       if(!split) continue;
+      const note = spacingNotes[example] ?? (joined && split[1] === "nie" ? "без явного противопоставления" : undefined);
       items.push({
-        k:"spacing", id:`spacing-${example}`, p:[split[1], split[2]],
+        k:"spacing", id:`spacing-${example}`, p:[split[1], split[2]], n:note,
         o:["раздельно", "слитно"], f:[" ", ""], a:joined ? 1 : 0,
-        w:`${example}: ${rule}, ${joined ? "слитно" : "раздельно"}.`, u:""
+        w:`${example}: ${joined ? "слитно" : "раздельно"} (${rule}).`, u:""
       });
     }
   }
 
   const capitalRows = [...WIELKA_D.filter(row => !row[0].startsWith("Pan ")).map(row => [row, true]), ...WIELKA_M.map(row => [row, false])];
-  for(const [[rule, examples], upper] of capitalRows){
+  for(const [[rule, examples, notes], upper] of capitalRows){
     for(const example of examples.split(" · ")){
       if(SPEED_SKIP.includes(example)) continue;
       const words = example.split(" ");
@@ -1214,7 +1229,7 @@ function speedDeck(){
       const before = words.slice(0, target).concat("").join(" ");
       const after = [words[target].slice(1), ...words.slice(target + 1)].join(" ");
       items.push({
-        k:"capitals", id:`capitals-${example}`, p:[before, after],
+        k:"capitals", id:`capitals-${example}`, p:[before, after], n:notes?.[example],
         o:[letter.toLowerCase(), letter.toUpperCase()], a:letter === letter.toUpperCase() ? 1 : 0,
         w:`${example}: ${rule}, ${letter === letter.toUpperCase() ? "с прописной" : "со строчной"}.`, u:""
       });
@@ -1281,6 +1296,7 @@ function trainerCaseLabels(){
 function trainerVerbs(){
   return VERBS.map(row => {
     const past = trainPast(row);
+    const pastVariant = TRAIN_PAST_VARIANTS[row[0]];
     const perfective = row[8] === "сов.";
     const synthetic = perfective || row[0] === "być";
     return {
@@ -1288,6 +1304,7 @@ function trainerVerbs(){
       a:perfective ? "pf" : "impf",
       pr:perfective ? null : trainPresent(row),
       pa:past,
+      ...(pastVariant ? {paAlt:trainPast(row, pastVariant)} : {}),
       fk:synthetic ? "s" : "g",
       fu:row[0] === "być" ? TRAIN_AUX.slice()
         : perfective ? trainPresent(row)
@@ -1305,7 +1322,7 @@ const SENTENCE_TRAINERS = {
   phrases:{
     title:"Тренажёр разговорных реплик", wordLang:"ru",
     topics:[["reply","ответ собеседнику"],["link","скрепы в своей речи"],["soften","смягчение"]],
-    lead:"Здесь наоборот: сверху русская реплика, а вписать надо польскую. Условие под ней уточняет ситуацию, потому что у одного русского оборота бывает несколько польских. Засчитываются все равноправные варианты, после проверки показываются остальные.",
+    lead:"Напишите польскую реплику для указанной ситуации. Тренажёр сверяет ответ с ключом, где собраны распространённые варианты. Знак в конце реплики можно опустить.",
     field:"Как это по-польски"
   },
   government:{
@@ -1317,13 +1334,16 @@ const SENTENCE_TRAINERS = {
   falsefriends:{
     title:"Тренажёр ложных друзей", wordLang:"ru",
     topics:[["home","быт и еда"],["time","время и место"],["people","люди"],["action","действия"],["work","учёба и работа"]],
-    lead:"Сверху русское слово, у которого в польском есть обманчиво похожий двойник. Условие называет этот двойник и его настоящее значение, а вписать надо правильный перевод. Засчитываются все равноправные варианты.",
+    lead:"Переведите русское слово с учётом условия. Подсказка показывает созвучное польское слово и его значение. Тренажёр сверяет ответ с вариантами из ключа.",
     field:"Как это по-польски"
   }
 };
 
 const FALSE_EXTRA = {
-  "диван":["sofa"], "обычный":["zwykły"], "выгодный":["korzystny"], "спрятать":["ukryć"], "завод":["zakład"]
+  "диван":["sofa"], "обычный":["zwykły","normalny"], "выгодный":["korzystny"], "спрятать":["ukryć"], "завод":["zakład"],
+  "кулинарный рецепт":["przepis kulinarny"], "рецепт врача":["recepta lekarska"], "рок, судьба":["fatum"],
+  "огород":["ogródek warzywny"], "просто приятель, знакомый":["kumpel"], "родина":["kraj ojczysty"],
+  "справа":["po prawej"], "припадок":["atak"], "лист":["arkusz"]
 };
 
 const FALSE_GROUPS = {
@@ -1347,7 +1367,7 @@ function trainerSentences(name){
   if(name === "pronouns"){
     const cues = {
       7:"Форма mój",8:"Используйте возвратное притяжательное местоимение: обладатель совпадает с подлежащим",
-      9:"Форма ten",10:"Форма ta: письменная литературная норма",11:"Форма ten",14:"Значение: сама, без чужой помощи",
+      9:"Форма ten",10:"Форма ta: письменная литературная норма",11:"Форма ten",14:"Форма sam: сама",
       16:"Форма wszystek",17:"Форма ono после предлога",19:"Обладатели: они",23:"Значение: тот, отдалённый предмет",
       28:"Форма wszystek",29:"Значение: каждый по отдельности",30:"Форма sam: одного, без присмотра"
     };
@@ -1362,7 +1382,7 @@ function trainerSentences(name){
       ["own-car","Jan jedzie ___ samochodem.",["swoim","swym"],"Возвратное притяжательное: автомобиль принадлежит Яну","Samochodem стоит в творительном: swoim samochodem. Книжная форма: swym."],
       ["mutual","Znamy ___ od lat.",["się"],"Краткая безударная форма: знаем друг друга","Взаимность выражается через się: znamy się, знаем друг друга."],
       ["change","Drzwi ___ otworzyły.",["się"],"Одна частица: двери открылись","Się участвует в обозначении изменения состояния предмета, а не действия на самого себя."],
-      ["with-self","Weź parasol ze ___.",["sobą"],"Возвратное местоимение: с собой","После ze нужна форма творительного: ze sobą."],
+      ["with-self","Weź parasol ze ___.",["sobą"],"Возвратное местоимение: с собой","Здесь ze означает «с» и требует творительного: ze sobą."],
       ["be-self","Po prostu bądź ___.",["sobą"],"Возвратное местоимение: будь собой","В обороте być sobą используется творительный возвратного местоимения."]
     ];
     return rows.concat(extra.map(([id,prompt,answers,cue,explanation]) => pack({id:`pron-${id}`,prompt,answers,explanation},"reflexive",cue)));
@@ -1373,15 +1393,15 @@ function trainerSentences(name){
   }
   if(name === "falsefriends"){
     return FALSE.flatMap(row => {
-      const [word, meaning, trap, group] = row;
+      const [word, meaning, trap, group, training] = row;
       if(!trap.includes(" - ")) return [];
       const [russian, polish] = trap.split(" - ");
       if(/[А-Яа-яЁё]/.test(polish) || polish.includes(";")) return [];
       return [{
         id:`false-${taskSlug(word)}`, topic:FALSE_GROUPS[group], prompt:russian,
-        answers:[...polish.split(" / ").map(answer => answer.trim()), ...(FALSE_EXTRA[russian] || [])],
-        cue:`похожее польское ${word} значит «${meaning}»`,
-        explanation:`${word} и «${russian}» - ложные друзья: ${word} это «${meaning}».`
+        answers:training?.answers ?? [...polish.split(" / ").map(answer => answer.trim()), ...(FALSE_EXTRA[russian] || [])],
+        cue:[`похожее польское ${word} значит «${meaning}»`, training?.cue].filter(Boolean).join(". "),
+        explanation:training?.explanation ?? `${word} и «${russian}» - ложные друзья: ${word} это «${meaning}».`
       }];
     });
   }
@@ -1426,13 +1446,13 @@ function trainerSentences(name){
   rows.push(pack(PRON_PRACTICE.tasks.find(item => item.id === "pron-25"), "negative"));
   const extra = [
     ["nobody","___ nic nie wie.","Nikt","Никто ничего не знает","Nikt означает «никто»; при сказуемом сохраняется nie."],
-    ["never","___ tam nie byłem.","Nigdy","Я никогда там не был","Nigdy означает «никогда» и сочетается с отрицанием сказуемого."],
+    ["never","___ tam nie byłem.",["Nigdy","Ani razu"],"Нейтрально: я никогда, ни разу там не был","Nigdy и ani razu сочетаются с отрицанием сказуемого. W życiu tam nie byłem звучит сильнее: «Я в жизни там не был!»."],
     ["nowhere","___ nie widzę kluczy.","Nigdzie","Нигде не вижу ключей","Nigdzie означает «нигде»; отрицание nie при глаголе сохраняется."],
-    ["none","Wczoraj ___ z nich nie przyszedł.","żaden","Вчера ни один из них не пришёл","Żaden z nich сочетается с единственным числом: nie przyszedł."],
+    ["none","Wczoraj ___ z nich nie przyszedł.",["żaden","nikt","ani jeden"],"Вчера ни один из них не пришёл","Żaden z nich, nikt z nich и ani jeden z nich сочетаются с единственным числом: nie przyszedł."],
     ["to-nobody","Teraz ___ nic nie mówię.","nikomu","Сейчас никому ничего не говорю","Mówię komu? Дательный от nikt: nikomu."],
-    ["nothing","Nikt ___ nie wie.","nic","Никто ничего не знает","Nic означает «ничего» в этой конструкции; при сказуемом сохраняется nie."]
+    ["nothing","Nikt ___ nie wie.",["nic","niczego"],"Никто ничего не знает","Здесь допустимы nic и niczego. При сказуемом сохраняется nie."]
   ];
-  return rows.concat(extra.map(([id,prompt,answer,cue,explanation]) => pack({id:`neg-word-${id}`,prompt,answers:[answer],explanation},"negative",cue)));
+  return rows.concat(extra.map(([id,prompt,answer,cue,explanation]) => pack({id:`neg-word-${id}`,prompt,answers:[answer].flat(),explanation},"negative",cue)));
 }
 
 function sentenceTrainerHTML(name){
@@ -1493,7 +1513,7 @@ function verbTrainerHTML(){
     deck:"verbs",
     kicker:`Тренажёр · время, лицо и род · глаголов в колоде: ${VERBS.length}`,
     title:"Тренажёр глагольных форм",
-    lead:"Задание называет глагол, время, лицо и род. Напишите нужную форму и нажмите Enter. Ошибки возвращаются в очередь и переживают перезагрузку страницы.",
+    lead:"Задание называет глагол, время, лицо и род. Напишите нужную форму и нажмите Enter. Ошибки возвращаются в очередь и переживают перезагрузку страницы. В прошедшем времени <span class='pl'>otworzyć</span> засчитываются и более редкие формы с <span class='pl'>otwarł-</span>, например <span class='pl'>otwarłem</span>. <a href='https://wsjp.pl/haslo/podglad/16724/otworzyc/4886636/okno'>Парадигма в WSJP PAN</a>.",
     field:"Форма глагола",
     filters:[
       {key:"tense", label:"Время", values:[["all","все"],["present","настоящее"],["past","прошедшее"],["future","будущее"]]},
@@ -1544,7 +1564,7 @@ function renderNum(){
     <h2>Числительные</h2>
     <p class="term">по-польски: <span class="pl">liczebniki</span></p>
     <p class="lead">Главная сложность не в самих числах, а в том, какой падеж они требуют от существительного и что делают с глаголом.</p>
-    <div class="tip"><b>Три основных режима для немужско-личных существительных.</b> Ровно <span class="pl">1</span> требует Mianownik единственного: <span class="pl">jeden dom był</span>. Числа <span class="pl">2, 3, 4</span> и составные, последний член которых - <span class="pl">2, 3, 4</span>, кроме 12-14, требуют Mianownik множественного и глагол во множественном: <span class="pl">dwadzieścia dwa domy były</span>. Все остальные - Dopełniacz множественного и глагол в среднем роде единственного: <span class="pl">dwadzieścia jeden domów było · pięć osób było</span>.</div>
+    <div class="tip"><b>Три основные модели для целых количественных числительных с немужско-личным существительным в роли подлежащего.</b> При числе <span class="pl">1</span> обычно нужен Mianownik единственного: <span class="pl">jeden dom był</span>. У слов, которые бывают только во множественном, сохраняется множественное: <span class="pl">jedne drzwi były otwarte</span>. Числа <span class="pl">2, 3, 4</span> и составные, последний член которых - <span class="pl">2, 3, 4</span>, кроме 12-14, требуют Mianownik множественного и глагол во множественном: <span class="pl">dwadzieścia dwa domy były</span>. У остальных чисел в этих примерах - Dopełniacz множественного и глагол в среднем роде единственного: <span class="pl">dwadzieścia jeden domów było · pięć osób było</span>.</div>
 
     <h3>Количественные: 0–20</h3>
     <p class="term">по-польски: <span class="pl">liczebniki główne</span></p>
@@ -1559,44 +1579,44 @@ function renderNum(){
       <tr><th>число</th><th>существительное</th><th>пример</th><th>глагол</th></tr>
       ${NAGR.map(n => `<tr><td class="c">${n[0]}</td><td class="g">${n[1]}</td><td class="w">${n[2]}</td><td class="w">${n[3]}</td></tr>`).join("")}
     </table></div>
-    <p class="lead">В составных числительных смотрим на последний член: <span class="pl">22 domy</span>, <span class="pl">25 domów</span>. Исключение - <span class="pl">12-14</span>: они всегда требуют Dopełniacz множественного, <span class="pl">dwanaście domów</span>, не «dwanaście domy». Числа на <span class="pl">1</span> тоже требуют Dopełniacz множественного: <span class="pl">21 domów</span>.</p>
+    <p class="lead">С немужско-личными существительными в составных числительных смотрим на последний член: <span class="pl">22 domy</span>, <span class="pl">25 domów</span>. Исключение - <span class="pl">12-14</span>: в подлежащем они требуют Dopełniacz множественного, <span class="pl">dwanaście domów</span>, не «dwanaście domy». Числа на <span class="pl">1</span> тоже требуют Dopełniacz множественного: <span class="pl">21 domów</span>.</p>
 
     <h3>Число на что оканчивается?</h3>
-    <div class="tip"><b>Быстрая схема.</b> Ровно <span class="pl">1</span> даёт единственное число: <span class="pl">jeden dom</span>. Последний член <span class="pl">2-4</span>, кроме 12-14, даёт Mianownik множественного: <span class="pl">22 domy</span>. Все остальные числа требуют Dopełniacz множественного: <span class="pl">21 domów, 25 domów, 30 domów, 114 domów</span>. Та же схема работает с возрастом: <span class="pl">mam 21 lat, 22 lata, 25 lat</span>. Для мужчин есть свои пары: <span class="pl">dwaj studenci / dwóch studentów</span>.</div>
+    <div class="tip"><b>Быстрая схема.</b> Для обычных существительных число <span class="pl">1</span> даёт единственное число: <span class="pl">jeden dom</span>. Последний член <span class="pl">2-4</span>, кроме 12-14, даёт Mianownik множественного: <span class="pl">22 domy</span>. Все остальные числа требуют Dopełniacz множественного: <span class="pl">21 domów, 25 domów, 30 domów, 114 domów</span>. При указании возраста формы выглядят так же, но после mam это винительный всей группы: <span class="pl">mam 21 lat, 22 lata, 25 lat</span>. Для мужчин есть свои пары: <span class="pl">dwaj studenci / dwóch studentów</span>.</div>
 
     <h3>Мужско-личные формы</h3>
-    <p>Если считаем мужчин, у числительного появляется отдельная форма - и она меняет весь остальной падеж и глагол.</p>
+    <p>С мужско-личным существительным у чисел 2-4 возможны две модели согласования. Сравни падеж существительного и число глагола в таблице.</p>
     <div class="scroll"><table class="vt">
       <tr><th>форма</th><th>существительное</th><th>глагол</th><th>пример</th></tr>
       ${MOSNUM.map(m => `<tr><td class="g">${m[0]}</td><td>${m[1]}</td><td class="dim sm">${m[2]}</td><td class="w">${m[3]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>Что выбрать.</b> <span class="pl">Dwaj studenci czytają</span> и <span class="pl">Dwóch studentów czyta</span> значат одно и то же. Вариант с <span class="pl">dwóch / trzech / czterech</span> в живой речи встречается чаще, а начиная с пяти он единственный: <span class="pl">pięciu studentów</span>.</div>
+    <div class="tip"><b>Что выбрать.</b> <span class="pl">Dwaj studenci czytają</span> и <span class="pl">Dwóch studentów czyta</span> значат одно и то же. При пяти студентах употребляют <span class="pl">pięciu studentów</span>.</div>
 
     <h3>Число + прилагательное + существительное + глагол</h3>
-    <p class="lead">Числительное задаёт падеж существительному, прилагательное просто следует за существительным, а глагол смотрит на числительное. Три согласования в одной фразе - здесь и ломается всё, что выучено по отдельности.</p>
+    <p class="lead">Ниже числительное и существительное составляют подлежащее. При другом управлении меняется падеж всей группы: z jednym dużym domem. Три согласования в одной фразе - здесь и ломается всё, что выучено по отдельности.</p>
     <div class="scroll"><table class="vt">
       <tr><th>число</th><th>группа</th><th>падеж группы</th><th>глагол</th><th>пример</th></tr>
       ${LICZ_GRUPA.map(l => `<tr><td class="c">${l[0]}</td><td class="w flow">${l[1]}</td><td class="dim sm">${l[2]}</td><td class="g">${l[3]}</td><td class="w flow">${l[4]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>Прилагательное согласуется с существительным, а не с числительным.</b> При числительных на <span class="pl">5-9, 0</span> и при <span class="pl">11-14</span> вся группа целиком уходит в Dopełniacz множественного: <span class="pl">pięć <b>dużych domów</b></span>, <span class="pl">dziesięć <b>nowych samochodów</b></span>, <span class="pl">pięć <b>dużych książek</b></span>. Отдельного правила для прилагательного нет - оно просто повторяет падеж соседа.</div>
-    <div class="tip"><b>Самое трудное место - пассив и прошедшее при числительных, которые требуют Dopełniacz множественного, например 5, 11, 21 и 25.</b> Глагол уходит в средний род единственного числа, а причастие остаётся при существительном, в Dopełniacz множественного: <span class="pl">Pięć dużych domów <b>zostało sprzedanych</b></span>. Сравни с 2-4, где всё обычное: <span class="pl">Dwa duże domy <b>zostały sprzedane</b></span>. Две части сказуемого смотрят в разные стороны, и это выглядит как ошибка, пока не привыкнешь.</div>
-    <div class="tip"><b>Женский род ничем не отличается.</b> <span class="pl">dwie duże książki są</span> · <span class="pl">pięć dużych książek jest</span>. Род виден только у <span class="pl">dwa / dwie</span>, дальше механика та же.</div>
+    <div class="tip"><b>Прилагательное согласуется с существительным, а не с числительным.</b> В именительном и винительном числовой группы формы типа <span class="pl">pięć, dziesięć, jedenaście</span> требуют Dopełniacz множественного от существительного и согласованного прилагательного: <span class="pl">pięć <b>dużych domów</b></span>, <span class="pl">dziesięć <b>nowych samochodów</b></span>, <span class="pl">pięć <b>dużych książek</b></span>. В косвенных падежах возможна другая форма: <span class="pl">z pięcioma dużymi domami</span> (Narzędnik).</div>
+    <div class="tip"><b>Пассив при числительных, которые требуют Dopełniacz множественного, например 5, 11, 21 и 25.</b> В прошедшем времени глагол стоит в среднем роде единственного числа. Если группа с числительным стоит перед сказуемым, базовая форма причастия - Dopełniacz множественного: <span class="pl">Pięć dużych domów <b>zostało sprzedanych</b></span>. Если немужско-личное подлежащее стоит после сказуемого, у причастия возможен и Mianownik: <span class="pl"><b>Zostało sprzedane</b> pięć dużych domów</span>. Сравни с немужско-личной группой на 2-4: <span class="pl">Dwa duże domy <b>zostały sprzedane</b></span>.</div>
+    <div class="tip"><b>Женский род ничем не отличается.</b> <span class="pl">dwie duże książki są</span> · <span class="pl">pięć dużych książek jest</span>. В этих примерах различаются dwa / dwie. У числа 1 есть отдельные формы jeden / jedna / jedno.</div>
 
     <h3>Склонение</h3>
     <div class="scroll"><table class="vt">
       <tr><th>падеж</th><th>2</th><th>3</th><th>4</th><th>5</th></tr>
       ${NDEKL.map(d => `<tr><td class="dim">${d[0]}</td><td class="w">${d[1]}</td><td class="w">${d[2]}</td><td class="w">${d[3]}</td><td class="w">${d[4]}</td></tr>`).join("")}
     </table></div>
-    <p class="lead">Числительные от 5 до 90 склоняются по образцу <span class="pl">pięć</span>: <span class="pl">pięciu, pięciu, pięć, pięcioma, pięciu</span>. <span class="pl">Sto</span> и сотни имеют свои модели. В <span class="pl">Narzędnik</span> женское <span class="pl">dwiema</span> сохраняет род.</p>
+    <p class="lead">Простые числительные от 5 до 19 и названия десятков от 20 до 90 склоняются по образцу <span class="pl">pięć</span>: <span class="pl">pięciu, pięciu, pięć / pięciu, pięcioma, pięciu</span>. В Biernik форма зависит от рода: <span class="pl">widzę pięć domów</span>, но <span class="pl">widzę pięciu studentów</span>. <span class="pl">Sto</span> и сотни имеют свои модели. В <span class="pl">Narzędnik</span> женское <span class="pl">dwiema</span> сохраняет род.</p>
 
     <h3>Порядковые</h3>
     <p class="term">по-польски: <span class="pl">liczebniki porządkowe</span></p>
     ${ngrid(ORD)}
-    <p class="lead" style="margin-top:10px">Склоняются как обычные прилагательные: <span class="pl">pierwszy, pierwszego, pierwszemu…</span> В составном числительном с десятками и единицами порядковыми становятся два последних слова: <span class="pl">tysiąc dziewięćset dziewięćdziesiąty dziewiąty</span>. Если десятков нет, порядковым становится только последнее слово: <span class="pl">tysiąc osiemset pierwszy · tysiąc osiemsetny</span>.</p>
+    <p class="lead" style="margin-top:10px">Склоняются как обычные прилагательные: <span class="pl">pierwszy, pierwszego, pierwszemu…</span> Если десятки и единицы выражены отдельными словами, оба слова становятся порядковыми: <span class="pl">tysiąc dziewięćset dziewięćdziesiąty dziewiąty</span>. В остальных примерах порядковым становится только последнее слово: <span class="pl">tysiąc dziewięćset jedenasty · tysiąc osiemset pierwszy · tysiąc osiemsetny</span>. Круглые тысячи образуют одно слово: <span class="pl">dwutysięczny</span> (2000-й).</p>
 
     <h3>Собирательные</h3>
     <p class="term">по-польски: <span class="pl">liczebniki zbiorowe</span></p>
-    <p>Типичны при детях, смешанных группах людей и словах без единственного числа, но не обязательны во всех контекстах. В Mianownik и Biernik существительное стоит в Dopełniacz множественного, а глагол при подлежащем - в среднем роде единственного: <span class="pl">troje dzieci bawiło się</span>. В косвенных падежах склоняется вся группа: <span class="pl">nie ma trojga dzieci · przyglądam się trojgu dzieciom · idę z trojgiem dzieci · mówię o trojgu dzieciach</span>. Исключение - <span class="pl">oboje rodzice</span>: Mianownik и обычное согласование.</p>
+    <p>Типичны при детях, смешанных группах людей и словах без единственного числа, но не обязательны во всех контекстах. В Mianownik и Biernik существительное обычно стоит в Dopełniacz множественного, а глагол при подлежащем - в среднем роде единственного: <span class="pl">troje dzieci bawiło się</span>. В косвенных падежах склоняется вся группа: <span class="pl">nie ma trojga dzieci · przyglądam się trojgu dzieciom · idę z trojgiem dzieci · mówię o trojgu dzieciach</span>. Исключение - <span class="pl">oboje rodzice</span>: Mianownik и обычное согласование.</p>
     <div class="scroll"><table>
       <tr><th>форма</th><th>перевод</th><th>пример</th></tr>
       ${ZBIOR.map(z => `<tr><td class="g">${z[0]}</td><td class="dim">${z[1]}</td><td class="w">${z[2]}</td></tr>`).join("")}
@@ -1611,12 +1631,12 @@ function renderNum(){
     </table></div>
     <div class="tip"><b>Ловушка.</b> <span class="pl">wpół do trzeciej</span> - это 2:30, «половина третьего», а не половина четвёртого.</div>
 
-    <p class="lead">В официальном контексте - расписание, объявление, приём, документ - час называют по 24-часовой шкале, а минуты просто перечисляют. Конструкции <span class="pl">po</span>, <span class="pl">za</span> и <span class="pl">wpół do</span> там не используются.</p>
+    <p class="lead">При чтении расписания или записи времени в 24-часовом формате час называют числом, а минуты просто перечисляют. Конструкции <span class="pl">po</span>, <span class="pl">za</span> и <span class="pl">wpół do</span> относятся к разговорному способу назвать время.</p>
     <div class="scroll"><table>
       <tr><th>время</th><th>официально · «во сколько»</th></tr>
       ${GODZ_URZ.map(g => `<tr><td class="c">${g[0]}</td><td class="w">${g[1]} · ${g[2]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>Минуты после часа не склоняются.</b> <span class="pl">o piętnastej trzydzieści</span>, не «o piętnastej trzydziestej»: меняется только название часа. В составном часе меняются оба слова: <span class="pl">o dwudziestej pierwszej</span>. Разговорная и официальная схемы не смешиваются: <span class="pl">wpół do czwartej</span> или <span class="pl">piętnasta trzydzieści</span>, но не «wpół do piętnastej».</div>
+    <div class="tip"><b>Минуты после часа не склоняются.</b> <span class="pl">o piętnastej trzydzieści</span>, не «o piętnastej trzydziestej»: меняется только название часа. В составном часе меняются оба слова: <span class="pl">o dwudziestej pierwszej</span>. Одно и то же время, 15:30, в разговоре можно назвать <span class="pl">wpół do czwartej po południu</span>, а при чтении расписания <span class="pl">piętnasta trzydzieści</span>.</div>
 
     <h3>Дни недели</h3>
     <div class="scroll"><table>
@@ -1637,27 +1657,27 @@ function renderNum(){
       <tr><td>в 2026 году</td><td class="w">w dwa tysiące dwudziestym szóstym roku</td></tr>
       <tr><td>в 1999 году</td><td class="w">w tysiąc dziewięćset dziewięćdziesiątym dziewiątym roku</td></tr>
     </table></div>
-    <div class="tip"><b>Дата = порядковое + месяц в Dopełniacz.</b> Число само становится Dopełniacz, когда отвечает на «когда»: <span class="pl">Urodziłem się dwudziestego trzeciego lipca.</span> В годах склоняется только хвост, «tysiąc dziewięćset» остаётся как есть.</div>
+    <div class="tip"><b>Дата = порядковое + месяц в Dopełniacz.</b> В дате без предлога число ставят в Dopełniacz в ответе на «когда»: <span class="pl">Urodziłem się dwudziestego trzeciego lipca.</span> В годах склоняется только хвост, перед младшими разрядами «tysiąc dziewięćset» остаётся как есть. Но 1900 год - <span class="pl">tysiąc dziewięćsetny rok</span>.</div>
 
     <h3>Отрезки времени</h3>
-    <p class="lead">Один русский предлог «за» покрывает три польских конструкции, а «через» совпадает с польским <span class="pl">za</span>. Проще держать все четырнадцать в одной таблице.</p>
+    <p class="lead">Чтобы выбрать предлог, различай момент в будущем, длительность действия и время, за которое оно завершилось.</p>
     <div class="scroll"><table class="vt">
       <tr><th>конструкция</th><th>значение</th><th>примеры</th></tr>
       ${CZAS_WYR.map(c => `<tr><td class="c">${c[0]}</td><td class="dim flow">${c[1]}</td><td class="g flow">${c[2]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b><span class="pl">za tydzień</span> - это «через неделю», а не «за неделю».</b> «За неделю» в смысле «в течение» - <span class="pl">przez tydzień</span> (столько длилось) или <span class="pl">w ciągu tygodnia</span> (успею к сроку). Три разные конструкции на один русский предлог: <span class="pl">Wrócę za tydzień</span> · <span class="pl">Byłem tam przez tydzień</span> · <span class="pl">Zrobię to w ciągu tygodnia</span>.</div>
-    <div class="tip"><b>Срок поездки - через <span class="pl">na</span>.</b> <span class="pl">Jadę do Polski na tydzień</span> - на сколько еду. <span class="pl">Byłem w Polsce przez tydzień</span> - сколько там пробыл. Русское «на неделю» тянет <span class="pl">na</span> в обе фразы, но во второй нужен <span class="pl">przez</span>.</div>
-    <div class="tip"><b>Один предлог <span class="pl">w</span>, два падежа - и вывести правилом не получится.</b> Дни недели и названия периодов-событий берут Biernik: <span class="pl">w poniedziałek, w sobotę, w weekend, w święta, w wakacje, w ferie</span>. Неделя, месяц, год - Miejscownik: <span class="pl">w tym tygodniu, w maju, w 2026 roku</span>. Через длину отрезка это не объясняется: <span class="pl">w weekend</span> длиннее суток, но Biernik, а <span class="pl">w dzień</span> и <span class="pl">w nocy</span> одинаковы по длине и стоят в разных падежах. Учить двумя списками.</div>
+    <div class="tip"><b>В ответе на «когда?» <span class="pl">za tydzień</span> значит «через неделю».</b> Сравни: <span class="pl">Wrócę za tydzień</span> - вернусь через неделю; <span class="pl">Byłem tam przez tydzień</span> - пробыл там неделю; <span class="pl">Zrobię to w ciągu tygodnia</span> - сделаю это в течение недели.</div>
+    <div class="tip"><b>Срок поездки - через <span class="pl">na</span>.</b> <span class="pl">Jadę do Polski na tydzień</span> - на сколько еду. <span class="pl">Byłem w Polsce przez tydzień</span> - сколько там пробыл. Русское «на неделю» тянет <span class="pl">na</span> в обе фразы, но во второй возможен также срок без предлога: <span class="pl">Byłem w Polsce tydzień</span>.</div>
+    <div class="tip"><b>Предлог <span class="pl">w</span> в ответе на «когда?» употребляется с двумя падежами.</b> Дни недели и некоторые названия периодов стоят в Biernik: <span class="pl">w poniedziałek, w sobotę, w weekend, w święta, w wakacje, w ferie</span>. Для указания на конкретную неделю, месяц или год типичен Miejscownik: <span class="pl">w tym tygodniu, w maju, w 2026 roku</span>. Длина периода падеж не определяет: <span class="pl">w dzień</span> и <span class="pl">w nocy</span> стоят в разных падежах. В ответе на «за сколько времени?» употребляется Biernik: <span class="pl">Przeczytałem tę książkę w tydzień</span> (прочитал эту книгу за неделю).</div>
     <div class="tip"><b>Часть времени вообще обходится без предлога.</b> <span class="pl">rano, wieczorem, nocą, latem, zimą</span> - формы без <span class="pl">w</span>. При этом <span class="pl">w nocy</span> и <span class="pl">nocą</span> сосуществуют, а <span class="pl">rankiem</span> также употребляется в значении <span class="pl">rano</span>.</div>
 
     <h3>Возраст, деньги, счёт</h3>
     <div class="scroll"><table>
       <tr><td style="width:38%">Сколько тебе лет?</td><td class="w">Ile masz lat?</td></tr>
-      <tr><td>1 / 2-4 / остальные</td><td class="w">rok · lata · lat - <span class="g">mam 21 lat, 22 lata, 25 lat</span></td></tr>
+      <tr><td>1 / числа с последним членом 2-4 (кроме 12-14) / остальные</td><td class="w">rok · lata · lat - <span class="g">mam 21 lat, 22 lata, 25 lat</span></td></tr>
       <tr><td>деньги</td><td class="w">złoty · złote · złotych - <span class="g">2 złote, 5 złotych, 22 złote</span></td></tr>
       <tr><td>неточный счёт</td><td class="w">kilka · kilkanaście (11–19) · kilkadziesiąt · parę</td></tr>
     </table></div>
-    <div class="tip"><b><span class="pl">ile / ilu</span>: сначала определи падеж всей группы.</b> В Mianownik и Biernik после <span class="pl">ile</span> существительное стоит в Dopełniacz множественного числа: <span class="pl">ile osób, ile lat, ile pieniędzy</span>; у несчётных - в единственном: <span class="pl">ile czasu, ile cukru</span>. О мужчинах - форма <span class="pl">ilu</span>: <span class="pl">ilu studentów, ilu ludzi</span>, а глагол обычно в среднем роде единственного числа: <span class="pl">Ilu ludzi przyszło?</span> В косвенных падежах склоняется вся группа: <span class="pl">Ilu studentom pomogłeś? · O ilu osobach mówisz? · Z iloma osobami rozmawiałeś?</span></div>
+    <div class="tip"><b><span class="pl">ile / ilu</span>: сначала определи падеж всей группы.</b> В Mianownik и Biernik после <span class="pl">ile</span> существительное стоит в Dopełniacz множественного числа: <span class="pl">ile osób, ile lat, ile pieniędzy</span>; у несчётных слов с единственным числом - в единственном: <span class="pl">ile czasu, ile cukru</span>. С мужско-личным существительным - форма <span class="pl">ilu</span>: <span class="pl">ilu studentów, ilu ludzi</span>, а глагол обычно в среднем роде единственного числа: <span class="pl">Ilu ludzi przyszło?</span> В косвенных падежах склоняется вся группа: <span class="pl">Ilu studentom pomogłeś? · O ilu osobach mówisz? · Z iloma osobami rozmawiałeś?</span></div>
 
     <h3>Дроби</h3>
     <p class="term">по-польски: <span class="pl">ułamki</span></p>
@@ -1665,13 +1685,13 @@ function renderNum(){
       <tr><th>число</th><th>как называется</th><th>примеры</th></tr>
       ${ULAM.map(u => `<tr><td class="c">${u[0]}</td><td class="w">${u[1]}</td><td class="g flow">${u[2]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b><span class="pl">półtora</span> или <span class="pl">półtorej</span>.</b> Единственная дробь с родом: <span class="pl">półtora roku, półtora kilo</span> - мужской и средний, <span class="pl">półtorej godziny, półtorej minuty</span> - женский. После <span class="pl">pół</span> и <span class="pl">półtora</span> существительное идёт в Dopełniacz.</div>
+    <div class="tip"><b><span class="pl">półtora</span> или <span class="pl">półtorej</span>.</b> Форма числительного 1,5 зависит от рода: <span class="pl">półtora roku, półtora kilo</span> - мужской и средний, <span class="pl">półtorej godziny, półtorej minuty</span> - женский. После <span class="pl">pół</span> и <span class="pl">półtora</span> обычно нужен Dopełniacz. Сравни <span class="pl">za półtora roku</span> «через полтора года» и <span class="pl">przed półtora rokiem</span> «полтора года назад»: во второй конструкции <span class="pl">rokiem</span> стоит в Narzędnik. <a href="https://nck.pl/projekty-kulturalne/projekty/ojczysty-dodaj-do-ulubionych/ciekawostki-jezykowe/za-poltora-miesiaca-przed-poltora-rokiem,cltt,p">Пояснение NCK</a>.</div>
 
     <h3>Десятичные</h3>
     <table>
       ${DZIES.map(d => `<tr><td style="width:22%" class="c">${d[0]}</td><td class="w">${d[1]}</td></tr>`).join("")}
     </table>
-    <p class="lead">Разделитель дробной части - запятая, читается <span class="pl">przecinek</span>. Точка в этой роли не используется вообще.</p>
+    <p class="lead">В обычном польском тексте дробную часть отделяют запятой. При чтении её называют <span class="pl">przecinek</span>.</p>
 
     <h3>Проценты</h3>
     <table>
@@ -1714,23 +1734,23 @@ function renderPart(){
       ${PARTPIS.map(p => `<tr><td class="${p[0].startsWith("слитно")?"c":"cq"}">${p[0]}</td><td>${p[1]}</td><td class="w">${p[2]}</td></tr>`).join("")}
     </table></div>
     <div class="tip"><b>Норма с 1 января 2026 года.</b> Теперь <span class="pl">nie</span> пишется слитно с прилагательными и образованными от них наречиями во всех степенях: <span class="pl">nielepszy, nienajlepszy, niegorzej, nienajlepiej</span>. В старых словарях и текстах ещё встречается прежнее раздельное написание.</div>
-    <div class="tip"><b>Но слитно не везде.</b> Реформа сняла зависимость от степени сравнения, а не все случаи раздельного написания. <span class="pl">nie</span> остаётся отдельным словом при явном противопоставлении (<span class="pl">nie czarne, ale białe</span>), при промежуточном состоянии (<span class="pl">Film był nie najlepszy, ale też nie najgorszy</span>), после <span class="pl">wcale</span> и <span class="pl">bynajmniej</span> (<span class="pl">Wcale nie śmieszny ten żart</span>), при <span class="pl">ani</span> (<span class="pl">woda nie gorąca ani nie zimna</span>), а также после <span class="pl">byle nie, gdyby nie, jeszcze nie, już nie, tylko nie</span>.</div>
-    <div class="tip"><b><span class="pl">by</span> подвижна.</b> С личной формой глагола она пишется слитно: <span class="pl">zrobiłbym</span>. Но может уйти к другому слову - и тогда пишется отдельно: <span class="pl">Ja bym to zrobił</span> · <span class="pl">On by to zrobił</span> · <span class="pl">My byśmy dokończyli</span>. Оба варианта нормативны, смысл один.</div>
+    <div class="tip"><b>Но слитно не везде.</b> Реформа сняла зависимость от степени сравнения, а не все случаи раздельного написания. <span class="pl">nie</span> остаётся отдельным словом при явном противопоставлении (<span class="pl">nie czarne, ale białe</span>), при промежуточном состоянии (<span class="pl">Film był nie najlepszy, ale też nie najgorszy</span>), после <span class="pl">wcale</span> и <span class="pl">bynajmniej</span>, когда они усиливают отрицание (<span class="pl">Wcale nie śmieszny ten żart</span>), при <span class="pl">ani</span> (<span class="pl">woda nie gorąca ani nie zimna</span>), а также в сочетаниях <span class="pl">byle nie, gdyby nie, jeszcze nie, już nie, tylko nie</span>, когда <span class="pl">nie</span> отдельно отрицает следующее слово. В сочетании с <span class="pl">już</span> проверь смысл: <span class="pl">To już nieaktualne</span> - «это уже неактуально», слово <span class="pl">nieaktualne</span> сохраняет слитное написание. Так же в <span class="pl">To wcale niezły pomysł</span> («Это вполне неплохая идея») <span class="pl">niezły</span> пишется слитно.</div>
+    <div class="tip"><b><span class="pl">by</span> подвижна.</b> С личной формой глагола она пишется слитно: <span class="pl">zrobiłbym</span>. В условном наклонении её можно поставить отдельно, например после местоимения: <span class="pl">Ja bym to zrobił</span> · <span class="pl">On by to zrobił</span> · <span class="pl">My byśmy dokończyli</span>. Слова вроде <span class="pl">jakżeby</span> пишутся слитно.</div>
     <div class="tip"><b>-że усиливает и подгоняет приказ.</b> <span class="pl">Idź!</span> - команда, <span class="pl">Idźże!</span> - нетерпеливое «ну иди же!». Пишется слитно и без дефиса: <span class="pl">chodźże, weźże, dajże</span>.</div>
 
     <h3>Разговорные смазки</h3>
-    <p class="lead">Короткие обороты, которыми поляки склеивают живую речь: они почти ничего не добавляют к содержанию, но без них разговор звучит рублено и слишком по-учебному. Лингвисты называют их дискурсивными маркерами. Почти все они разговорные: в устной речи звучат постоянно и небрежностью не считаются, а в заявлении или деловом письме их лучше не ставить.</p>
+    <p class="lead">Короткие обороты, которыми поляки склеивают живую речь: они почти ничего не добавляют к содержанию, но без них разговор звучит рублено и слишком по-учебному. Лингвисты называют их дискурсивными маркерами. Некоторые из них подходят только для разговора, другие уместны и на письме, например <span class="pl">w każdym razie</span>.</p>
     <div class="scroll"><table class="vt">
       <tr><th>оборот</th><th>значение</th><th>примеры</th><th></th></tr>
       ${POTOCZNE.map(p => `<tr><td class="w">${p[0]}</td><td class="dim sm">${p[1]}</td>
         <td class="g">${p[2]}</td><td class="note">${p[3]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>Три паразита, которых лучше не набирать.</b> <span class="pl">jakby</span> и <span class="pl">tak jakby</span>, вставленные через слово, - это польское «как бы», и режут слух они так же: <span class="pl">To było jakby dziwne</span>. Само по себе слово нормальное: <span class="pl">Wygląda, jakby nie spał</span> - «как будто», <span class="pl">Jakby co, dzwoń</span> - «если что». <span class="pl">generalnie</span> вытеснило <span class="pl">w ogóle</span> и <span class="pl">ogólnie</span>, но обычно не значит ничего. <span class="pl">znaczy się</span> - разговорный вариант <span class="pl">to znaczy</span>, в речи допустим, в тексте нет.</div>
-    <div class="tip"><b><span class="pl">Dokładnie!</span> в значении «вот именно» - калька с английского <span class="pl">exactly</span>.</b> Понимают все, но языковеды относятся к ней сдержанно и советуют <span class="pl">No właśnie!</span> или <span class="pl">Otóż to!</span> У самого слова <span class="pl">dokładnie</span> значение другое: «тщательно, точно» - <span class="pl">Przeczytaj to dokładnie</span>.</div>
+    <div class="tip"><b>Когда оборот становится словом-паразитом.</b> <span class="pl">jakby</span> и <span class="pl">tak jakby</span>, вставленные через слово, - это польское «как бы», и режут слух они так же: <span class="pl">To było jakby dziwne</span>. Само по себе слово нормальное: <span class="pl">Wygląda, jakby nie spał</span> - «как будто», <span class="pl">Jakby co, dzwoń</span> - «если что». <span class="pl">Generalnie</span> может значить «в целом»; проверяй, добавляет ли оно этот смысл в твою фразу. <span class="pl">znaczy się</span> - разговорный вариант <span class="pl">to znaczy</span>, уместный в неформальной речи и в записи диалога.</div>
+    <div class="tip"><b><span class="pl">Dokładnie!</span> как отдельная реплика может означать «вот именно».</b> В WSJP это употребление отмечено как вызывающее нормативные возражения. Нейтральные реплики согласия: <span class="pl">No właśnie!</span> и <span class="pl">Otóż to!</span> В роли наречия <span class="pl">dokładnie</span> означает «тщательно, точно» - <span class="pl">Przeczytaj to dokładnie</span>.</div>
 
     <h3>Готовые реплики</h3>
     <table>
-      <tr><td style="width:34%" class="w">No dobra. · No jasne. · No pewnie.</td><td>ну ладно · ну ясно · ну конечно</td></tr>
+      <tr><td style="width:34%" class="w">No dobra. · No jasne. · No pewnie.</td><td>ну ладно · конечно, ясное дело · ну конечно</td></tr>
       <tr><td class="w">No właśnie! · Otóż to!</td><td>вот именно</td></tr>
       <tr><td class="w">Raczej nie. · Chyba nie.</td><td>скорее нет - мягкий отказ</td></tr>
       <tr><td class="w">Ależ oczywiście!</td><td>ну разумеется</td></tr>
@@ -1763,7 +1783,7 @@ function renderQ(){
       <tr><th>слово</th><th>значение</th><th>пример</th></tr>
       ${QWORDS.map(q => `<tr><td class="w">${q[0]}</td><td class="dim">${q[1]}</td><td class="g">${q[2]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b><span class="pl">Ile</span> или <span class="pl">ilu</span>.</b> В Mianownik и Biernik с мужско-личным существительным употребляется <span class="pl">ilu</span>: <span class="pl">Ilu studentów przyszło?</span> В этих же падежах с другими группами - <span class="pl">ile</span>: <span class="pl">Ile studentek przyszło? · Ile osób przyszło?</span> В косвенных падежах форма меняется у всех групп; полное склонение разобрано в разделе <a href="#s-num">Числительные</a>.</div>
+    <div class="tip"><b><span class="pl">Ile</span> или <span class="pl">ilu</span>.</b> В Mianownik и Biernik с мужско-личным существительным употребляется <span class="pl">ilu</span>: <span class="pl">Ilu studentów przyszło?</span> В этих же падежах с другими группами - <span class="pl">ile</span>: <span class="pl">Ile studentek przyszło? · Ile osób przyszło?</span> В косвенных падежах выбирай форму по падежу всей группы: <span class="pl">ilu studentom</span>, <span class="pl">z iloma osobami</span>; полное склонение разобрано в разделе <a href="#s-num">Числительные</a>.</div>
 
     <h3>Прямой и косвенный вопрос</h3>
     <p class="term">по-польски: <span class="pl">pytanie zależne</span></p>
@@ -1772,7 +1792,7 @@ function renderQ(){
       <tr><td class="w">Czy przyjdzie?</td><td class="g">Nie wiem, czy przyjdzie.</td></tr>
       <tr><td class="w">Gdzie mieszka?</td><td class="g">Powiedz, gdzie mieszka.</td></tr>
     </table></div>
-    <div class="tip"><b>В косвенном вопросе сохраняется <span class="pl">czy</span> или вопросительное слово.</b> Перед придаточной частью ставится запятая, а конечный знак определяется главной частью: <span class="pl">Chciałam zapytać, czy jutro jest zebranie.</span>, но <span class="pl">Czy możesz powiedzieć, gdzie jest bank?</span> Подробнее - в разделе <a href="#s-conj">Союзы</a>.</div>
+    <div class="tip"><b>В косвенном вопросе сохраняется <span class="pl">czy</span> или вопросительное слово.</b> Перед придаточной частью ставится запятая, а конечный знак определяется главной частью: <span class="pl">Chciałam zapytać, czy jutro jest zebranie.</span> Сравни: <span class="pl">Czy możesz powiedzieć, gdzie jest bank?</span> Подробнее - в разделе <a href="#s-conj">Союзы</a>.</div>
 
     <h3>Место и направление: одна система</h3>
     <div class="scroll"><table class="vt">
@@ -1793,7 +1813,7 @@ function renderQ(){
     </table></div>
 
     <h3>kto и co: склонение</h3>
-    <p class="lead">Вопросительное слово стоит в том падеже, которого требует глагол или предлог внутри самого вопроса. Отсюда <span class="pl">Czego szukasz?</span>, а не «Co szukasz?».</p>
+    <p class="lead">Падеж вопросительного слова определяется его ролью в предложении. Для дополнения проверь управление глагола или предлога. Отсюда <span class="pl">Czego szukasz?</span>, а не «Co szukasz?».</p>
     <table>
       <tr><th>падеж</th><th>kto</th><th>co</th></tr>
       ${KTO_CO.map(r => `<tr><td>${r[0]}</td><td class="w">${r[1]}</td><td class="w">${r[2]}</td></tr>`).join("")}
@@ -1809,7 +1829,7 @@ function renderQ(){
     </table></div>
 
     <h3>jaki или który</h3>
-    <p><span class="pl">jaki</span> - вопрос о качестве или вариант из открытого набора: <span class="pl">Jaki jest ten film? - Nudny. · Jakiego języka się uczysz? - Polskiego.</span> <span class="pl">który</span> - выбор из известного, ограниченного набора: <span class="pl">Który film chcesz obejrzeć? - Ten pierwszy.</span> В русском тоже есть «какой» и «который», но границы их употребления не совпадают с польскими полностью, поэтому ориентируйся на тип выбора, а не на дословный перевод.</p>
+    <p><span class="pl">jaki</span> обычно спрашивает о качестве или типе: <span class="pl">Jaki jest ten film? - Nudny. · Jakiego języka się uczysz? - Polskiego.</span> Для выбора из известного набора обычно используют <span class="pl">który</span>: <span class="pl">Który film chcesz obejrzeć? - Ten pierwszy.</span> В некоторых вопросах <span class="pl">jaki</span> тоже позволяет назвать конкретный вариант: <span class="pl">Jaki dziś dzień? - Poniedziałek.</span> В русском тоже есть «какой» и «который», но границы их употребления не совпадают с польскими полностью, поэтому ориентируйся на тип выбора, а не на дословный перевод.</p>
     <div class="scroll"><table>
       <tr><td style="width:46%" class="w">Jaki masz samochód?</td><td>какой у тебя автомобиль (марка, качество - открытый вопрос)</td></tr>
       <tr><td class="w">Który z tych samochodów jest twój?</td><td>который из этих (выбор из конкретного набора)</td></tr>
@@ -1865,7 +1885,7 @@ function renderNeg(){
       <tr><th>утверждение</th><th>отрицание</th><th>что изменилось</th></tr>
       ${NEG_OBJECT.map(n => `<tr><td class="w">${n[0]}</td><td class="g">${n[1]}</td><td class="note">${n[2]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>Сначала найди падеж без отрицания.</b> Только модель с Biernik переключается на Dopełniacz. При контрасте <span class="pl">nie</span> может отрицать не сказуемое, а один член: <span class="pl">Widziałem nie Annę, lecz Marię.</span> Здесь глагол утвердительный, поэтому обе формы остаются в Biernik.</div>
+    <div class="tip"><b>Сначала найди падеж без отрицания.</b> Беспредложное прямое дополнение в Biernik обычно переходит в Dopełniacz. После предлога падеж сохраняется: <span class="pl">Nie czekam na Annę</span>. При контрасте <span class="pl">nie</span> может отрицать не сказуемое, а один член: <span class="pl">Widziałem nie Annę, lecz Marię.</span> Здесь глагол утвердительный, поэтому обе формы остаются в Biernik.</div>
 
     <h3>Склонение nikt / nic</h3>
     <div class="scroll"><table>
@@ -1875,7 +1895,7 @@ function renderNeg(){
     <p class="lead">Падеж выбирают по управлению глагола или предлога: <span class="pl">nie widzę nikogo · nie pomagam nikomu · nie rozmawiam z nikim · nie myślę o niczym</span>. Предлог ставится перед всей польской формой: <span class="pl">z nikim, o niczym, bez nikogo, bez niczego</span>, в отличие от русских и белорусских сочетаний типа «ни с кем».</p>
 
     <h3>nie ma или nie jest</h3>
-    <p>У <span class="pl">nie ma</span> две разные конструкции. Безличное <span class="pl">nie ma + Dopełniacz</span> сообщает об отсутствии: <span class="pl">W lodówce nie ma mleka.</span> Личное <span class="pl">on nie ma</span> - это обычное отрицание глагола <span class="pl">mieć</span>: <span class="pl">On nie ma czasu.</span> Форма <span class="pl">nie jest</span> отрицает <span class="pl">być</span> при названном подлежащем: <span class="pl">Ona nie jest lekarką. · Ona nie jest w domu.</span></p>
+    <p>У <span class="pl">nie ma</span> две разные конструкции. Безличное <span class="pl">nie ma + Dopełniacz</span> сообщает об отсутствии: <span class="pl">W lodówce nie ma mleka.</span> Личное <span class="pl">on nie ma</span> - это обычное отрицание глагола <span class="pl">mieć</span>: <span class="pl">On nie ma czasu.</span> Форма <span class="pl">nie jest</span> отрицает <span class="pl">być</span> при явном или понятном из контекста подлежащем: <span class="pl">Ona nie jest lekarką. · Ona nie jest w domu.</span></p>
     <div class="scroll"><table class="vt">
       <tr><th>пример</th><th>падеж</th><th>смысл</th></tr>
       ${NIEMA_JEST.map(n => `<tr><td class="g">${n[0]}</td><td class="c">${n[1]}</td><td class="dim sm">${n[2]}</td></tr>`).join("")}
@@ -1883,7 +1903,7 @@ function renderNeg(){
     <div class="tip"><b>Смотри на конструкцию, а не на русский перевод «нет».</b> В безличной модели нет подлежащего в Mianownik: <span class="pl">Nie ma Anny. · Nie było Anny.</span> С названным подлежащим различай обладание и <span class="pl">być</span>: <span class="pl">Anna nie ma czasu</span>, но <span class="pl">Anna nie jest w domu</span>. Пара <span class="pl">Jej nie ma w domu / Ona nie jest w domu</span> противопоставляет отсутствие человека и отрицание его местонахождения.</div>
 
     <h3>ani… ani и żaden</h3>
-    <p><span class="pl">Ani… ani</span> соединяет отрицаемые элементы; перед повторным <span class="pl">ani</span> ставится запятая, а при сказуемом сохраняется <span class="pl">nie</span>: <span class="pl">Nie mam ani czasu, ani pieniędzy.</span> Без сказуемого возможна короткая модель <span class="pl">Ani słowa!</span></p>
+    <p><span class="pl">Ani… ani</span> соединяет отрицаемые элементы; перед повторным <span class="pl">ani</span> ставится запятая. Если отрицаем сам глагол, при нём остаётся <span class="pl">nie</span>: <span class="pl">Nie mam ani czasu, ani pieniędzy.</span> Если <span class="pl">ani… ani</span> отрицает только перечисленные признаки, глагол может остаться утвердительным: <span class="pl">jest operatywny, ale ani bogaty, ani skomplikowany</span>. В коротком <span class="pl">Ani słowa!</span> глагола нет.</p>
     <p class="lead"><span class="pl">Żaden / żadna / żadne</span> - «никакой»: <span class="pl">Żaden z nich nie przyszedł. · Nie mam żadnego problemu.</span> Согласуется с существительным и склоняется по местоименному типу: <span class="pl">żadnego, żadnej, żadnym</span>. В предложной группе без сказуемого дополнительное <span class="pl">nie</span> не нужно: <span class="pl">bez żadnego problemu</span>.</p>
     <div class="tip"><b>Не путай отрицание возможности и обязанности.</b> <span class="pl">Nie muszę iść</span> - не обязан, <span class="pl">nie mogę iść</span> - не могу, <span class="pl">nie wolno iść</span> - нельзя. Подробнее - в разделах <a href="#s-verbs">Глаголы</a> и <a href="#s-impers">Безличные конструкции</a>. Слитное и раздельное написание <span class="pl">nie</span> разобрано в разделе <a href="#s-part">Частицы</a>.</div>
   </div>${topicPracticeHTML(NEG_PRACTICE, "negation")}${sentenceTrainerHTML("negation")}`;
@@ -1904,7 +1924,7 @@ function renderOrder(){
     <div class="tip"><b>Это тенденция, не железная схема.</b> Контрастное ударение может выделить почти любое слово, но без особого контекста новое сообщение естественнее звучит в конце: <span class="pl">Klucze są na stole</span> и <span class="pl">Na stole są klucze</span> описывают ту же сцену, но не сообщают одно и то же.</div>
 
     <h3>Нейтрально и с акцентом</h3>
-    <div class="tip"><b>Сначала строй нейтрально, затем меняй порядок и форму ради смысла.</b> <span class="pl">Widziałem go wczoraj</span> сообщает факт; <span class="pl">Jego widziałem wczoraj, nie Piotra</span> выделяет именно его. <span class="pl">Czy podoba ci się ten film?</span> - нейтрально; при выделении адресата нужна полная форма: <span class="pl">Czy tobie podoba się ten film?</span> В вопросе <span class="pl">Ile kosztuje bilet?</span> нейтрально, а <span class="pl">Ile bilet kosztuje?</span> подчёркивает <span class="pl">bilet</span>.</div>
+    <div class="tip"><b>Сначала строй нейтрально, затем меняй порядок и форму ради смысла.</b> <span class="pl">Widziałem go wczoraj</span> сообщает факт; <span class="pl">Jego widziałem wczoraj, nie Piotra</span> выделяет именно его. <span class="pl">Czy podoba ci się ten film?</span> - нейтрально; при выделении адресата нужна полная форма: <span class="pl">Czy tobie podoba się ten film?</span> В вопросе <span class="pl">Ile kosztuje bilet?</span> нейтрально, а <span class="pl">Ile bilet kosztuje?</span> может выделять <span class="pl">bilet</span>, если на нём логическое ударение.</div>
 
     <h3>Клитики: mi, ci, go, mu, się…</h3>
     <p>В нейтральной фразе короткие безударные слова обычно не открывают предложение и тяготеют к ранней или приглагольной позиции. Одного обязательного «второго места» в современном польском нет. Запоминай частотные сочетания <span class="pl">mi się, ci się, mu się</span>, а при логическом выделении выбирай полную форму: <span class="pl">mnie, tobie, jego</span>.</p>
@@ -1918,7 +1938,7 @@ function renderOrder(){
     <div class="scroll"><table>
       ${SIE_POS.map(s => `<tr><td style="width:34%" class="w">${s[0]}</td><td class="dim sm">${s[1]}</td><td class="sm">${s[2]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>Две жёсткие границы.</b> <span class="pl">się</span> никогда не ставится первым словом предложения и никогда не идёт сразу после предлога. После предлога используется соответствующая падежная форма возвратного местоимения: <span class="pl">bez siebie, przy sobie, ze sobą</span>. Поэтому правильно <span class="pl">rozmawiam sam ze sobą</span>, а не <span class="pl">ze się</span>.</div>
+    <div class="tip"><b>Начало фразы и позиция после предлога.</b> В нейтральном предложении <span class="pl">się</span> не ставят первым. Разговорное <span class="pl">Się wie!</span> («ещё бы!») - устойчивая реплика. После предлога <span class="pl">się</span> не употребляется. После предлога используется соответствующая падежная форма возвратного местоимения: <span class="pl">bez siebie, przy sobie, ze sobą</span>. Поэтому правильно <span class="pl">rozmawiam sam ze sobą</span>, а не <span class="pl">ze się</span>.</div>
 
     <h3>Вопросительное слово + глагол</h3>
     <p class="lead">В коротком нейтральном вопросе часто естественен порядок «вопросительное слово + глагол + подлежащее»: <span class="pl">Ile kosztuje bilet?</span> Но это не жёсткое правило: положение подлежащего зависит от контекста и выделения, поэтому нормативно и <span class="pl">Z kim Piotr wyjechał?</span></p>
@@ -1927,7 +1947,7 @@ function renderOrder(){
     </table></div>
 
     <h3>Прилагательное: качество или тип</h3>
-    <p class="lead">Тоже вопрос порядка слов, хоть и внутри одной именной группы: качество - перед словом, вид или тип - после. Подробнее и с примерами - во вкладке «Прилагательные».</p>
+    <p class="lead">Тоже вопрос порядка слов, хоть и внутри одной именной группы: качество часто стоит перед существительным; определение вида или типа часто идёт после него. Подробнее и с примерами - во вкладке «Прилагательные».</p>
     <p class="pl">czarna kawa (какой кофе) · kawa rozpuszczalna (какой вид кофе) · język polski</p>
   </div>${topicPracticeHTML(ORDER_PRACTICE, "word-order")}`;
 }
@@ -1943,7 +1963,7 @@ function renderImpers(){
       <tr><th>слово</th><th>значение</th><th>пример</th></tr>
       ${IMPERS_MODAL.map(i => `<tr><td class="w">${i[0]}</td><td class="dim">${i[1]}</td><td class="g">${i[2]}</td></tr>`).join("")}
     </table></div>
-    <p class="lead">Прошедшее время у большинства строится с <span class="pl">było</span>: <span class="pl">trzeba było iść, nie można było wejść, warto było spróbować, wolno było fotografować</span>. У <span class="pl">należy</span> своя форма: <span class="pl">należało wypełnić formularz</span>, без <span class="pl">było</span>. Будущее строится с <span class="pl">będzie</span>: <span class="pl">będzie można wejść, będzie trzeba poczekać, będzie należało podpisać dokument</span>.</p>
+    <p class="lead">Прошедшее время у большинства строится с <span class="pl">było</span>: <span class="pl">trzeba było iść, nie można było wejść, warto było spróbować, wolno było fotografować</span>. У <span class="pl">należy</span> своя форма: <span class="pl">należało wypełnić formularz</span>, без <span class="pl">było</span>. Будущее строится с <span class="pl">będzie</span>: <span class="pl">będzie można wejść, będzie trzeba poczekać, będzie należało podpisać dokument</span>. Для будущей рекомендации с <span class="pl">powinno się</span> достаточно уточнить время: <span class="pl">Jutro powinno się zacząć wcześniej</span>.</p>
 
     <h3>mówi się - обобщённое «говорят»</h3>
     <p class="lead">Форма 3-го лица единственного числа с <span class="pl">się</span> и без подлежащего может передавать обычное, обобщённое или относящееся к понятной из контекста группе действие. В прошедшем времени употребляется средний род единственного числа: <span class="pl">mówiło się, dobrze się pracowało</span>.</p>
@@ -1958,14 +1978,14 @@ function renderImpers(){
       <tr><th>инфинитив и подсказка</th><th>форма на -no/-to</th><th>пример</th></tr>
       ${PASSIVE_NO.map(p => `<tr><td class="w">${p[0]}</td><td class="g">${p[1]}</td><td class="w">${p[2]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>Это не страдательный залог с подлежащим.</b> Форма на <span class="pl">-no / -to</span> неизменяема, а прямое дополнение остаётся в винительном падеже: <span class="pl">napisano nową książkę</span>. В страдательном залоге объект становится подлежащим, а причастие согласуется с ним: <span class="pl">nowa książka została napisana</span>. Обе конструкции нормативны, но устроены по-разному. Подробнее о пассиве - во вкладке Глаголы → Причастия и пассив.</div>
+    <div class="tip"><b>Это не страдательный залог с подлежащим.</b> Форма на <span class="pl">-no / -to</span> неизменяема и сохраняет управление глагола: <span class="pl">napisano nową książkę</span>, при отрицании <span class="pl">nie napisano nowej książki</span>. В страдательном залоге объект становится подлежащим, а причастие согласуется с ним: <span class="pl">nowa książka została napisana</span>. Обе конструкции нормативны, но устроены по-разному. Подробнее о пассиве - во вкладке Глаголы → Причастия и пассив.</div>
     <h3>Сокращения в объявлениях и документах</h3>
     <p class="lead">Сами сокращения не являются безличными конструкциями. Они собраны здесь как соседний навык для чтения тех же текстов: объявлений, договоров и писем из <span class="pl">urzędu</span>.</p>
     <div class="scroll"><table class="vt">
       <tr><th>сокращение</th><th>расшифровка</th><th>значение</th></tr>
       ${SKROTY.map(s => `<tr><td class="c">${s[0]}</td><td class="w flow">${s[1]}</td><td class="dim flow">${s[2]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>Точка ставится не всегда, и правило простое.</b> Если сокращение кончается на ту же букву, что и полное слово, точки нет: <span class="pl">dr</span> (dokto<b>r</b>), <span class="pl">mgr</span> (magiste<b>r</b>), <span class="pl">nr</span> (nume<b>r</b>), <span class="pl">wg</span> (wedłu<b>g</b>). Если на другую - точка обязательна: <span class="pl">ok.</span> (okoł<b>o</b>), <span class="pl">godz.</span> (godzin<b>a</b>), <span class="pl">ul.</span> (ulic<b>a</b>), <span class="pl">prof.</span> (profeso<b>r</b>).</div>
+    <div class="tip"><b>Точка ставится не всегда, и правило простое.</b> Если сокращение кончается на ту же букву, что и полное слово, точки нет: <span class="pl">dr</span> (dokto<b>r</b>), <span class="pl">mgr</span> (magiste<b>r</b>), <span class="pl">nr</span> (nume<b>r</b>), <span class="pl">wg</span> (wedłu<b>g</b>). Если на другую - точку обычно ставят: <span class="pl">ok.</span> (okoł<b>o</b>), <span class="pl">godz.</span> (godzin<b>a</b>), <span class="pl">ul.</span> (ulic<b>a</b>), <span class="pl">prof.</span> (profeso<b>r</b>). Обозначения денежных единиц <span class="pl">zł</span> и <span class="pl">gr</span> пишутся без точки.</div>
     <div class="tip"><b>В косвенном падеже точка возвращается.</b> <span class="pl">dr Kowalski</span> - без точки, но <span class="pl">u dr. Kowalskiego</span> или <span class="pl">u dra Kowalskiego</span>: подразумевается уже <span class="pl">doktora</span>, а сокращение на эту букву не кончается. С женщиной проще - <span class="pl">u dr Kowalskiej</span>, без точки, потому что <span class="pl">doktor</span> в женском употреблении не склоняется.</div>
     <div class="tip"><b><span class="pl">nie wolno</span> и <span class="pl">nie można</span> различаются по контексту.</b> <span class="pl">Nie wolno palić</span> однозначно сообщает запрет. <span class="pl">Nie można</span> может означать и запрет (<span class="pl">Tu nie można parkować</span>), и практическую невозможность (<span class="pl">Nie można wejść, bo drzwi są zamknięte</span>). Лицо при необходимости ставится в дательный: <span class="pl">nie wolno mi palić, nie można nam wejść</span>.</div>
     <div class="tip"><b>Номера, которые часто нужны в учреждении.</b> <span class="pl">PESEL</span> - идентификационный номер человека, <span class="pl">NIP</span> - налоговый номер, <span class="pl">REGON</span> - номер субъекта в статистическом реестре, <span class="pl">KRS</span> - номер записи в судебном реестре. Это сокращённые названия, или <span class="pl">skrótowce</span>, а не графические сокращения вроде <span class="pl">np.</span> При склонении прописного сокращённого названия окончание обычно присоединяется через дефис: <span class="pl">numer NIP-u, wpis do KRS-u</span>.</div>
@@ -1993,7 +2013,7 @@ function renderPreps(){
       <tr><td class="w">do lekarza</td><td class="w">u lekarza</td><td class="w">od lekarza</td></tr>
     </table></div>
     <div class="tip"><b><span class="pl">W</span> или <span class="pl">na</span> учим со словом.</b> <span class="pl">w domu, w pracy, w szkole</span>, но <span class="pl">na poczcie, na uniwersytecie, na dworcu, na lotnisku</span>. Особенно запомни польское <span class="pl">w pracy</span>, которому соответствует русское «на работе».</div>
-    <div class="tip"><b>Внутрь ёмкости - обычно <span class="pl">do + Dopełniacz</span>.</b> <span class="pl">włożyć do torby, do kieszeni, do szuflady · wlać do szklanki</span>. Сочетание <span class="pl">w + Biernik</span> остаётся при узких отверстиях и в устойчивых оборотах: <span class="pl">włożyć klucz w zamek · wpaść w kłopoty · iść w góry</span>. Русское «в сумку» тянет за собой <span class="pl">w torbę</span>, но естественное польское - <span class="pl">do torby</span>.</div>
+    <div class="tip"><b>Внутрь ёмкости - обычно <span class="pl">do + Dopełniacz</span>.</b> <span class="pl">włożyć do torby, do kieszeni, do szuflady · wlać do szklanki</span>. Сочетание <span class="pl">w + Biernik</span> встречается, например, в таких оборотах: <span class="pl">włożyć klucz w zamek · wpaść w kłopoty · iść w góry</span>. Русское «в сумку» тянет за собой <span class="pl">w torbę</span>, но естественное польское - <span class="pl">do torby</span>.</div>
 
     <h3>Четыре отношения во времени</h3>
     <div class="scroll"><table class="vt">
@@ -2039,16 +2059,16 @@ function renderAdj(){
   $("#s-adj").innerHTML = `<div class="panel">
     <h2>Прилагательные</h2>
     <p class="term">по-польски: <span class="pl">przymiotniki</span></p>
-    <p class="lead">Одна парадигма для обычных прилагательных, указательных и склоняемых притяжательных (<span class="pl">mój, twój, nasz</span>). У <span class="pl">ten</span> из неё выпадают четыре формы: <span class="pl">ten</span>, <span class="pl">to</span>, <span class="pl">ci</span>, <span class="pl">tę</span>. <span class="pl">Jego, jej, ich</span> - исключение: они не склоняются.</p>
+    <p class="lead">Падежные модели во многом сходны у обычных прилагательных, указательных и склоняемых притяжательных (<span class="pl">mój, twój, nasz</span>). У <span class="pl">ten</span> из неё выпадают четыре формы: <span class="pl">ten</span>, <span class="pl">to</span>, <span class="pl">ci</span>, <span class="pl">tę</span>. <span class="pl">Jego, jej, ich</span> - исключение: они не склоняются.</p>
     <h3>dobry - полная парадигма</h3>
     <div class="scroll"><table>
       <tr><th>падеж</th><th>муж.</th><th>жен.</th><th>ср.</th><th>мн. мужско-личное</th><th>мн. остальное</th></tr>
       ${ADJ.map(r => `<tr><td>${r[0]}</td><td class="w">${r[1]}</td><td class="w">${r[2]}</td><td class="w">${r[3]}</td><td class="g">${r[4]}</td><td class="g">${r[5]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>После k и g пишется i вместо y.</b> <span class="pl">wysoki → wysokiego, wysokim</span> · <span class="pl">drogi → drogiego, drogim</span>. Это орфография, а не отдельное склонение. А вот <span class="pl">polski → polscy</span> и <span class="pl">drogi → drodzy</span> одной орфографией не объясняются: там чередование основы (<span class="pl">k → c</span>, <span class="pl">g → dz</span>), о нём ниже.</div>
+    <div class="tip"><b>После k и g пишется i вместо y в формах на -im; перед e буква i обозначает мягкость.</b> <span class="pl">wysoki → wysokiego, wysokim</span> · <span class="pl">drogi → drogiego, drogim</span>. Это орфография, а не отдельное склонение. А вот <span class="pl">polski → polscy</span> и <span class="pl">drogi → drodzy</span> одной орфографией не объясняются: там чередование основы (<span class="pl">k → c</span>, <span class="pl">g → dz</span>), о нём ниже.</div>
     <h3>Мужско-личное множественное: чередование</h3>
     <p class="term">по-польски: <span class="pl">forma męskoosobowa</span></p>
-    <p class="lead">Эта форма нужна не только для группы мужчин, но и для любой смешанной группы людей, где мужчина есть хотя бы один: <span class="pl">Piotr i Anna są wysocy</span>.</p>
+    <p class="lead">Эта форма нужна, например, когда в подлежащем перечислены мужчина и женщина: <span class="pl">Piotr i Anna są wysocy</span>.</p>
     <table><tr><th>ед. ч.</th><th>мн. мужско-личное</th></tr>
       <tr><td class="w">dobry</td><td class="g">dobrzy</td></tr>
       <tr><td class="w">młody</td><td class="g">młodzi</td></tr>
@@ -2058,7 +2078,7 @@ function renderAdj(){
       <tr><td class="w">duży</td><td class="g">duzi</td></tr>
       <tr><td class="w">zmęczony</td><td class="g">zmęczeni</td></tr>
     </table>
-    <p class="lead" style="margin-top:10px">Логика та же, что в существительных: r → rz, k → c, g → dz, ł → l, d → dzi, ony → eni.</p>
+    <p class="lead" style="margin-top:10px">Логика та же, что в существительных: r → rz, k → c, g → dz, ł → l, d → dzi, иногда -ony → -eni; ср. czerwony → czerwoni.</p>
     <h3>Степени сравнения: как образуется</h3>
     <p class="term">по-польски: <span class="pl">stopniowanie: stopień równy · wyższy · najwyższy</span></p>
     <p class="lead">Суффикс выбирается по тому, чем кончается основа. В синтетической модели превосходная образуется добавлением <span class="pl">naj-</span> к сравнительной: <span class="pl">szybszy → najszybszy</span>.</p>
@@ -2066,7 +2086,7 @@ function renderAdj(){
       <tr><th>суффикс</th><th>когда</th><th>примеры</th></tr>
       ${STOPN.map(s => `<tr><td class="c">${s[0]}</td><td class="dim flow">${s[1]}</td><td class="g flow">${s[2]}</td></tr>`).join("")}
     </table></div>
-    <p class="note">Подсказка по основе покрывает большинство слов, но не все: у <span class="pl">twardy</span> основа кончается стечением <span class="pl">rd</span>, а форма всё равно <span class="pl">twardszy</span>. Сравнительную степень частотных слов надёжнее запоминать вместе с самим прилагательным.</p>
+    <p class="note">Подсказка по основе покрывает большинство слов, но не все: у <span class="pl">twardy</span> основа кончается стечением <span class="pl">rd</span>, а форма всё равно <span class="pl">twardszy</span>. У <span class="pl">dziki → dzikszy</span> согласная <span class="pl">k</span> сохраняется. Сравнительную степень частотных слов надёжнее запоминать вместе с самим прилагательным.</p>
 
     <h3>Чередования в основе</h3>
     <table>
@@ -2084,13 +2104,13 @@ function renderAdj(){
 
     <h3>Конструкции сравнения</h3>
     <p class="term">по-польски: <span class="pl">porównanie</span></p>
-    <p class="lead">«Чем» - <span class="pl">niż</span> или <span class="pl">od</span>, но дальше начинается то, чего в русском нет по форме.</p>
+    <p class="lead">Русскому «выше, чем я» соответствует <span class="pl">wyższy niż ja</span>, а «выше меня» можно передать как <span class="pl">wyższy ode mnie</span>.</p>
     <div class="scroll"><table class="vt">
       <tr><th>конструкция</th><th>значение</th><th>пример</th></tr>
       ${POROWN.map(p => `<tr><td class="w flow">${p[0]}</td><td class="dim">${p[1]}</td><td class="g flow">${p[2]}</td></tr>`).join("")}
     </table></div>
     <div class="tip"><b><span class="pl">za</span> - это и «слишком», и предлог «за».</b> В значении «слишком» <span class="pl">za</span> непосредственно модифицирует признак или количество: <span class="pl">za drogi, za droga, za drogo, za dużo</span>. Как предлог <span class="pl">za</span> вводит именную группу в падеже: <span class="pl">za domem, za wysokim mężczyzną</span>. Значение и форму показывает вся конструкция, а не само слово <span class="pl">za</span>.</div>
-    <div class="tip"><b><span class="pl">coraz</span> и <span class="pl">im…, tym…</span> берут только сравнительную степень.</b> <span class="pl">Coraz lepiej</span>, не <span class="bad">coraz dobrze</span>. В <span class="pl">Im więcej, tym lepiej</span> обе части в сравнительной, запятая обязательна.</div>
+    <div class="tip"><b><span class="pl">coraz</span> и <span class="pl">im…, tym…</span> в этих примерах сочетаются со сравнительной степенью.</b> <span class="pl">Coraz lepiej</span>, не <span class="bad">coraz dobrze</span>. В <span class="pl">Im więcej, tym lepiej</span> обе части в сравнительной, запятая обязательна.</div>
     <h3>Сравнение по шагам: od или niż</h3>
     <p class="lead">В задании вида <span class="pl">Ania jest ___ (wysoka, Basia)</span> нужно собрать всю группу: <span class="pl">wyższa od Basi</span>. Русское «выше Баси» устроено так же, только без предлога.</p>
     <div class="scroll"><table class="vt">
@@ -2102,12 +2122,12 @@ function renderAdj(){
       ${POROWN_OD.map(p => `<tr><td class="pl">${p[0]}</td><td class="pl">${p[1]}</td><td class="w">${p[2]}</td><td class="g">${p[3]}</td></tr>`).join("")}
     </table></div>
     <div class="tip"><b>После <span class="pl">od</span> - Dopełniacz, после <span class="pl">niż</span> - падеж по роли в полной фразе.</b> Когда сравнивают подлежащие, это Mianownik: <span class="pl">niż Basia [jest]</span>. Поэтому <span class="pl">wyższa od Basi</span> = <span class="pl">wyższa niż Basia</span>. Смешивать нельзя: <span class="bad">od Basia</span>, <span class="bad">niż Basi</span>. Если в образце задания стоит <span class="pl">od</span>, пишите <span class="pl">od</span>.</div>
-    <div class="tip"><b><span class="pl">od</span> сравнивает только с существительным или местоимением.</b> Перед наречием, предложной группой и придаточным возможен только <span class="pl">niż</span>: <span class="pl">cieplej niż wczoraj · lepiej niż w domu · trudniej, niż myślałem</span>.</div>
+    <div class="tip"><b><span class="pl">od</span> вводит именную группу в родительном, в том числе числительное: liczba większa od stu.</b> Перед наречием, предложной группой и придаточным возможен только <span class="pl">niż</span>: <span class="pl">cieplej niż wczoraj · lepiej niż w domu · trudniej, niż myślałem</span>.</div>
     <div class="tip"><b>Род берут у подлежащего.</b> <span class="pl">Dziewczynki są bardziej męczące od brata</span>: <span class="pl">brat</span> мужского рода, но сравнивают девочек, поэтому <span class="pl">męczące</span>. Мужско-личное мн. ч. меняет окончание: <span class="pl">szczęśliwszy → szczęśliwsi, pracowitszy → pracowitsi, młodszy → młodsi</span>.</div>
     <h3>Подводные камни</h3>
     <ol class="pit">
-      <li><b>Прилагательное после <span class="pl">być</span> остаётся в именительном.</b> <span class="pl">Jestem zmęczony</span>, но <span class="pl">jestem lekarzem</span>. Появилось существительное - обе части уходят в творительный: <span class="pl">jestem dobrym lekarzem</span>. Но после <span class="pl">to jest</span> вся группа остаётся в именительном: <span class="pl">To jest dobry lekarz</span>.</li>
-      <li><b>Порядок слов.</b> Качество - перед словом (<span class="pl">czarna kawa</span>), вид или тип - после (<span class="pl">kawa rozpuszczalna</span>, <span class="pl">język polski</span>, <span class="pl">dzień dobry</span>). Русский тут почти всегда ставит перед. Само приветствие пишется с маленькой - <span class="pl">Powiedziałem dzień dobry</span>; большая появляется только в начале реплики: <span class="pl">Dzień dobry!</span></li>
+      <li><b>В личном предложении прилагательное после <span class="pl">być</span> согласуется с подлежащим в именительном.</b> <span class="pl">Jestem zmęczony</span>, но <span class="pl">jestem lekarzem</span>. В <span class="pl">jestem dobrym lekarzem</span> творительный у всей группы. В <span class="pl">To jest dobry lekarz</span> группа стоит в именительном. Отдельная модель с безличным инфинитивом: <span class="pl">Trzeba być ostrożnym</span>.</li>
+      <li><b>Порядок слов.</b> Качественное определение обычно стоит перед словом (<span class="pl">czarna kawa</span>), вид или тип - после (<span class="pl">kawa rozpuszczalna</span>, <span class="pl">język polski</span>). Русский тут почти всегда ставит перед. Само приветствие пишется с маленькой - <span class="pl">Powiedziałem dzień dobry</span>; в начале предложения нужна большая: <span class="pl">Dzień dobry!</span></li>
       <li><b>Женское <span class="pl">-ą</span> в винительном и творительном совпадает.</b> <span class="pl">Widzę dobrą kawę</span> / <span class="pl">z dobrą kawą</span> - форма одна, падежи разные.</li>
     </ol>
   </div><div id="adjPractice"></div><div id="adjTest"></div><div id="adjTrainer"></div>`;
@@ -2159,14 +2179,14 @@ function renderAdv(){
     </table></div>
     <p class="lead">Не все наречия сравниваются: степень образуют прежде всего градуируемые качественные значения. В синтетической модели <span class="pl">naj-</span> пишется слитно со сравнительной формой: <span class="pl">szybciej → najszybciej</span>. В аналитической модели используются отдельные слова: <span class="pl">bardziej szczegółowo → najbardziej szczegółowo</span>. Выбор модели зависит от конкретного слова и значения.</p>
     <div class="tip"><b>«Чем».</b> Как и у прилагательных - <span class="pl">niż</span> или <span class="pl">od</span> + Dopełniacz: <span class="pl">Biegam szybciej niż on. · Biegam szybciej od niego.</span></div>
-    <div class="tip"><b>Конструкции сравнения общие с прилагательными.</b> <span class="pl">coraz szybciej</span> · <span class="pl">im wcześniej, tym lepiej</span> · <span class="pl">jak najszybciej</span> · <span class="pl">o wiele taniej</span> · <span class="pl">za wolno</span> - полная таблица во вкладке «Прилагательные».</div>
+    <div class="tip"><b>Конструкции степени и сравнения общие с прилагательными.</b> <span class="pl">coraz szybciej</span> · <span class="pl">im wcześniej, tym lepiej</span> · <span class="pl">jak najszybciej</span> · <span class="pl">o wiele taniej</span> · <span class="pl">za wolno</span> - полная таблица во вкладке «Прилагательные».</div>
 
     <h3>Частые наречия по смыслу</h3>
     <div class="scroll"><table class="vt">
       <tr><th>группа</th><th>вопрос</th><th>примеры</th></tr>
       ${ADV_LIST.map(a => `<tr><td class="w">${a[0]}</td><td class="dim">${a[1]}</td><td class="g">${a[2]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>Ложный друг: <span class="pl">rano</span> не значит «рано».</b> Польское <span class="pl">rano</span> - «утром», а русскому «рано» и белорусскому «рана» соответствует <span class="pl">wcześnie</span>: <span class="pl">Rano wstaję wcześnie.</span> - «Утром я встаю рано».</div>
+    <div class="tip"><b>Ложный друг: <span class="pl">rano</span> и <span class="pl">wcześnie</span>.</b> Само <span class="pl">rano</span> означает «утром», а русскому «рано» и белорусскому «рана» обычно соответствует <span class="pl">wcześnie</span>: <span class="pl">Rano wstaję wcześnie.</span> - «Утром я встаю рано». Сочетание <span class="pl">bardzo rano</span> означает «очень рано утром».</div>
     <div class="tip"><b>Не путать с прилагательным.</b> Наречие не согласуется с существительным и чаще всего характеризует действие или состояние: <span class="pl">On mówi dobrze. · Tu jest miło.</span> Оно также может определять прилагательное или другое наречие: <span class="pl">bardzo dobry pomysł · wyjątkowo szybko</span>. Прилагательное согласуется с существительным: <span class="pl">To jest dobry pomysł.</span></div>
   </div>${topicPracticeHTML(ADV_PRACTICE, "adverb")}`;
 }
@@ -2181,23 +2201,23 @@ function renderPron(){
       ${PRON.map(r => `<tr><td class="w">${r[0]}</td><td class="g">${r[1]}</td><td class="g">${r[2]}</td><td class="g">${r[3]}</td><td class="g">${r[4]}</td><td class="g">${r[5]}</td></tr>`).join("")}
     </table></div>
     <ol class="pit gap">
-      <li><b>У местоимений третьего лица после предлога выбираем форму с начальным <span class="pl">n-</span>.</b> Сравни: <span class="pl">widzę go / patrzę na niego</span>, <span class="pl">daję jej / mówię o niej</span>, <span class="pl">widzę je / patrzę na nie</span>. К постпредложным относятся также <span class="pl">niemu, nim, nią, nich, nimi</span>. В творительном <span class="pl">nim, nią, nimi</span> имеют <span class="pl">n-</span> и без предлога: <span class="pl">Interesuję się nim.</span></li>
+      <li><b>В обычной речи у местоимений третьего лица после предлога выбираем форму с начальным <span class="pl">n-</span>.</b> Сравни: <span class="pl">widzę go / patrzę na niego</span>, <span class="pl">daję jej / mówię o niej</span>, <span class="pl">widzę je / patrzę na nie</span>. К постпредложным относятся также <span class="pl">niemu, nim, nią, nich, nimi</span>. В творительном <span class="pl">nim, nią, nimi</span> имеют <span class="pl">n-</span> и без предлога: <span class="pl">Interesuję się nim.</span></li>
       <li><b>Личное местоимение обычно опускается.</b> Окончание глагола уже содержит лицо: <span class="pl">idę</span>, а не <span class="pl">ja idę</span>. Постоянное <span class="pl">ja</span> звучит либо как нажим, либо как речь иностранца.</li>
       <li><b>В нейтрально-вежливом обращении нужны <span class="pl">pan / pani</span> и третье лицо.</b> <span class="pl">Czy pan ma paragon?</span> Русскому и белорусскому вежливому «вы» соответствует не польское <span class="pl">wy</span>, а <span class="pl">pan / pani</span>. На <span class="pl">ty</span> переходят по взаимной договорённости или по принятой в конкретной среде норме.</li>
     </ol>
 
-    <p><b>Краткая или полная форма.</b> Выбор есть только у <span class="pl">ja, ty, on, ono</span> и не во всех падежах. У <span class="pl">ja</span> в Dopełniacz и Biernik одна форма <span class="pl">mnie</span>, у <span class="pl">ona, my, wy, oni, one</span> кратких форм нет вовсе: <span class="pl">jej, ją, nam, was, im, ich</span>.</p>
+    <p><b>Краткая или полная форма.</b> Выбор есть только у <span class="pl">ja, ty, on, ono</span> и не во всех падежах. В современной нейтральной речи у <span class="pl">ja</span> в Dopełniacz и Biernik употребляется форма <span class="pl">mnie</span>, у <span class="pl">ona, my, wy, oni, one</span> кратких форм нет вовсе: <span class="pl">jej, ją, nam, was, im, ich</span>.</p>
     <div class="scroll"><table class="vt">
       <tr><th>лицо и падеж</th><th>краткая</th><th>полная</th><th>после предлога</th></tr>
       ${PRON_PAIRS.map(r => `<tr><td class="dim">${r[0]}</td><td class="w">${r[1]}</td><td class="g">${r[2]}</td><td class="g">${r[3]}</td></tr>`).join("")}
     </table></div>
     <ol class="pit gap">
-      <li><b>Сначала падеж, потом форма.</b> Падеж задаёт глагол или предлог: <span class="pl">wyjaśnić komu</span> - <span class="pl">Chciałbym ci coś wyjaśnić</span>, а не <span class="bad">cię</span>; <span class="pl">przeszkadzać komu</span> - <span class="pl">Nie chcę im przeszkadzać</span>, а не <span class="bad">ich</span>. Белорусский здесь подсказывает: <span class="pl">перашкаджаць ім</span>.</li>
-      <li><b>После предлога - только полная форма, без исключений.</b> У третьего лица она с <span class="pl">n-</span>: <span class="pl">dla niego, z nim, dzięki niemu</span>; у первого и второго - <span class="pl">do mnie, dla ciebie, o tobie, ze mną</span>. Краткие <span class="pl">mi, ci, cię, mu, go</span> после предлога не стоят никогда. Не путай с притяжательным <span class="pl">jego</span> «его», оно не меняется: <span class="pl">dla niego</span>, но <span class="pl">dla jego brata</span>.</li>
-      <li><b>Без предлога по умолчанию - краткая.</b> Она безударная и стоит рядом с глаголом: <span class="pl">Przekaż mu, że… · Widzę go. · Daj mi znać.</span></li>
-      <li><b>Полная без предлога - только в трёх случаях.</b> В начале предложения, куда безударная форма не встаёт: <span class="pl">Mnie to nie interesuje. · Jemu to powiedz.</span> При противопоставлении и выделении, в том числе с <span class="pl">tylko, nawet, też, i… i</span>: <span class="pl">Daj to jemu, nie jej. · Tylko tobie ufam.</span> В ответе одним словом: <span class="pl">Komu dałeś klucze? - Jemu.</span></li>
+      <li><b>Сначала падеж, потом форма.</b> Падеж зависит от главного слова или предлога: <span class="pl">wyjaśnić komu</span> - <span class="pl">Chciałbym ci coś wyjaśnić</span>, а не <span class="bad">cię</span>; <span class="pl">przeszkadzać komu</span> - <span class="pl">Nie chcę im przeszkadzać</span>, а не <span class="bad">ich</span>. Белорусский здесь подсказывает: <span class="pl">перашкаджаць ім</span>. Прилагательное тоже может требовать падежа: <span class="pl">Jestem mu wdzięczny</span> (Celownik).</li>
+      <li><b>После предлога в обычной речи выбираем полную форму.</b> У третьего лица она с <span class="pl">n-</span>: <span class="pl">dla niego, z nim, dzięki niemu</span>; у первого и второго - <span class="pl">do mnie, dla ciebie, o tobie, ze mną</span>. Отдельные краткие <span class="pl">mi, ci, cię, mu, go</span> после предлога не употребляются. В книжных текстах можно встретить слитное <span class="pl">nań</span> со значением <span class="pl">na niego</span> (см. <a href="https://wsjp.pl/haslo/podglad/53688/on/5155748/to-on">WSJP PAN</a>). Не путай с притяжательным <span class="pl">jego</span> «его», оно не меняется: <span class="pl">dla niego</span>, но <span class="pl">dla jego brata</span>.</li>
+      <li><b>Если есть краткая и полная формы, без предлога обычно выбирай краткую.</b> Она безударная и часто стоит рядом с глаголом: <span class="pl">Przekaż mu, że… · Widzę go. · Daj mi znać.</span></li>
+      <li><b>Когда нужна полная форма без предлога.</b> В начале предложения, куда безударная форма не встаёт: <span class="pl">Mnie to nie interesuje. · Jemu to powiedz.</span> При противопоставлении и выделении, в том числе с <span class="pl">tylko, nawet, też, i… i</span>: <span class="pl">Daj to jemu, nie jej. · Tylko tobie ufam.</span> В ответе одним словом: <span class="pl">Komu dałeś klucze? - Jemu.</span></li>
     </ol>
-    <div class="tip"><b>Полная форма в нейтральной позиции не ошибка, но это нажим.</b> <span class="pl">Przekaż jemu</span> звучит как «передай именно ему». Если в предложении нет противопоставления, выбирай краткую. В русском такой пары нет, поэтому рука тянется к полной: «скажи ему» по-польски обычно <span class="pl">powiedz mu</span>.</div>
+    <div class="tip"><b>Полная форма в нейтральной позиции не ошибка, но это нажим.</b> <span class="pl">Przekaż jemu</span> звучит как «передай именно ему». В нейтральной безударной позиции выбирай краткую. В русском такой пары нет, поэтому рука тянется к полной: «скажи ему» по-польски обычно <span class="pl">powiedz mu</span>.</div>
 
     <h3>Возвратное: siebie</h3>
     <p class="term">по-польски: <span class="pl">zaimek zwrotny</span></p>
@@ -2206,7 +2226,7 @@ function renderPron(){
       <tr><th>падеж</th><th>форма</th><th>пример</th></tr>
       ${SIEBIE.map(r => `<tr><td>${r[0]}</td><td class="w">${r[1]}</td><td class="${r[1]==="-"?"dim flow":"g flow"}">${r[2]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b><span class="pl">się</span> - безударная форма возвратного местоимения.</b> Она встречается в Dopełniacz и Biernik: <span class="pl">boję się, myję się</span>; кроме того, <span class="pl">się</span> выполняет нефлексионные функции при глаголах. Полное <span class="pl">siebie</span> нужно под ударением и после предлога: <span class="pl">bez siebie, do siebie, ze sobą</span>. Сказать <span class="bad">bez się</span> нельзя.</div>
+    <div class="tip"><b><span class="pl">się</span> - безударная форма возвратного местоимения.</b> В <span class="pl">myję się</span> безударное <span class="pl">się</span> служит дополнением. В <span class="pl">boję się siebie</span> первое <span class="pl">się</span> входит в сам глагол, а <span class="pl">siebie</span> стоит в родительном. Под ударением и после предлога выбирай форму нужного падежа: <span class="pl">bez siebie, ze sobą, o sobie</span>. Сказать <span class="bad">bez się</span> нельзя.</div>
 
     <h3>Основные функции się</h3>
     <p class="lead">Одна форма выполняет несколько разных задач. Таблица показывает основные модели этого уровня, но не является исчерпывающей классификацией.</p>
@@ -2223,12 +2243,12 @@ function renderPron(){
     </table></div>
 
     <h3>Частые конструкции с sobie</h3>
-    <p class="lead">Две разные вещи под одной формой. <span class="pl">radzić sobie, zdawać sobie sprawę, wyobrazić sobie</span> - готовые конструкции, где <span class="pl">sobie</span> неотделимо и не переводится. <span class="pl">robić sobie kawę, kupić sobie, iść sobie</span> - обычный дательный «себе» плюс оттенок непринуждённости; эти глаголы прекрасно живут и без него.</p>
+    <p class="lead">Две разные вещи под одной формой. <span class="pl">radzić sobie, zdawać sobie sprawę, wyobrazić sobie</span> - устойчивые конструкции (например, «отдавать себе отчёт»). В <span class="pl">robić sobie kawę, kupić sobie</span> дательный означает «себе». В <span class="pl">iść sobie</span> это разговорный оттенок.</p>
     <div class="scroll"><table class="vt">
       <tr><th>глагол</th><th>значение</th><th>пример</th></tr>
       ${SOBIE_V.map(r => `<tr><td class="w">${r[0]}</td><td class="dim">${r[1]}</td><td class="g flow">${r[2]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b><span class="pl">Czego pan sobie życzy?</span></b> - стандартный вопрос продавца и официанта. В вопросе о желании клиента используется конструкция <span class="pl">życzyć sobie</span>. Без <span class="pl">sobie</span> глагол имеет другую модель: <span class="pl">Życzę panu powodzenia</span>. В <span class="pl">Idź sobie!</span> местоимение отделимо и добавляет пренебрежения к простому <span class="pl">Idź!</span></div>
+    <div class="tip"><b><span class="pl">Czego pan sobie życzy?</span></b> - стандартный вопрос продавца и официанта. В вопросе о желании клиента используется конструкция <span class="pl">życzyć sobie</span>. Без <span class="pl">sobie</span> глагол имеет другую модель: <span class="pl">Życzę panu powodzenia</span>. В <span class="pl">Idź sobie!</span> местоимение отделимо и при резком тоне может звучать пренебрежительнее простого <span class="pl">Idź!</span></div>
     <h3>ten / ta / to</h3>
     <p class="term">по-польски: <span class="pl">zaimki wskazujące</span></p>
     <div class="scroll"><table>
@@ -2264,7 +2284,7 @@ function renderPron(){
     <div class="tip"><b>Свой собственный: <span class="pl">swój</span>.</b> Если обладатель - подлежащее, в образцовой и нейтральной модели выбирай <span class="pl">swój</span>: <span class="pl">Biorę swój bilet</span>. В разговорной речи встречаются <span class="pl">mój, twój, nasz, wasz</span> без специального контраста. В третьем лице различие особенно важно: <span class="pl">Jan wziął swoją książkę</span> - свою, <span class="pl">Jan wziął jego książkę</span> - книгу другого мужчины.</div>
 
     <h3>Склонение mój и nasz</h3>
-    <p class="lead">Притяжательные склоняются как прилагательные и согласуются с существительным, а не с обладателем. <span class="pl">twój</span> и <span class="pl">swój</span> меняются точно как <span class="pl">mój</span>, <span class="pl">wasz</span> - как <span class="pl">nasz</span>. Падеж задаёт управление: <span class="pl">skorzystać z</span> + Dopełniacz, значит <span class="pl">z twojej ładowarki</span>.</p>
+    <p class="lead">Склоняемые притяжательные согласуются с существительным, как прилагательные. Притяжательные <span class="pl">jego, jej, ich</span> не меняются. <span class="pl">twój</span> и <span class="pl">swój</span> меняются точно как <span class="pl">mój</span>, <span class="pl">wasz</span> - как <span class="pl">nasz</span>. Падеж задаёт управление: <span class="pl">skorzystać z</span> + Dopełniacz, значит <span class="pl">z twojej ładowarki</span>.</p>
     <div class="scroll"><table>
       <tr><th>падеж</th><th>муж.</th><th>жен.</th><th>ср.</th><th>мн. мужско-личное</th><th>мн. остальное</th></tr>
       ${MOJ.map(r => `<tr><td>${r[0]}</td><td class="w">${r[1]}</td><td class="w">${r[2]}</td><td class="w">${r[3]}</td><td class="g">${r[4]}</td><td class="g">${r[5]}</td></tr>`).join("")}
@@ -2277,16 +2297,16 @@ function renderPron(){
     <div class="tip"><b><span class="pl">jego, jej, ich</span> не меняются никогда.</b> Ни по падежу, ни по роду, ни по числу: <span class="pl">jego samochód, w jego samochodzie, jego rzeczy</span>. И после предлога не появляется <span class="pl">n-</span>: <span class="pl">do jego domu</span> - «в его дом», а <span class="pl">do niego</span> - «к нему». Сказать <span class="bad">w niego samochodzie</span> нельзя.</div>
 
     <h3>swój или mój, jego</h3>
-    <p class="lead"><span class="pl">swój</span> всегда указывает на подлежащее того же предложения, в любом лице. Отсюда и все случаи, где его поставить нельзя.</p>
+    <p class="lead"><span class="pl">Swój</span> связывает вещь или человека с обладателем. В обычном предложении обладатель совпадает с подлежащим: <span class="pl">Ona tęskni za swoim miastem.</span> В конструкции с <span class="pl">trzeba</span> или <span class="pl">warto</span> ищи исполнителя действия инфинитива: <span class="pl">Trzeba dbać o swoje zdrowie</span> - нужно заботиться о собственном здоровье.</p>
     <div class="scroll"><table class="vt">
       <tr><th>swój нельзя</th><th>пример</th><th>почему</th></tr>
       ${SWOJ_NO.map(r => `<tr><td class="dim flow">${r[0]}</td><td class="g flow">${r[1]}</td><td class="sm flow">${r[2]}</td></tr>`).join("")}
     </table></div>
     <div class="scroll gap"><table class="vt">
-      <tr><th>swój нужен</th><th>пример</th></tr>
+      <tr><th>где употребляют swój</th><th>пример</th></tr>
       ${SWOJ_YES.map(r => `<tr><td class="dim flow">${r[0]}</td><td class="g flow">${r[1]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>Как проверить.</b> Спроси, чьё это, и найди подлежащее. Обладатель и подлежащее совпадают - <span class="pl">swój</span>: <span class="pl">Ona tęskni za swoim miastem</span>. Не совпадают - <span class="pl">mój, twój, jego, jej, ich</span>: <span class="pl">Piotr nie lubi, kiedy ktoś dotyka jego rzeczy</span>: подлежащее придаточного - <span class="pl">ktoś</span>, а вещи Петра.</div>
+    <div class="tip"><b>Как проверить.</b> Спроси, чьё это, и сравни обладателя с подлежащим обычного предложения. Совпадают - обычно <span class="pl">swój</span>: <span class="pl">Ona tęskni za swoim miastem</span>. Не совпадают - <span class="pl">mój, twój, nasz, wasz, jego, jej, ich</span>: <span class="pl">Piotr nie lubi, kiedy ktoś dotyka jego rzeczy</span>: подлежащее придаточного - <span class="pl">ktoś</span>, а вещи Петра.</div>
 
     <h3>sam: сам, один, тот же</h3>
     <div class="scroll"><table>
@@ -2296,12 +2316,12 @@ function renderPron(){
     <div class="tip"><b>Три значения.</b> <span class="pl">Zrobiłem to sam</span> - сам, без чужой помощи. <span class="pl">Mieszkam sam</span> - один. <span class="pl">ten sam dom</span> - тот же самый. И не путать: <span class="pl">ten sam</span> - «тот же самый», <span class="pl">taki sam</span> - «такой же».</div>
 
     <h3>wszyscy / wszystko</h3>
-    <p class="lead">Мужско-личное <span class="pl">wszyscy</span> и не-мужско-личное <span class="pl">wszystkie</span> расходятся только в именительном и винительном - в остальных падежах форма общая.</p>
+    <p class="lead">Мужско-личное <span class="pl">wszyscy</span> и не-мужско-личное <span class="pl">wszystkie</span> расходятся в именительном и винительном; в обращении звательный повторяет именительный.</p>
     <div class="scroll"><table>
       <tr><th>падеж</th><th>все - мужско-личная группа</th><th>все - остальное</th><th>всё - ср. ед.</th></tr>
       ${WSZ.map(r => `<tr><td>${r[0]}</td><td class="g">${r[1]}</td><td class="g">${r[2]}</td><td class="w">${r[3]}</td></tr>`).join("")}
     </table></div>
-    <div class="tip"><b>wszyscy или wszystkie.</b> О людях, где есть хоть один мужчина, - <span class="pl">wszyscy</span>: <span class="pl">Wszyscy przyszli</span>. О вещах, животных, женщинах и детях - <span class="pl">wszystkie</span>: <span class="pl">Wszystkie bilety są sprzedane</span>. Тот же тест <span class="pl">ci / te</span>, что и у существительных.</div>
+    <div class="tip"><b>wszyscy или wszystkie.</b> Согласуй с существительным: <span class="pl">wszyscy chłopcy, wszystkie dzieci, wszystkie osoby</span>. Тот же тест <span class="pl">ci / te</span>, что и у существительных.</div>
 
     <h3>Готовые обороты со wszystko</h3>
     <div class="scroll"><table class="vt">
@@ -2335,7 +2355,12 @@ function renderBridge(){
           ${FALSE.filter(f => f[3] === group).map(f => `<tr><td class="w">${f[0]}</td><td>${f[1]}</td><td class="note">${f[2]}</td></tr>`).join("")}
         </table></div>`).join("")}
     </div>
-  </div>${topicPracticeHTML(BRIDGE_PRACTICE, "bridge")}${sentenceTrainerHTML("falsefriends")}`;
+  </div>${topicPracticeHTML(BRIDGE_PRACTICE, "bridge")}
+  <div class="panel">
+    <h3>Одна фраза, два смысла</h3>
+    <p>Подставь по очереди <span class="pl">pensję</span> и <span class="pl">emeryturę</span> в <span class="pl">Co miesiąc dostaję …</span>. Кто мог бы произнести каждую фразу? Затем объясни, в какой фразе говорится, что в холодильнике нет молока, а в какой - что молока там нет у говорящего: <span class="pl">W lodówce nie ma mleka. · W lodówce nie mam mleka.</span></p>
+    <details><summary>Сверить смысл</summary><p><span class="pl">Dostaję pensję</span> может сказать человек, получающий зарплату, а <span class="pl">dostaję emeryturę</span> - человек, получающий пенсию. Безличное <span class="pl">nie ma mleka</span> сообщает об отсутствии молока. Форма первого лица <span class="pl">nie mam mleka</span> значит «у меня нет молока».</p></details>
+  </div>${sentenceTrainerHTML("falsefriends")}`;
 }
 
 function renderSources(){
@@ -2414,7 +2439,7 @@ function renderVocabulary(){
     <div class="tip"><b>Последняя колонка - не всегда видовая пара.</b> Чаще всего это она: <span class="pl">robić ↔ zrobić</span>, <span class="pl">kupować ↔ kupić</span>. Но <span class="pl">szukać → znaleźć</span> - результат поиска, а не совершенный вид слова «искать». Колонка отвечает на практический вопрос: каким словом сказать результат.</div>
 
     <h3>100 полезных существительных</h3>
-    <p class="lead">У обычных существительных формы идут в порядке: род · родительный единственного · именительный множественного. Помета <span class="pl">pl</span> означает слово только во множественном; после неё даны родительный и именительный множественного: <span class="pl">pieniądze · pieniędzy · pieniądze</span>. Если обычной множественной формы нет или она не нужна в начальной речи, стоит <span class="pl">-</span>. Родительный помогает сразу говорить: <span class="pl">nie mam czasu, idę do sklepu, bez telefonu</span>.</p>
+    <p class="lead">У обычных существительных формы идут в порядке: род · родительный единственного · именительный множественного. Помета <span class="pl">pl</span> означает слово только во множественном; после неё даны родительный и именительный множественного: <span class="pl">pieniądze · pl · pieniędzy · pieniądze</span>. Если обычной множественной формы нет или она не нужна в начальной речи, стоит <span class="pl">-</span>. Родительный помогает сразу говорить: <span class="pl">nie mam czasu, idę do sklepu, bez telefonu</span>.</p>
     ${vocabularyTable(VOCAB_NOUNS, ["слово", "перевод", "род/число · род. · мн.", "пример"])}
 
     <h3>100 полезных прилагательных</h3>
@@ -2422,7 +2447,7 @@ function renderVocabulary(){
     ${vocabularyTable(VOCAB_ADJECTIVES, ["слово", "перевод", "жен. · сред. · сравн.", "пример"])}
 
     <h3>100 полезных наречий и выражений</h3>
-    <p class="lead">Здесь есть наречия, частицы и готовые выражения - всё, что помогает связать знакомые слова в нормальную речь: назвать время, степень, место, мнение и темп действия.</p>
+    <p class="lead">Здесь есть наречия, частицы и готовые выражения - всё, что помогает связать знакомые слова в нормальную речь: назвать время, степень, место, мнение и темп действия. Прочерк означает, что сравнительная степень в таблице не приведена.</p>
     ${vocabularyTable(VOCAB_ADVERBS, ["слово", "перевод", "сравнение", "пример"])}
 
     <h3>Грамматические термины по-польски</h3>
@@ -2460,8 +2485,9 @@ function renderTalk(){
     ["Dzisiaj miałem / miałam dość intensywny dzień.", "Сегодня у меня был довольно насыщенный день.", "spokojny / dobry / trudny"],
     ["Rano …, a potem … .", "Утром я …, а потом … .", "pracowałem / pracowałam · poszedłem / poszłam na spacer"],
     ["Po pracy chcę trochę odpocząć.", "После работы хочу немного отдохнуть.", "ugotować kolację / spotkać się z …"],
-    ["W weekend spotkałem / spotkałam się ze znajomymi.", "На выходных я встретился/-ась с друзьями.", "byłem / byłam w domu"],
-    ["Jutro planuję … .", "Завтра я планирую … .", "uczyć się / pójść do … / nic szczególnego"],
+    ["W weekend spotkałem / spotkałam się ze znajomymi.", "На выходных я встретился/-ась со знакомыми.", "byłem / byłam w domu"],
+    ["Jutro planuję … .", "Завтра я планирую … .", "uczyć się / pójść do …"],
+    ["Jutro nic szczególnego nie planuję.", "На завтра я ничего особенного не планирую.", "Короткий ответ: Nic szczególnego."],
   ];
   const cafe = [
     ["Poproszę kawę i wodę.", "Мне, пожалуйста, кофе и воду.", "Zmień napój albo dodaj ciasto."],
@@ -2480,7 +2506,7 @@ function renderTalk(){
   const transport = [
     ["Przepraszam, gdzie jest przystanek?", "Извините, где остановка?", "Можно уточнить: autobusowy / tramwajowy."],
     ["Czy ten autobus jedzie do centrum?", "Этот автобус едет в центр?", "Замени centrum на нужное место."],
-    ["O której odjeżdża pociąg?", "Во сколько отправляется поезд?", "Odjeżdża - отправляется по расписанию."],
+    ["O której odjeżdża pociąg?", "Во сколько отправляется поезд?", "Odjeżdża - отправляется. Так можно спросить о расписании."],
     ["Muszę wysiąść na następnym przystanku.", "Мне нужно выйти на следующей остановке.", "Wysiąść - выйти из транспорта."],
     ["Czy to daleko stąd?", "Это далеко отсюда?", "Ответ часто: blisko / daleko / około dziesięciu minut."],
   ];
@@ -2508,11 +2534,11 @@ function renderTalk(){
     ["no wiesz…", "ну, знаешь…", "No wiesz, trochę się stresuję.", "Только с ровесником или близким человеком - обращение на ty."],
     ["wie pan / wie pani…", "понимаете…", "Wie pani, nie jestem pewien.", "Вежливый вариант для незнакомого человека."],
     ["jak to powiedzieć…", "как это сказать…", "Jak to powiedzieć… nie do końca rozumiem.", "Честная пауза, после которой можно сказать проще."],
-    ["no więc…", "ну так вот…", "No więc, spotkaliśmy się wczoraj.", "Помогает начать мысль заново после паузы."],
+    ["no więc…", "ну так вот…", "No więc spotkaliśmy się wczoraj.", "Помогает начать мысль заново после паузы."],
     ["słuchaj…", "слушай…", "Słuchaj, mam pytanie.", "Начало реплики на ty; с незнакомыми лучше не использовать."],
     ["coś takiego / takie coś", "что-то такое; такая штука", "To było coś takiego jak małe spotkanie.", "Временно заменяет забытое слово."],
     ["nieważne", "неважно; ладно", "Nieważne, zacznę jeszcze raz.", "Можно оборвать фразу и спокойно начать заново."],
-    ["w każdym razie", "во всяком случае; в общем", "W każdym razie, muszę już iść.", "Возвращает разговор к главной мысли."],
+    ["w każdym razie", "во всяком случае; в общем", "W każdym razie muszę już iść.", "Возвращает разговор к главной мысли."],
     ["powiedzmy / że tak powiem", "скажем; так сказать", "Powiedzmy, że było ciekawie.", "Помечает приблизительность; że tak powiem звучит чуть книжнее."],
   ];
   const fillersSoft = [
@@ -2592,6 +2618,14 @@ function renderTalk(){
       <article><p class="talk-situation">Приглашение</p><p><b>- Może pójdziemy jutro na kawę?</b><br>- Chętnie. O której? / Niestety, jutro nie mogę. Może w piątek?</p><p class="talk-prompt">Сначала согласись, затем в другом варианте вежливо откажись и предложи время.</p></article>
       <article><p class="talk-situation">Не понял собеседника</p><p><b>- …</b><br>- Przepraszam, czy możesz powtórzyć trochę wolniej? Rozumiem mniej więcej, ale nie wszystko.</p><p class="talk-prompt">Это не ошибка, а нормальный ход разговора.</p></article>
     </div>
+
+    <h3>Одна просьба с другом и с незнакомым взрослым</h3>
+    <div class="talk-dialogues">
+      <article><p class="talk-situation">Друг быстро называет время встречи</p><p><b>- Możesz powtórzyć?</b><br>- Jasne. Spotkamy się o szóstej.</p></article>
+      <article><p class="talk-situation">Незнакомая женщина быстро называет время встречи</p><p><b>- Przepraszam, czy może pani powtórzyć?</b><br>- Oczywiście. Spotkamy się o szóstej.</p></article>
+    </div>
+    <p class="lead">Скажи «Можешь говорить немного медленнее?» сначала другу, затем незнакомой женщине.</p>
+    <details><summary>Образцы просьбы</summary><p class="pl">Możesz mówić trochę wolniej? · Przepraszam, czy może pani mówić trochę wolniej?</p></details>
 
     <h3>Фразы спасения</h3>
     ${talkRows(rescue)}
@@ -2938,8 +2972,8 @@ function renderZdanie(){
     <ol class="pit gap">
       <li><b>Нажмите на слово</b>, чтобы поставить его в первую свободную ячейку. Нажатие на слово в строке возвращает его обратно, а ячейка остаётся пустой: следующее слово встанет в неё. Так можно заменить любое слово, не разбирая фразу.</li>
       <li><b>Ячеек столько, сколько слов во фразе.</b> Остальные слова лишние, но сколько их, игра не говорит.</li>
-      <li><b>Проверьте</b>, когда все ячейки заполнены. Если фраза неверна, игра подскажет, что не так: порядок или неверная форма, которую надо заменить одним из оставшихся слов. Вторая попытка стоит меньше.</li>
-      <li><b>Разбор</b> показывает верную фразу, другие допустимые порядки, объяснение и ссылку на правило.</li>
+      <li><b>Проверьте</b>, когда все ячейки заполнены. Если ответ не совпал, игра предложит переставить или заменить слова.</li>
+      <li><b>Разбор</b> показывает ответы, которые засчитывает игра, объяснение и ссылку на правило.</li>
     </ol>
     <p class="note">С клавиатуры: стрелки ходят по словам, Enter или пробел переносит слово, Backspace возвращает последнее, Enter вне слов проверяет фразу.</p>
 
@@ -2948,10 +2982,10 @@ function renderZdanie(){
       <tr><th>что произошло</th><th>очки</th></tr>
       <tr><td class="flow">Фраза собрана с первой попытки</td><td>2</td></tr>
       <tr><td class="flow">Фраза собрана со второй попытки</td><td>1</td></tr>
-      <tr><td class="flow">Фраза не собрана</td><td>0</td></tr>
+      <tr><td class="flow">Ответ не засчитан</td><td>0</td></tr>
       <tr><td class="flow">Подсказка «Первое слово»</td><td>минус 1</td></tr>
     </table></div>
-    <p class="note">Порядок слов в польском свободный. Если из тех же слов складывается несколько верных фраз, засчитывается любая. Условие под заданием, например «нейтрально, без выделения», отсекает порядки, которые меняют смысл.</p>
+    <p class="note">Игра сверяет фразу со списком ответов задания. При выборе порядка слов учитывайте условие под фразой, например «нейтрально, без выделения».</p>
 
     <div class="tip"><b>После партии.</b> Игра показывает темы, где фраза не сложилась с первого раза. Несобранные фразы попадают в очередь повторения тренажёра.</div>
   </div>`;
